@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Exploration de possibilités - Partie 2 on HUB Logs</title>
+    <link>https://BaptisteHudyma.github.io/post/monte_carlo_tree_p2/</link>
+    <description>Recent content in Exploration de possibilités - Partie 2 on HUB Logs</description>
+    <generator>Hugo</generator>
+    <language>fr</language>
+    <managingEditor>bapt.hudyma95650@gmail.com (Baptiste Hudyma)</managingEditor>
+    <webMaster>bapt.hudyma95650@gmail.com (Baptiste Hudyma)</webMaster>
+    <lastBuildDate></lastBuildDate>
+    <atom:link href="https://BaptisteHudyma.github.io/post/monte_carlo_tree_p2/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

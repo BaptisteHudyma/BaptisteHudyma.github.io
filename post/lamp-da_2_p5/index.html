@@ -127,7 +127,7 @@
     "name": "HUB Logs"
   },
   "timeRequired": "PT10M",
-  "wordCount": 2003
+  "wordCount": 2067
 }
 </script>
 
@@ -316,7 +316,7 @@
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;2003&nbsp;mots
+    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;2067&nbsp;mots
   
   
   
@@ -400,7 +400,6 @@ stateDiagram-v2
 
     state ifStart_state <<choice>>
     state ifStop_state <<choice>>
-    state ifExtBat_state <<choice>>
 
     Charge: Charge
     state Charge {
@@ -408,6 +407,7 @@ stateDiagram-v2
         state "Charge batteries" as BattCharge
         state "Batterie externe" as BattExtern
         state "Si est batterie externe" as BattMode
+        state ifExtBat_state <<choice>>
 
         [*] --> BattMode
         BattMode --> ifExtBat_state
@@ -422,11 +422,12 @@ stateDiagram-v2
         direction LR
         state "Leds allumées" as OutputOn
         state "Si lampe vérouillée" as IsLocked
+        state ifLocked_state <<choice>>
 
         [*] --> IsLocked
-        
-        IsLocked --> OutputOn: Non
-        IsLocked --> [*]: Oui
+        IsLocked --> ifLocked_state
+        ifLocked_state --> OutputOn: Non
+        ifLocked_state --> [*]: Oui
         OutputOn --> [*]
     }
 
@@ -444,7 +445,7 @@ stateDiagram-v2
 
 </pre>
 
-<p>Note: les transitions vers <strong>Erreur</strong> ne peuvent êtres récupèrées qu&rsquo;aprés un redémarrage de la lampe.</p>
+<p>Note : les transitions vers <strong>Erreur</strong> ne peuvent être récupérées qu&rsquo;après un redémarrage de la lampe.</p>
 <p>Détail des modes :</p>
 <table>
   <thead>
@@ -667,8 +668,8 @@ Ces sections sont les suivantes, dans l&rsquo;ordre de criticité :</p>
 <ul>
 <li>Les erreurs sont affichées avec des clignotements de couleur</li>
 <li>Les informations sont affichées avec des animations “breeze”, plus douces</li>
-<li>Chaque erreur utilise des couleurs bien différentes faciles à reconnaitre (désolé si vous êtes daltoniens, je n’ai pas trouvé mieux). Certains ont des fréquences plus ou moins rapides pour faire passer un message sur l’urgence.</li>
-<li>Alertes graves sont plus rapides que les alertes classiques.</li>
+<li>Chaque erreur utilise des couleurs bien différentes faciles à reconnaitre (désolé si vous êtes daltoniens, il faudra passer par la CLI pour différencier les erreurs). Certains ont des fréquences plus ou moins rapides pour faire passer un message sur l’urgence.</li>
+<li>Les Alertes graves sont plus rapides que les alertes classiques.</li>
 </ul>
 <h4 id="la-lampe-ne-doit-pas-pouvoir-être-utilisée-lors-dalertes-graves">La lampe ne doit pas pouvoir être utilisée lors d’alertes graves</h4>
 <ul>
@@ -709,6 +710,10 @@ Si l’USB est branché, on peut utiliser le fil VBUS comme alimentation de seco
 <li>En cas de crash absolu (mémoire corrompue ou autre), GPIO de reset directement sur la board. Suffit de la connecter rapidement 5 fois et le bootloader efface toute la mémoire et le programme, et affiche la board comme un périphérique de stockage de masse.</li>
 <li>Si même cela échoue, un port hardware est disponible sur la board pour reflasher le bootloader.</li>
 </ul>
+<h2 id="conclusion">Conclusion</h2>
+<p>Cette partie à montrer une vue haut niveau du software présent dans les lampes, et des points de sécurité et design principaux lors du développement.</p>
+<p>C&rsquo;était la dernière partie du processus de création et protypage.
+La <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p6/">prochaine partie</a> concernera l&rsquo;industrialisation de la conception, et la fabrication des 200 premières lanternes.</p>
           
           
 
@@ -797,28 +802,28 @@ Si l’USB est branché, on peut utiliser le fil VBUS comme alimentation de seco
             <div class="see-also-list">
               
                 <a href="/post/lamp-da_2_p7/" class="see-also-item">
-                  <span class="see-also-item-title">Lampda - Partie 7</span>
-                  <span class="see-also-item-subtitle">Créer un produit embarqué industriel</span>
+                  <span class="see-also-item-title">| Lampda - Partie 7</span>
+                  
                 </a>
               
                 <a href="/post/lamp-da_2_p6/" class="see-also-item">
-                  <span class="see-also-item-title">Lampda - Partie 6</span>
-                  <span class="see-also-item-subtitle">Créer un produit embarqué industriel</span>
+                  <span class="see-also-item-title">| Lampda - Partie 6</span>
+                  
                 </a>
               
                 <a href="/post/lamp-da_2_p4/" class="see-also-item">
-                  <span class="see-also-item-title">Lampda - Partie 4</span>
-                  <span class="see-also-item-subtitle">Créer un produit embarqué industriel</span>
+                  <span class="see-also-item-title">| Lampda - Partie 4</span>
+                  
                 </a>
               
                 <a href="/post/lamp-da_2_p3/" class="see-also-item">
-                  <span class="see-also-item-title">Lampda - Partie 3</span>
-                  <span class="see-also-item-subtitle">Créer un produit embarqué industriel</span>
+                  <span class="see-also-item-title">| Lampda - Partie 3</span>
+                  
                 </a>
               
                 <a href="/post/lamp-da_2_p2/" class="see-also-item">
-                  <span class="see-also-item-title">Lampda - Partie 2</span>
-                  <span class="see-also-item-subtitle">Créer un produit embarqué industriel</span>
+                  <span class="see-also-item-title">| Lampda - Partie 2</span>
+                  
                 </a>
               
             </div>
@@ -887,6 +892,7 @@ Si l’USB est branché, on peut utiliser le fil VBUS comme alimentation de seco
         <li><a href="#gestion-des-modes-de-sécurité">Gestion des modes de sécurité</a></li>
       </ul>
     </li>
+    <li><a href="#conclusion">Conclusion</a></li>
   </ul>
 </nav></nav>
   </div>
