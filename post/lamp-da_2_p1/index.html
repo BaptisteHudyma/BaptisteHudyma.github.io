@@ -132,16 +132,16 @@
 
 
 <meta property="og:url" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p1/">
-  <meta property="og:site_name" content="HUB Logs">
-  <meta property="og:title" content="Lampda - Partie 1">
-  <meta property="og:description" content="Partie 1 - Post-mortem des lanternes V0, Objectifs et spécifications des lanternes V1.">
-  <meta property="og:locale" content="fr">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2025-02-01T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-02-01T00:00:00+00:00">
-    <meta property="article:tag" content="Electronic">
-    <meta property="article:tag" content="Design">
+	<meta property="og:site_name" content="HUB Logs">
+	<meta property="og:title" content="Lampda - Partie 1">
+	<meta property="og:description" content="Partie 1 - Post-mortem des lanternes V0, Objectifs et spécifications des lanternes V1.">
+	<meta property="og:locale" content="fr">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2025-02-01T00:00:00+00:00">
+		<meta property="article:modified_time" content="2025-02-01T00:00:00+00:00">
+		<meta property="article:tag" content="Electronic">
+		<meta property="article:tag" content="Design">
 <link rel="canonical" href="https://BaptisteHudyma.github.io/post/lamp-da_2_p1/" />
   <meta name="twitter:title" content="Lampda - Partie 1" />
   <meta name="twitter:description" content="Créer un produit embarqué industriel">
@@ -149,7 +149,7 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.161.1">
+<meta name="generator" content="Hugo 0.165.0">
 <link rel="alternate" href="https://BaptisteHudyma.github.io/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
@@ -385,181 +385,181 @@ Elle sera construite autour d&rsquo;un unique PCB qui remplacera l&rsquo;ensembl
 <h3 id="must-have-requis">Must have (Requis)</h3>
 <p>Voici les fonctions <strong>non négociables</strong> que je veux avoir dans le système :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Domaine</th>
-          <th>Critère</th>
-          <th>Métrique</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Éclairage</td>
-          <td>Version monocouleur (jaune bougie)</td>
-          <td>≥ 2000 lumens, CRI &gt; 90</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Version RGB adressable</td>
-          <td>≥ 100 px/m, CRI &gt; 90, pixels contrôlables individuellement</td>
-      </tr>
-      <tr>
-          <td>Autonomie</td>
-          <td>Fonctionnement continu</td>
-          <td>≥ 5 heures</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Veille système</td>
-          <td>≥ 6 mois</td>
-      </tr>
-      <tr>
-          <td>Environnement</td>
-          <td>Résistance IP</td>
-          <td>IP44 min. (référence non certifiée)</td>
-      </tr>
-      <tr>
-          <td>Mécanique</td>
-          <td>Dimensions max</td>
-          <td>H &lt; 15 cm, Ø &lt; 8 cm</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Masse totale</td>
-          <td>&lt; 500 g</td>
-      </tr>
-      <tr>
-          <td>Attache</td>
-          <td>Point d&rsquo;accroche</td>
-          <td>Supporte ≥ 5 kg en traction</td>
-      </tr>
-      <tr>
-          <td>Énergie</td>
-          <td>Recharge &amp; MAJ</td>
-          <td>Port unique (USB-C recommandé)</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Monitoring batterie</td>
-          <td>Tension, courant, température, SOH (State Of Charge)</td>
-      </tr>
-      <tr>
-          <td>UX</td>
-          <td>Interface</td>
-          <td>Intuitive, sans nécessiter de documentation</td>
-      </tr>
-      <tr>
-          <td>Fiabilité</td>
-          <td>Durée de vie</td>
-          <td>≥ 3 ans d&rsquo;utilisation normale</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Domaine</th>
+					<th>Critère</th>
+					<th>Métrique</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Éclairage</td>
+					<td>Version monocouleur (jaune bougie)</td>
+					<td>≥ 2000 lumens, CRI &gt; 90</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Version RGB adressable</td>
+					<td>≥ 100 px/m, CRI &gt; 90, pixels contrôlables individuellement</td>
+			</tr>
+			<tr>
+					<td>Autonomie</td>
+					<td>Fonctionnement continu</td>
+					<td>≥ 5 heures</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Veille système</td>
+					<td>≥ 6 mois</td>
+			</tr>
+			<tr>
+					<td>Environnement</td>
+					<td>Résistance IP</td>
+					<td>IP44 min. (référence non certifiée)</td>
+			</tr>
+			<tr>
+					<td>Mécanique</td>
+					<td>Dimensions max</td>
+					<td>H &lt; 15 cm, Ø &lt; 8 cm</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Masse totale</td>
+					<td>&lt; 500 g</td>
+			</tr>
+			<tr>
+					<td>Attache</td>
+					<td>Point d&rsquo;accroche</td>
+					<td>Supporte ≥ 5 kg en traction</td>
+			</tr>
+			<tr>
+					<td>Énergie</td>
+					<td>Recharge &amp; MAJ</td>
+					<td>Port unique (USB-C recommandé)</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Monitoring batterie</td>
+					<td>Tension, courant, température, SOC (State Of Charge)</td>
+			</tr>
+			<tr>
+					<td>UX</td>
+					<td>Interface</td>
+					<td>Intuitive, sans nécessiter de documentation</td>
+			</tr>
+			<tr>
+					<td>Fiabilité</td>
+					<td>Durée de vie</td>
+					<td>≥ 3 ans d&rsquo;utilisation normale</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="should-have-souhaité">Should have (Souhaité)</h3>
 <p>Voici les fonctions supplémentaires <strong>désirées, mais pas nécessaires</strong>, dont les métriques peuvent varier :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Domaine</th>
-          <th>Critère</th>
-          <th>Métrique</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Batterie</td>
-          <td>Type</td>
-          <td>Li-ion non protégé</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Temps de charge</td>
-          <td>≤ 10 heures</td>
-      </tr>
-      <tr>
-          <td>Fabrication</td>
-          <td>Temps de construction</td>
-          <td>≤ 1 heure (assemblage)</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Coût des composants</td>
-          <td>≤ 100 €</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Outils de fabrication</td>
-          <td>Aucun outil spécialisé</td>
-      </tr>
-      <tr>
-          <td>Mécanique</td>
-          <td>Résistance aux chutes</td>
-          <td>≥ 1 m sur béton</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Entretien</td>
-          <td>Démontage non destructif</td>
-      </tr>
-      <tr>
-          <td>Électronique</td>
-          <td>Bus de communication</td>
-          <td>I2C / SPI / UART (à choisir selon MCU)</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Domaine</th>
+					<th>Critère</th>
+					<th>Métrique</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Batterie</td>
+					<td>Type</td>
+					<td>Li-ion non protégé</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Temps de charge</td>
+					<td>≤ 10 heures</td>
+			</tr>
+			<tr>
+					<td>Fabrication</td>
+					<td>Temps de construction</td>
+					<td>≤ 1 heure (assemblage)</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Coût des composants</td>
+					<td>≤ 100 €</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Outils de fabrication</td>
+					<td>Aucun outil spécialisé</td>
+			</tr>
+			<tr>
+					<td>Mécanique</td>
+					<td>Résistance aux chutes</td>
+					<td>≥ 1 m sur béton</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Entretien</td>
+					<td>Démontage non destructif</td>
+			</tr>
+			<tr>
+					<td>Électronique</td>
+					<td>Bus de communication</td>
+					<td>I2C / SPI / UART (à choisir selon MCU)</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="nice-to-have-optionnel">Nice to have (Optionnel)</h3>
 <p>Voici les fonctions supplémentaires, <strong>pas nécessaires au produit final</strong>, mais intéressantes, à ajouter au besoin :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Domaine</th>
-          <th>Critère</th>
-          <th>Métrique</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Fonctions spéciales</td>
-          <td>Powerbank</td>
-          <td>Fonction Powerbank, avec charge rapide (PowerDelivery/QuickCharge)</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Capteurs</td>
-          <td>Son, humidité, magnétisme&hellip;</td>
-      </tr>
-      <tr>
-          <td>Connectivité</td>
-          <td>Sans fil</td>
-          <td>Commande à distance possible</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td></td>
-          <td>Maillage réseau (mesh) entre lanternes</td>
-      </tr>
-      <tr>
-          <td>Personnalisation</td>
-          <td>Code</td>
-          <td>Firmware personnalisable par l&rsquo;utilisateur</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Animations</td>
-          <td>Animations personnalisables</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Différenciation</td>
-          <td>Personnalisation esthétique/visible par l&rsquo;utilisateur</td>
-      </tr>
-      <tr>
-          <td>Environnement</td>
-          <td>Résistance IP</td>
-          <td>IP67 minimum : étanche a l&rsquo;eau et poussière</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Domaine</th>
+					<th>Critère</th>
+					<th>Métrique</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Fonctions spéciales</td>
+					<td>Powerbank</td>
+					<td>Fonction Powerbank, avec charge rapide (PowerDelivery/QuickCharge)</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Capteurs</td>
+					<td>Son, humidité, magnétisme&hellip;</td>
+			</tr>
+			<tr>
+					<td>Connectivité</td>
+					<td>Sans fil</td>
+					<td>Commande à distance possible</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td></td>
+					<td>Maillage réseau (mesh) entre lanternes</td>
+			</tr>
+			<tr>
+					<td>Personnalisation</td>
+					<td>Code</td>
+					<td>Firmware personnalisable par l&rsquo;utilisateur</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Animations</td>
+					<td>Animations personnalisables</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Différenciation</td>
+					<td>Personnalisation esthétique/visible par l&rsquo;utilisateur</td>
+			</tr>
+			<tr>
+					<td>Environnement</td>
+					<td>Résistance IP</td>
+					<td>IP67 minimum : étanche a l&rsquo;eau et poussière</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="vue-haut-niveau">Vue haut niveau</h3>
 
@@ -885,7 +885,7 @@ Elle sera construite autour d&rsquo;un unique PCB qui remplacera l&rsquo;ensembl
         </p>
         
         <p class="credits theme-by text-muted">
-          Carbure avec <a href="https://gohugo.io">Hugo v0.161.1</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          Carbure avec <a href="https://gohugo.io">Hugo v0.165.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>

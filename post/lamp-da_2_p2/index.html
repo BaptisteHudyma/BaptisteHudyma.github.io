@@ -31,7 +31,7 @@
 
   <title>Lampda - Partie 2 - Hu B</title>
 
-  <meta name="description" content="Créer un produit embarqué industriel">
+  <meta name="description" content="Choix techniques (Créer un produit embarqué industriel)">
   <meta name="author" content="Baptiste Hudyma"/><script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -127,30 +127,30 @@
     "name": "HUB Logs"
   },
   "timeRequired": "PT28M",
-  "wordCount": 5823
+  "wordCount": 5946
 }
 </script>
 
 
 <meta property="og:url" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p2/">
-  <meta property="og:site_name" content="HUB Logs">
-  <meta property="og:title" content="Lampda - Partie 2">
-  <meta property="og:description" content="Partie 2 - Choix techniques">
-  <meta property="og:locale" content="fr">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2025-03-01T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-03-01T00:00:00+00:00">
-    <meta property="article:tag" content="Electronic">
-    <meta property="article:tag" content="Design">
+	<meta property="og:site_name" content="HUB Logs">
+	<meta property="og:title" content="Lampda - Partie 2">
+	<meta property="og:description" content="Partie 2 - Choix techniques">
+	<meta property="og:locale" content="fr">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2025-03-01T00:00:00+00:00">
+		<meta property="article:modified_time" content="2025-03-01T00:00:00+00:00">
+		<meta property="article:tag" content="Electronic">
+		<meta property="article:tag" content="Design">
 <link rel="canonical" href="https://BaptisteHudyma.github.io/post/lamp-da_2_p2/" />
   <meta name="twitter:title" content="Lampda - Partie 2" />
-  <meta name="twitter:description" content="Créer un produit embarqué industriel">
+  <meta name="twitter:description" content="Choix techniques (Créer un produit embarqué industriel)">
   <meta name="twitter:image" content="https://BaptisteHudyma.github.io/img/github_profile.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.161.1">
+<meta name="generator" content="Hugo 0.165.0">
 <link rel="alternate" href="https://BaptisteHudyma.github.io/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
@@ -302,7 +302,7 @@
               
 
   
-    <h2 class="post-subheading">Créer un produit embarqué industriel</h2>
+    <h2 class="post-subheading">Choix techniques (Créer un produit embarqué industriel)</h2>
   
 
 
@@ -316,7 +316,7 @@
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;5823&nbsp;mots
+    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;5946&nbsp;mots
   
   
   
@@ -431,9 +431,9 @@ De plus la plupart des rubans LED sont équipés d&rsquo;un dos autocollant, ce 
 Ils sont également sectionnables tous les quelques centimètres, et visuellement jolis pour les <strong>versions COB</strong>.</p>
 <p>Les rubans sont aussi majoritairement <strong>pilotables en CV</strong> (constant voltage) plutôt que CC (constant current), ce qui est plus facile à calibrer pour une alimentation électronique.</p>
 <p>Afin de réduire la taille des composants électriques, le courant utilisé devra rester faible (&lt; trois ampères), ce qui implique une tension d&rsquo;alimentation plus élevée.
-De plus, l&rsquo;intensité lumineuse ne doit pas chuter sur la distance du ruban, ce qui tant à arriver avec des tensions plus basses (&lt; 9 V) sur de longs rubans.
+De plus, l&rsquo;intensité lumineuse ne doit pas chuter sur la distance du ruban, ce qui tend à arriver avec des tensions plus basses (&lt; 9 V) sur de longs rubans.
 Cela peut être résolu en soudant une alimentation des deux cotés, mais ça ajoutera des contraintes structurelles et d&rsquo;assemblage en plus.</p>
-<p>Mon choix se porte donc sur <strong>des rubans 12 V</strong>, plus simples à gérer que du 24 V avec l&rsquo;électronique que je prévois d&rsquo;utiliser, et qui ne nécessiteront pas d&rsquo;être alimentés par les deux bouts.</p>
+<p>Mon choix se porte donc sur <strong>des rubans 12 V</strong>, plus simples à gérer que du 24 V avec l&rsquo;électronique que je prévois d&rsquo;utiliser, et qui ne nécessiteront pas d&rsquo;être alimentés par les deux bouts comme avec des rubans 5 V.</p>
 <p>L&rsquo;équation pour le maximum de la longueur d&rsquo;un ruban enroulé autour d&rsquo;un tube sera :</p>
 <p>$$
 L \leq \frac{H}{p} \cdot \pi \cdot D
@@ -454,34 +454,34 @@ Un ruban plus fin conduira moins bien la puissance et dissipera moins bien la ch
 <h4 id="mesures-réelles">Mesures réelles</h4>
 <p>Mesures réelles sur des échantillons de ruban jaune sur banc d&rsquo;essai, longueur de 2.5 m :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Luminosité</th>
-          <th>Voltage</th>
-          <th>Ampérage</th>
-          <th>Puissance</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Minimum</td>
-          <td>9.5 V</td>
-          <td>0.05 A</td>
-          <td>0.475 W</td>
-      </tr>
-      <tr>
-          <td><strong>Typique</strong></td>
-          <td>10.88 V</td>
-          <td>0.35 A</td>
-          <td><strong>3.8 W</strong></td>
-      </tr>
-      <tr>
-          <td>Maximum</td>
-          <td>12 V</td>
-          <td>1.35 A</td>
-          <td>16.2 W</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Luminosité</th>
+					<th>Voltage</th>
+					<th>Ampérage</th>
+					<th>Puissance</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Minimum</td>
+					<td>9.5 V</td>
+					<td>0.05 A</td>
+					<td>0.475 W</td>
+			</tr>
+			<tr>
+					<td><strong>Typique</strong></td>
+					<td>10.88 V</td>
+					<td>0.35 A</td>
+					<td><strong>3.8 W</strong></td>
+			</tr>
+			<tr>
+					<td>Maximum</td>
+					<td>12 V</td>
+					<td>1.35 A</td>
+					<td>16.2 W</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="lanterne-colorée">Lanterne colorée</h3>
 <p>Pour la lanterne colorée, je veux au moins 100 L/m pour avoir un résultat visuellement plaisant et facile à installer.
@@ -493,65 +493,65 @@ Utiliser un ruban plus fin reviendra aussi à utiliser plus de ruban lorsqu&rsqu
 <p>Le choix aurait également pu être un ruban identique de 240 L/m, mais son prix était prohibitif par rapport à la différence visuelle, et la documentation en plus peu fiable sur ses caractéristiques physiques, et la mémoire nécessaire augmente rapidement.</p>
 <p>La longueur du ruban sera $L ≤ 19634.375 / 5$, c&rsquo;est-à-dire $L ≤ 3926.875 mm$.</p>
 <p>La lampe colorée sera donc équipée d&rsquo;un <strong>ruban de 4 mètres</strong>, ce qui donnera $4 m * 160 L/m$ = <strong>640 Leds individuellement contrôlables</strong>.</p>
-<p>Sa consommation sera donc de $4 m * 0.42 A/m = 31.68 A$, autrement dit en Watt $1.68 * 12 V = 20 W$.</p>
+<p>Sa consommation sera donc de $4 m * 0.42 A/m = 1.68 A$, autrement dit en Watt $1.68 A × 12 V = 20 W$.</p>
 <h4 id="mesures-réelles-1">Mesures réelles</h4>
 <p>Mesures réelles sur des échantillons de ruban RGB sur banc d&rsquo;essai, programmé en blanc (pire cas), longueur de 4M :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Luminosité</th>
-          <th>Voltage</th>
-          <th>Ampérage</th>
-          <th>Puissance</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Minimum</td>
-          <td>12 V</td>
-          <td>0.07 A</td>
-          <td>0.845 W</td>
-      </tr>
-      <tr>
-          <td><strong>Typique</strong></td>
-          <td>12 V</td>
-          <td>0.65 A</td>
-          <td><strong>7.8 W</strong></td>
-      </tr>
-      <tr>
-          <td>Maximum</td>
-          <td>12 V</td>
-          <td>2.6 A</td>
-          <td>31.2 W</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Luminosité</th>
+					<th>Voltage</th>
+					<th>Ampérage</th>
+					<th>Puissance</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Minimum</td>
+					<td>12 V</td>
+					<td>0.07 A</td>
+					<td>0.845 W</td>
+			</tr>
+			<tr>
+					<td><strong>Typique</strong></td>
+					<td>12 V</td>
+					<td>0.65 A</td>
+					<td><strong>7.8 W</strong></td>
+			</tr>
+			<tr>
+					<td>Maximum</td>
+					<td>12 V</td>
+					<td>2.6 A</td>
+					<td>31.2 W</td>
+			</tr>
+	</tbody>
 </table>
 <p>La vraie densité de Leds est plutôt de 162.6 L/m.</p>
 <h3 id="consommation-typique">Consommation typique</h3>
 <p>Résumé des caractéristiques des rubans et la puissance demandée pour un temps d&rsquo;utilisation de 5H :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Type</th>
-          <th>Consommation typique</th>
-          <th>Consommation maximum</th>
-          <th>Puissance d&rsquo;alimentation pour 5H d&rsquo;utilisation typique</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Jaune</td>
-          <td>3.8 W</td>
-          <td>16.2 W</td>
-          <td>19 WH</td>
-      </tr>
-      <tr>
-          <td>Colorée</td>
-          <td>7.8 W</td>
-          <td>31.2 W</td>
-          <td>39 WH</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Type</th>
+					<th>Consommation typique</th>
+					<th>Consommation maximum</th>
+					<th>Puissance d&rsquo;alimentation pour 5H d&rsquo;utilisation typique</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Jaune</td>
+					<td>3.8 W</td>
+					<td>16.2 W</td>
+					<td>19 WH</td>
+			</tr>
+			<tr>
+					<td>Colorée</td>
+					<td>7.8 W</td>
+					<td>31.2 W</td>
+					<td>39 WH</td>
+			</tr>
+	</tbody>
 </table>
 
 
@@ -624,37 +624,37 @@ Ce type de gaine est plutôt utilisé comme wrap de batterie Li-ion, et retient 
 En imaginant un rendement minimum de 90%, ça demande une batterie de <strong>43 WH minimum</strong>.</p>
 <p>Comparaison des formats de batteries li-ion :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Format</th>
-          <th>Diamètre (mm)</th>
-          <th>Hauteur (mm)</th>
-          <th>Capacité (AH)</th>
-          <th>Voltage type (V)</th>
-          <th>C rate</th>
-          <th>Prix (€)</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>18650</td>
-          <td>18</td>
-          <td>65</td>
-          <td>2 - 3.5</td>
-          <td>3.7</td>
-          <td>0.2 - 1</td>
-          <td>0.9 - 9</td>
-      </tr>
-      <tr>
-          <td>21700</td>
-          <td>21</td>
-          <td>70</td>
-          <td>3 - 5</td>
-          <td>3.7</td>
-          <td>1 - 4</td>
-          <td>1.4 - 10</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Format</th>
+					<th>Diamètre (mm)</th>
+					<th>Hauteur (mm)</th>
+					<th>Capacité (AH)</th>
+					<th>Voltage type (V)</th>
+					<th>C rate</th>
+					<th>Prix (€)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>18650</td>
+					<td>18</td>
+					<td>65</td>
+					<td>2 - 3.5</td>
+					<td>3.7</td>
+					<td>0.2 - 1</td>
+					<td>0.9 - 9</td>
+			</tr>
+			<tr>
+					<td>21700</td>
+					<td>21</td>
+					<td>70</td>
+					<td>3 - 5</td>
+					<td>3.7</td>
+					<td>1 - 4</td>
+					<td>1.4 - 10</td>
+			</tr>
+	</tbody>
 </table>
 <p>Possibilités de configuration selon le tube choisi :</p>
 <ul>
@@ -662,64 +662,64 @@ En imaginant un rendement minimum de 90%, ça demande une batterie de <strong>43
 <li>3 x 21700 Li-ion, maximum a environ 5 AH par cellule, c’est-à-dire 3 * 3.7 V * 5 AH = <strong>55.5 WH</strong></li>
 </ul>
 <table>
-  <thead>
-      <tr>
-          <th>Type de batterie</th>
-          <th>Capacité (WH)</th>
-          <th>Configuration</th>
-          <th>voltage min (V)</th>
-          <th>voltage standard (V)</th>
-          <th>voltage max (V)</th>
-          <th>Ratio de conversion à 12 V</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>4x18650</td>
-          <td>51.8</td>
-          <td>1S4P</td>
-          <td>3</td>
-          <td>3.7</td>
-          <td>4.2</td>
-          <td>285% - 400%</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td></td>
-          <td>2S2P</td>
-          <td>6</td>
-          <td>7.4</td>
-          <td>8.4</td>
-          <td>143% - 200%</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td></td>
-          <td>4S1P</td>
-          <td>12</td>
-          <td>14.8</td>
-          <td>16.8</td>
-          <td><strong>71% - 100%</strong></td>
-      </tr>
-      <tr>
-          <td>3x21700</td>
-          <td>55.5</td>
-          <td>1S3P</td>
-          <td>3</td>
-          <td>3.7</td>
-          <td>4.2</td>
-          <td>285% - 400%</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td></td>
-          <td>3S1P</td>
-          <td>9</td>
-          <td>11.1</td>
-          <td>12.6</td>
-          <td><strong>95% - 133%</strong></td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Type de batterie</th>
+					<th>Capacité (WH)</th>
+					<th>Configuration</th>
+					<th>voltage min (V)</th>
+					<th>voltage standard (V)</th>
+					<th>voltage max (V)</th>
+					<th>Ratio de conversion à 12 V</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>4x18650</td>
+					<td>51.8</td>
+					<td>1S4P</td>
+					<td>3</td>
+					<td>3.7</td>
+					<td>4.2</td>
+					<td>285% - 400%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td></td>
+					<td>2S2P</td>
+					<td>6</td>
+					<td>7.4</td>
+					<td>8.4</td>
+					<td>143% - 200%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td></td>
+					<td>4S1P</td>
+					<td>12</td>
+					<td>14.8</td>
+					<td>16.8</td>
+					<td><strong>71% - 100%</strong></td>
+			</tr>
+			<tr>
+					<td>3x21700</td>
+					<td>55.5</td>
+					<td>1S3P</td>
+					<td>3</td>
+					<td>3.7</td>
+					<td>4.2</td>
+					<td>285% - 400%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td></td>
+					<td>3S1P</td>
+					<td>9</td>
+					<td>11.1</td>
+					<td>12.6</td>
+					<td><strong>95% - 133%</strong></td>
+			</tr>
+	</tbody>
 </table>
 <p>Li-ion 3S ou 4S pour maximiser l’efficacité autour de 12V : la conversion sera plus efficace s&rsquo;il y a peu de différence de voltage.</p>
 <p>La configuration <strong>4S1P est théoriquement la meilleure</strong> d’un point de vue électronique, car elle a seulement besoin d’un buck converter et est plus proche que les autres configurations du voltage cible.
@@ -736,28 +736,28 @@ Cette configuration nécessite par contre un circuit buck/boost pour convertir u
 Son nom devrait être 46800 pour suivre les conventions, mais elle a été créée par Tesla qui font vraiment ce qu&rsquo;ils veulent.</p>
 <p>Initiallement réservée aux véhicules électriques, elle serait idéale pour une lanterne :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Format</th>
-          <th>Diamètre (mm)</th>
-          <th>Hauteur (mm)</th>
-          <th>Capacité (AH)</th>
-          <th>Voltage type (V)</th>
-          <th>C rate</th>
-          <th>Prix (€)</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>4680</td>
-          <td>46</td>
-          <td>80</td>
-          <td>15 - 20</td>
-          <td>3.7</td>
-          <td>1</td>
-          <td>17 - 28</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Format</th>
+					<th>Diamètre (mm)</th>
+					<th>Hauteur (mm)</th>
+					<th>Capacité (AH)</th>
+					<th>Voltage type (V)</th>
+					<th>C rate</th>
+					<th>Prix (€)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>4680</td>
+					<td>46</td>
+					<td>80</td>
+					<td>15 - 20</td>
+					<td>3.7</td>
+					<td>1</td>
+					<td>17 - 28</td>
+			</tr>
+	</tbody>
 </table>
 <p>Pour le moment leur prix est très élevé, mais ce format commence à être adopté à plus grande échelle.
 Il offre une capacité d&rsquo;environ <strong>74 WH</strong>, ce qui est absolument fou à cette échelle !</p>
@@ -822,52 +822,52 @@ Utiliser un wrap non transparent permettrait de vérifier visuellement qu&rsquo;
 <p>Conclusion: <strong>pack de batterie pouvant donner jusqu’à 14.4 A pic, 54.7 WH de capacité</strong> (4.93 A/H * 3.7 V * 3).</p>
 <p>Durée de fonctionnement estimée :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Lampe</th>
-          <th>Luminosité</th>
-          <th>Consommation (W)</th>
-          <th>Durée (optimiste)</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Jaune</td>
-          <td>Minimum</td>
-          <td>0.475</td>
-          <td>115H</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><strong>Typique</strong></td>
-          <td>3.8</td>
-          <td><strong>14.4H</strong></td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Maximum</td>
-          <td>16.2</td>
-          <td>3.4H</td>
-      </tr>
-      <tr>
-          <td>Colorée</td>
-          <td>Minimum</td>
-          <td>0.84</td>
-          <td>65H</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><strong>Typique</strong></td>
-          <td>7.8</td>
-          <td><strong>7H</strong></td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>Maximum</td>
-          <td>31.2</td>
-          <td>1.75H</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Lampe</th>
+					<th>Luminosité</th>
+					<th>Consommation (W)</th>
+					<th>Durée (optimiste)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Jaune</td>
+					<td>Minimum</td>
+					<td>0.475</td>
+					<td>115H</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><strong>Typique</strong></td>
+					<td>3.8</td>
+					<td><strong>14.4H</strong></td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Maximum</td>
+					<td>16.2</td>
+					<td>3.4H</td>
+			</tr>
+			<tr>
+					<td>Colorée</td>
+					<td>Minimum</td>
+					<td>0.84</td>
+					<td>65H</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><strong>Typique</strong></td>
+					<td>7.8</td>
+					<td><strong>7H</strong></td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Maximum</td>
+					<td>31.2</td>
+					<td>1.75H</td>
+			</tr>
+	</tbody>
 </table>
 <p>Ce sont des estimations qui ignorent les pertes, mais sont indicatives du fait que les batteries choisies correspondent aux objectifs d&rsquo;autonomie.</p>
 <p>Dans la réalité, les batteries ne seront pas utilisées à 100% de leur capacité non plus pour optimiser leur durée de vie.</p>
@@ -914,7 +914,8 @@ Il peut également gérer jusqu&rsquo;à 20 V 6 A (c.-à-d. 120 W), ce qui est a
 Associé à notre composant de négociation USB PD, <strong>la lampe pourra donc faire batterie externe</strong>.</p>
 <h3 id="équilibreur-de-batteries">Équilibreur de batteries</h3>
 <p>Avec le chargeur, il faut prévoir un composant pour équilibrer les batteries entre elle, pour qu’elles restent toujours a la même différence de voltage.
-Un équilibreur est obligatoire quand on utilise plusieurs batteries en série.</p>
+Un équilibreur est obligatoire quand on utilise plusieurs batteries en série.
+Les petites différences physique des batteries les conduira forcément à être déséquilibrées à la longue.</p>
 
 
 <div class="box fancy-figure caption-position-bottom caption-effect-fade center" >
@@ -978,9 +979,12 @@ Il peut produire une tension programmable entre 3 V et 20 V, avec un maximum de 
 
 
 <p>Le premier prototype utilisait une low side gate, plus avantageuse niveau puissance et composants.</p>
-<p>Cette low side gate a produit des cas où j’ai vu des fuites de puissance par les fils de signal de mes Leds, ce qui a brulè plusieurs circuits.</p>
+<p>Cette low side gate a produit des cas où j’ai vu des fuites de puissance par les fils de signal de mes Leds, ce qui a brulé plusieurs circuits.</p>
 <p>La high side gate est bien plus sûre, car elle isole complètement les Leds, sans possibilité de fuite de courant.
 Elle est cependant un peu moins efficace et produit une petite baisse de tension et un échauffement quand le courant est fort.</p>
+<p>En résumé, une low side gate connecte et déconnecte la charge a la masse, en laissant toujours le côté allimenté connecté.
+C&rsquo;est sans conséquences dans la plupart des cas, mais avec les Leds indexables, qui utilisent un fil de signal en plus, le courant trouvait un chemin a travers les leds jusqu&rsquo;à la masse, détruisant ainsi des Leds et la GPIO reliée au fil de signal.
+Une high side gate déconnecte directement le côté alimenté, ce qui ne laisse aucune possibilité d&rsquo;erreur à l&rsquo;avenir.</p>
 <p><a href="https://www.baldengineer.com/low-side-vs-high-side-transistor-switch.html">Notes sur les Low/High side gates</a></p>
 <p>La porte pour le port USB a été choisi parmi les composants standard pour ce genre d&rsquo;applications :
 <a href="https://www.microchip.com/en-us/product/UCS3205">Composant UCS3205T-E/Q8A</a></p>
@@ -1047,7 +1051,8 @@ Malheureusement, la version QFN n&rsquo;a pas de pins USB D+ et D-, ce qui la re
 <p>J&rsquo;ai donc fait mon design autour de la version aQFN, qui est le meilleur équilibre coût/fonctionnalité.</p>
 <p>Les modes de connectivité (eg: Bluetooth) ne sont pas obligatoires, ce qui ferait tomber la consommation et permettrait d’enlever l’antenne, qui coute relativement cher et prend de la place.
 J&rsquo;ai décidé de la garder quand même pour laisser plus d&rsquo;options aux développeurs.</p>
-<p>Le fait d&rsquo;avoir plus de GPIO disponibles sur le microcontrôleur que nécessaire m&rsquo;a donné la possibilité d&rsquo;ajouter des GPIO libres, ce qui transforme le PCB d&rsquo;un contrôleur de lampe à une <strong>carte programmable générique pouvant gérer un pack de batteries 3S, avec sortie de puissance programmable</strong>.</p>
+<p>Le fait d&rsquo;avoir plus de GPIO disponibles sur le microcontrôleur que nécessaire m&rsquo;a donné la possibilité d&rsquo;ajouter des GPIO libres, ce qui transforme le PCB d&rsquo;un contrôleur de lampe à une <strong>carte programmable générique pouvant gérer un pack de batteries 3S, avec sortie de puissance programmable</strong>.
+Cela permettra de réutiliser ce PCB pour d&rsquo;autres projets, en évitant une nouvelle phase de développement électronique.</p>
 <h3 id="signal-usb">Signal USB</h3>
 <p>L’entrée USB du microcontrôleur ne supporte que de 4.2 V à 5.5 V, mais avec la négociation PD le rail VBUS peut monter jusqu’à 20 V.</p>
 <p>Il faut donc un convertisseur qui prend de 5 V à 20 V et sort un signal entre 4.2 V et 5.5 V.</p>
@@ -1069,55 +1074,55 @@ Cette porte permettra en plus de réinitialiser ces composants en cas de crash.<
 <h2 id="interface-utilisateur">Interface utilisateur</h2>
 <p>Afin de maximiser la durée de vie et la solidité de la lampe, le point de contrôle doit être le plus solide possible.</p>
 <table>
-  <thead>
-      <tr>
-          <th>Type</th>
-          <th>Solidité / 5</th>
-          <th>Qualité d&rsquo;utilisation / 5</th>
-          <th>Sureté / 5</th>
-          <th>Durabilité / 5</th>
-          <th>Efficacité énergétique / 5</th>
-          <th>Moyenne</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Potentiomètre</td>
-          <td>1</td>
-          <td>4</td>
-          <td>5</td>
-          <td>3</td>
-          <td>2</td>
-          <td>3</td>
-      </tr>
-      <tr>
-          <td>Bouton Tactile</td>
-          <td>5</td>
-          <td>3</td>
-          <td>1</td>
-          <td>5</td>
-          <td>1</td>
-          <td>3</td>
-      </tr>
-      <tr>
-          <td>Potentiomètre + bouton</td>
-          <td>1</td>
-          <td>5</td>
-          <td>5</td>
-          <td>4</td>
-          <td>4</td>
-          <td>3.8</td>
-      </tr>
-      <tr>
-          <td>Bouton poussoir</td>
-          <td>4</td>
-          <td>3</td>
-          <td>5</td>
-          <td>4</td>
-          <td>5</td>
-          <td>4.2</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Type</th>
+					<th>Solidité / 5</th>
+					<th>Qualité d&rsquo;utilisation / 5</th>
+					<th>Sureté / 5</th>
+					<th>Durabilité / 5</th>
+					<th>Efficacité énergétique / 5</th>
+					<th>Moyenne</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Potentiomètre</td>
+					<td>1</td>
+					<td>4</td>
+					<td>5</td>
+					<td>3</td>
+					<td>2</td>
+					<td>3</td>
+			</tr>
+			<tr>
+					<td>Bouton Tactile</td>
+					<td>5</td>
+					<td>3</td>
+					<td>1</td>
+					<td>5</td>
+					<td>1</td>
+					<td>3</td>
+			</tr>
+			<tr>
+					<td>Potentiomètre + bouton</td>
+					<td>1</td>
+					<td>5</td>
+					<td>5</td>
+					<td>4</td>
+					<td>4</td>
+					<td>3.8</td>
+			</tr>
+			<tr>
+					<td>Bouton poussoir</td>
+					<td>4</td>
+					<td>3</td>
+					<td>5</td>
+					<td>4</td>
+					<td>5</td>
+					<td>4.2</td>
+			</tr>
+	</tbody>
 </table>
 <p>Détail des catégories :</p>
 <ul>
@@ -1165,115 +1170,115 @@ Les capteurs doivent fonctionner dans un environnement scellé (l&rsquo;intérie
 <h2 id="résumé-des-choix-techniques">Résumé des choix techniques</h2>
 <p>Résumé des choix d&rsquo;ensemble :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Composant</th>
-          <th>Fonction principale</th>
-          <th>Pourquoi ce choix</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Tube PVC</td>
-          <td>Châssis principal</td>
-          <td>Facile à sourcer, solide, léger, pas conducteur</td>
-      </tr>
-      <tr>
-          <td>Ruban Leds COB 12V</td>
-          <td>Éclairage</td>
-          <td>Autocollant, voltage élevé, joli</td>
-      </tr>
-      <tr>
-          <td>Gaine thermorétractable transparente</td>
-          <td>Protection des Leds</td>
-          <td>Léger, durable, agréable en main</td>
-      </tr>
-      <tr>
-          <td>Batteries 21700</td>
-          <td>Alimentation</td>
-          <td>Techno mature, bonne densité énergétique</td>
-      </tr>
-      <tr>
-          <td>Port USB-C en facade</td>
-          <td>Charge / Mise à jour</td>
-          <td>Étanche, robuste, générique</td>
-      </tr>
-      <tr>
-          <td>Bouton RGB</td>
-          <td>Interface utilisateur</td>
-          <td>Intègre indicateur + commande, étanche, robuste</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Composant</th>
+					<th>Fonction principale</th>
+					<th>Pourquoi ce choix</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Tube PVC</td>
+					<td>Châssis principal</td>
+					<td>Facile à sourcer, solide, léger, pas conducteur</td>
+			</tr>
+			<tr>
+					<td>Ruban Leds COB 12V</td>
+					<td>Éclairage</td>
+					<td>Autocollant, voltage élevé, joli</td>
+			</tr>
+			<tr>
+					<td>Gaine thermorétractable transparente</td>
+					<td>Protection des Leds</td>
+					<td>Léger, durable, agréable en main</td>
+			</tr>
+			<tr>
+					<td>Batteries 21700</td>
+					<td>Alimentation</td>
+					<td>Techno mature, bonne densité énergétique</td>
+			</tr>
+			<tr>
+					<td>Port USB-C en facade</td>
+					<td>Charge / Mise à jour</td>
+					<td>Étanche, robuste, générique</td>
+			</tr>
+			<tr>
+					<td>Bouton RGB</td>
+					<td>Interface utilisateur</td>
+					<td>Intègre indicateur + commande, étanche, robuste</td>
+			</tr>
+	</tbody>
 </table>
 <p>Résumé des composants électriques principaux et leurs fonctions :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Composant</th>
-          <th>Fonction principale</th>
-          <th>Pourquoi ce choix</th>
-          <th>Alternatives écartées</th>
-          <th>Adresse I2C</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>NRF52840</td>
-          <td>Microcontrôleur</td>
-          <td>Puissant, faible consommation, mature</td>
-          <td>ESP32</td>
-          <td>X</td>
-      </tr>
-      <tr>
-          <td>FUSB302</td>
-          <td>Négociation USB PD</td>
-          <td>Petite empreinte, driver mature, I2C, coût bas</td>
-          <td>RT1715 (problèmes de compatibilité)</td>
-          <td>0x22</td>
-      </tr>
-      <tr>
-          <td>BQ25713</td>
-          <td>Charge Li-ion et mode OTG</td>
-          <td>Résolution OTG améliorée, I2C, marge 6 A</td>
-          <td>BQ25703A (plus ancien, moins précis)</td>
-          <td>0x6B</td>
-      </tr>
-      <tr>
-          <td>BQ76905</td>
-          <td>Équilibrage passif 3S</td>
-          <td>Format miniaturisé, I2C, redondance sécurité</td>
-          <td>Équilibreur actif (composants + coût)</td>
-          <td>0x08</td>
-      </tr>
-      <tr>
-          <td>TPS629206</td>
-          <td>Régulation 3.3 V MCU</td>
-          <td>Courant bas, pics 500 mA</td>
-          <td>Convertisseurs buck classiques, LDO</td>
-          <td>X</td>
-      </tr>
-      <tr>
-          <td>UCS3205T</td>
-          <td>Porte USB-C / FRS</td>
-          <td>Intégré pour USB-C, protection VBUS, décharge rail</td>
-          <td>MOSFETs discrets (plus de composants)</td>
-          <td>X</td>
-      </tr>
-      <tr>
-          <td>LSM6DS3</td>
-          <td>Centrale inertielle</td>
-          <td>Facile a source, drivers matures</td>
-          <td></td>
-          <td>0x6A</td>
-      </tr>
-      <tr>
-          <td>TPD8S300</td>
-          <td>Sécurité USB</td>
-          <td>Commun, mature</td>
-          <td>X</td>
-          <td>X</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Composant</th>
+					<th>Fonction principale</th>
+					<th>Pourquoi ce choix</th>
+					<th>Alternatives écartées</th>
+					<th>Adresse I2C</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>NRF52840</td>
+					<td>Microcontrôleur</td>
+					<td>Puissant, faible consommation, mature</td>
+					<td>ESP32</td>
+					<td>X</td>
+			</tr>
+			<tr>
+					<td>FUSB302</td>
+					<td>Négociation USB PD</td>
+					<td>Petite empreinte, driver mature, I2C, coût bas</td>
+					<td>RT1715 (problèmes de compatibilité)</td>
+					<td>0x22</td>
+			</tr>
+			<tr>
+					<td>BQ25713</td>
+					<td>Charge Li-ion et mode OTG</td>
+					<td>Résolution OTG améliorée, I2C, marge 6 A</td>
+					<td>BQ25703A (plus ancien, moins précis)</td>
+					<td>0x6B</td>
+			</tr>
+			<tr>
+					<td>BQ76905</td>
+					<td>Équilibrage passif 3S</td>
+					<td>Format miniaturisé, I2C, redondance sécurité</td>
+					<td>Équilibreur actif (composants + coût)</td>
+					<td>0x08</td>
+			</tr>
+			<tr>
+					<td>TPS629206</td>
+					<td>Régulation 3.3 V MCU</td>
+					<td>Courant bas, pics 500 mA</td>
+					<td>Convertisseurs buck classiques, LDO</td>
+					<td>X</td>
+			</tr>
+			<tr>
+					<td>UCS3205T</td>
+					<td>Porte USB-C / FRS</td>
+					<td>Intégré pour USB-C, protection VBUS, décharge rail</td>
+					<td>MOSFETs discrets (plus de composants)</td>
+					<td>X</td>
+			</tr>
+			<tr>
+					<td>LSM6DS3</td>
+					<td>Centrale inertielle</td>
+					<td>Facile a source, drivers matures</td>
+					<td></td>
+					<td>0x6A</td>
+			</tr>
+			<tr>
+					<td>TPD8S300</td>
+					<td>Sécurité USB</td>
+					<td>Commun, mature</td>
+					<td>X</td>
+					<td>X</td>
+			</tr>
+	</tbody>
 </table>
 <p>On peux complèter le schéma des choix électronique, qui servira au design électronique de la partie 3 :</p>
 
@@ -1642,7 +1647,7 @@ Les capteurs doivent fonctionner dans un environnement scellé (l&rsquo;intérie
         </p>
         
         <p class="credits theme-by text-muted">
-          Carbure avec <a href="https://gohugo.io">Hugo v0.161.1</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          Carbure avec <a href="https://gohugo.io">Hugo v0.165.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>

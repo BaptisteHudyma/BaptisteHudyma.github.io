@@ -31,7 +31,7 @@
 
   <title>Lampda - Partie 5 - Hu B</title>
 
-  <meta name="description" content="Créer un produit embarqué industriel">
+  <meta name="description" content="Conception logicielle (Créer un produit embarqué industriel)">
   <meta name="author" content="Baptiste Hudyma"/><script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -127,30 +127,30 @@
     "name": "HUB Logs"
   },
   "timeRequired": "PT10M",
-  "wordCount": 2067
+  "wordCount": 2085
 }
 </script>
 
 
 <meta property="og:url" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p5/">
-  <meta property="og:site_name" content="HUB Logs">
-  <meta property="og:title" content="Lampda - Partie 5">
-  <meta property="og:description" content="Partie 5 - Conception logicielle">
-  <meta property="og:locale" content="fr">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2025-06-01T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-06-01T00:00:00+00:00">
-    <meta property="article:tag" content="Electronic">
-    <meta property="article:tag" content="Design">
+	<meta property="og:site_name" content="HUB Logs">
+	<meta property="og:title" content="Lampda - Partie 5">
+	<meta property="og:description" content="Partie 5 - Conception logicielle">
+	<meta property="og:locale" content="fr">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2025-06-01T00:00:00+00:00">
+		<meta property="article:modified_time" content="2025-06-01T00:00:00+00:00">
+		<meta property="article:tag" content="Electronic">
+		<meta property="article:tag" content="Design">
 <link rel="canonical" href="https://BaptisteHudyma.github.io/post/lamp-da_2_p5/" />
   <meta name="twitter:title" content="Lampda - Partie 5" />
-  <meta name="twitter:description" content="Créer un produit embarqué industriel">
+  <meta name="twitter:description" content="Conception logicielle (Créer un produit embarqué industriel)">
   <meta name="twitter:image" content="https://BaptisteHudyma.github.io/img/github_profile.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.161.1">
+<meta name="generator" content="Hugo 0.165.0">
 <link rel="alternate" href="https://BaptisteHudyma.github.io/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
@@ -302,7 +302,7 @@
               
 
   
-    <h2 class="post-subheading">Créer un produit embarqué industriel</h2>
+    <h2 class="post-subheading">Conception logicielle (Créer un produit embarqué industriel)</h2>
   
 
 
@@ -316,7 +316,7 @@
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;2067&nbsp;mots
+    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;2085&nbsp;mots
   
   
   
@@ -375,7 +375,7 @@
 <p>Le bootloader est le logiciel de base du microcontrôleur, qui sera le premier élément à être activé, et déterminera tout le comportement de base.
 C&rsquo;est également la partie responsable des mises à jour par exemple.</p>
 <p>En conséquence, cette partie doit être <strong>extrêmement</strong> robuste.</p>
-<p>J&rsquo;ai utilisé comme base un bootloader réalisé par Adafruit, qui permet de flasher le circuit via USB (méthode DFU).
+<p>J&rsquo;ai utilisé comme base un bootloader réalisé par Adafruit, qui permet de flasher le circuit via USB (méthode DFU), en faisant apparaitre la lampe comme une clef USB sur laquelle on copiecolle simplement le fichier de mise-à-jour.
 Ce bootloader contrôle aussi le comportement du port de reset, qui est l&rsquo;ultime sécurité en cas de crash sévère du système, avant de devoir reprogrammer le bootloader.
 Cinq contacts rapides sur le port de reset enlèvent totalement le programme de la mémoire et force le mode DFU.</p>
 <p>La mise à jour par DFU est capable de mettre à jour le programme principal, mais aussi le bootloader lui-même.
@@ -448,40 +448,40 @@ stateDiagram-v2
 <p>Note : les transitions vers <strong>Erreur</strong> ne peuvent être récupérées qu&rsquo;après un redémarrage de la lampe.</p>
 <p>Détail des modes :</p>
 <table>
-  <thead>
-      <tr>
-          <th>Mode</th>
-          <th>Caractéristiques</th>
-          <th>Changement de Mode</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Allumé</td>
-          <td>utilisation standard, batterie se vide, les LEDS sont allumées, l’utilisateur contrôle le comportement du système avec le bouton</td>
-          <td>Appui bouton ou alerte.</td>
-      </tr>
-      <tr>
-          <td>Charge</td>
-          <td>LED éteintes, les batteries chargent, les batteries sont équilibrées, l’utilisateur peut allumer le système avec le bouton.</td>
-          <td>Débranchement du câble de charge ou appui bouton ou  alerte.</td>
-      </tr>
-      <tr>
-          <td>Batterie externe</td>
-          <td>LED éteintes, les batteries se déchargent, l’utilisateur peut allumer le système avec le bouton.</td>
-          <td>Débranchement du câble de charge ou appui bouton ou alerte.</td>
-      </tr>
-      <tr>
-          <td>Éteint</td>
-          <td>LED éteintes, indicateur éteint, aucun composant actif</td>
-          <td>Branchement du câble de charge ou appui bouton.</td>
-      </tr>
-      <tr>
-          <td>Erreur</td>
-          <td>Se déclenche en cas de bug grave ou d’alerte hardware. Bloque toute action utilisateur à part éteindre la lampe</td>
-          <td>Appui bouton.</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Mode</th>
+					<th>Caractéristiques</th>
+					<th>Changement de Mode</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Allumé</td>
+					<td>utilisation standard, batterie se vide, les LEDS sont allumées, l’utilisateur contrôle le comportement du système avec le bouton</td>
+					<td>Appui bouton ou alerte.</td>
+			</tr>
+			<tr>
+					<td>Charge</td>
+					<td>LED éteintes, les batteries chargent, les batteries sont équilibrées, l’utilisateur peut allumer le système avec le bouton.</td>
+					<td>Débranchement du câble de charge ou appui bouton ou  alerte.</td>
+			</tr>
+			<tr>
+					<td>Batterie externe</td>
+					<td>LED éteintes, les batteries se déchargent, l’utilisateur peut allumer le système avec le bouton.</td>
+					<td>Débranchement du câble de charge ou appui bouton ou alerte.</td>
+			</tr>
+			<tr>
+					<td>Éteint</td>
+					<td>LED éteintes, indicateur éteint, aucun composant actif</td>
+					<td>Branchement du câble de charge ou appui bouton.</td>
+			</tr>
+			<tr>
+					<td>Erreur</td>
+					<td>Se déclenche en cas de bug grave ou d’alerte hardware. Bloque toute action utilisateur à part éteindre la lampe</td>
+					<td>Appui bouton.</td>
+			</tr>
+	</tbody>
 </table>
 <p>Dans tout mode :</p>
 <ul>
@@ -494,7 +494,7 @@ stateDiagram-v2
 <p>Design d’un système de pages et de modes génériques, ainsi qu’un manager générique, qui laisse assez de liberté à l’utilisateur pour programmer beaucoup d’animations différentes.
 Sans entrer dans les détails, c’est un système fortement templatisé pour produire du code à la compilation, et économiser des ressources en RAM et cycle CPU.</p>
 <p>Chaque animation doit implémenter ses fonctions principales (on_enter_mode, on_exit_mode, loop, on_ramp_update, etc) qui lui permettent d&rsquo;intéragir avec la logique haut niveau et le matériel.
-Les animations peuvent également acceder aux données microphone et centrale intertielle.</p>
+Les animations peuvent également acceder aux données microphone et centrale inertielle.</p>
 <p>Les animations doivent être <strong>non bloquantes</strong>, et ont un temps limite de processeur à respecter, au dela duquel une alerte sera levée.
 Chaque animation à également accès a un petit espace de stockage en flash, qui permet de concerver des données entre les allumages de la lampe.</p>
 <p>Les animations sont définies à la compilation, et ne peuvent pas êtres modifiées quand le code est en fonctionnement.</p>
@@ -506,148 +506,148 @@ L&rsquo;ajout de tests n&rsquo;est jamais facile pour de l&rsquo;implémentation
 <h3 id="gestion-des-entrées-sorties">Gestion des entrées sorties</h3>
 <p>La gestion des entrées et sortie (GPIO) du microcontrôleur est un processus à part des machines à état.</p>
 <table>
-  <thead>
-      <tr>
-          <th>Composant</th>
-          <th>Signal/Pin</th>
-          <th>Type</th>
-          <th>Rôle</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Bouton RGB</td>
-          <td>X</td>
-          <td>Entrée (INT)</td>
-          <td>Détection appui</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td>X</td>
-          <td>Sortie (PWM)</td>
-          <td>Contrôle led RGB</td>
-      </tr>
-      <tr>
-          <td>USB-PD</td>
-          <td><code>CH_INT_N</code></td>
-          <td>Entrée (INT)</td>
-          <td>Interrupt pour communication I2C</td>
-      </tr>
-      <tr>
-          <td>USB protection</td>
-          <td><code>FAULT</code></td>
-          <td>Entrée (INT)</td>
-          <td>Signal d&rsquo;erreur sur le port USB ou composant</td>
-      </tr>
-      <tr>
-          <td>Bus I2C</td>
-          <td><code>I2CM_SDA</code></td>
-          <td>Entrée/sortie</td>
-          <td>Bus I2C</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><code>I2CM_CLK</code></td>
-          <td>Sortie</td>
-          <td>Bus I2C</td>
-      </tr>
-      <tr>
-          <td>VBUS gate</td>
-          <td><code>VBUS_FAULT</code></td>
-          <td>Entrée</td>
-          <td>Signal d&rsquo;erreur composant</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><code>VBUS_DSCHRG</code></td>
-          <td>Sortie</td>
-          <td>Contrôle du déchargement du power rail</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><code>VBUS_DIR</code></td>
-          <td>Sortie</td>
-          <td>Contrôle du sens de circulation du courant sur VBUS</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><code>VBUS_FRS</code></td>
-          <td>Sortie</td>
-          <td>Contrôle de l&rsquo;activation du FastRoleSwap</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><code>VBUS_GATE_DRV</code></td>
-          <td>Sortie</td>
-          <td>Contrôle de l&rsquo;activation de la gate</td>
-      </tr>
-      <tr>
-          <td>Power gate</td>
-          <td><code>STRIP_OUT_DRV</code></td>
-          <td>Sortie</td>
-          <td>Contrôle de l&rsquo;activation de la gate</td>
-      </tr>
-      <tr>
-          <td>3.3 V gate</td>
-          <td><code>V33_EXT_EN</code></td>
-          <td>Sortie</td>
-          <td>Contrôle de l&rsquo;activation de la ligne 3.3 V</td>
-      </tr>
-      <tr>
-          <td>Chargeur</td>
-          <td><code>CH_OTG_EN</code></td>
-          <td>Sortie</td>
-          <td>Contrôle de l&rsquo;activation du mode OTG</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><code>CH_PROC_HOT</code></td>
-          <td>Entrée</td>
-          <td>Signal d&rsquo;erreur du chargeur</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><code>CH_CHARGE_OK</code></td>
-          <td>Entrée</td>
-          <td>Signal de validité du voltage en entrée</td>
-      </tr>
-      <tr>
-          <td>Équilibreur</td>
-          <td><code>BLNC_ALERT</code></td>
-          <td>Entrée</td>
-          <td>Signal d&rsquo;erreur de l&rsquo;équilibreur</td>
-      </tr>
-      <tr>
-          <td>IMU</td>
-          <td><code>IMU_INT1</code></td>
-          <td>Entrée (INT)</td>
-          <td>Signal événementiel configurable</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><code>IMU_INT2</code></td>
-          <td>Entrée (INT)</td>
-          <td>Signal événementiel configurable</td>
-      </tr>
-      <tr>
-          <td>MEMS</td>
-          <td><code>MIC_PWR</code></td>
-          <td>Entrée</td>
-          <td>Alimentation du microphone</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><code>I2S_DATA</code></td>
-          <td>Entrée</td>
-          <td>Bus I2S</td>
-      </tr>
-      <tr>
-          <td></td>
-          <td><code>I2S_CLK</code></td>
-          <td>Entrée</td>
-          <td>Bus I2S</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Composant</th>
+					<th>Signal/Pin</th>
+					<th>Type</th>
+					<th>Rôle</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Bouton RGB</td>
+					<td>X</td>
+					<td>Entrée (INT)</td>
+					<td>Détection appui</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>X</td>
+					<td>Sortie (PWM)</td>
+					<td>Contrôle led RGB</td>
+			</tr>
+			<tr>
+					<td>USB-PD</td>
+					<td><code>CH_INT_N</code></td>
+					<td>Entrée (INT)</td>
+					<td>Interrupt pour communication I2C</td>
+			</tr>
+			<tr>
+					<td>USB protection</td>
+					<td><code>FAULT</code></td>
+					<td>Entrée (INT)</td>
+					<td>Signal d&rsquo;erreur sur le port USB ou composant</td>
+			</tr>
+			<tr>
+					<td>Bus I2C</td>
+					<td><code>I2CM_SDA</code></td>
+					<td>Entrée/sortie</td>
+					<td>Bus I2C</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><code>I2CM_CLK</code></td>
+					<td>Sortie</td>
+					<td>Bus I2C</td>
+			</tr>
+			<tr>
+					<td>VBUS gate</td>
+					<td><code>VBUS_FAULT</code></td>
+					<td>Entrée</td>
+					<td>Signal d&rsquo;erreur composant</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><code>VBUS_DSCHRG</code></td>
+					<td>Sortie</td>
+					<td>Contrôle du déchargement du power rail</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><code>VBUS_DIR</code></td>
+					<td>Sortie</td>
+					<td>Contrôle du sens de circulation du courant sur VBUS</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><code>VBUS_FRS</code></td>
+					<td>Sortie</td>
+					<td>Contrôle de l&rsquo;activation du FastRoleSwap</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><code>VBUS_GATE_DRV</code></td>
+					<td>Sortie</td>
+					<td>Contrôle de l&rsquo;activation de la gate</td>
+			</tr>
+			<tr>
+					<td>Power gate</td>
+					<td><code>STRIP_OUT_DRV</code></td>
+					<td>Sortie</td>
+					<td>Contrôle de l&rsquo;activation de la gate</td>
+			</tr>
+			<tr>
+					<td>3.3 V gate</td>
+					<td><code>V33_EXT_EN</code></td>
+					<td>Sortie</td>
+					<td>Contrôle de l&rsquo;activation de la ligne 3.3 V</td>
+			</tr>
+			<tr>
+					<td>Chargeur</td>
+					<td><code>CH_OTG_EN</code></td>
+					<td>Sortie</td>
+					<td>Contrôle de l&rsquo;activation du mode OTG</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><code>CH_PROC_HOT</code></td>
+					<td>Entrée</td>
+					<td>Signal d&rsquo;erreur du chargeur</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><code>CH_CHARGE_OK</code></td>
+					<td>Entrée</td>
+					<td>Signal de validité du voltage en entrée</td>
+			</tr>
+			<tr>
+					<td>Équilibreur</td>
+					<td><code>BLNC_ALERT</code></td>
+					<td>Entrée</td>
+					<td>Signal d&rsquo;erreur de l&rsquo;équilibreur</td>
+			</tr>
+			<tr>
+					<td>IMU</td>
+					<td><code>IMU_INT1</code></td>
+					<td>Entrée (INT)</td>
+					<td>Signal événementiel configurable</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><code>IMU_INT2</code></td>
+					<td>Entrée (INT)</td>
+					<td>Signal événementiel configurable</td>
+			</tr>
+			<tr>
+					<td>MEMS</td>
+					<td><code>MIC_PWR</code></td>
+					<td>Entrée</td>
+					<td>Alimentation du microphone</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><code>I2S_DATA</code></td>
+					<td>Entrée</td>
+					<td>Bus I2S</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td><code>I2S_CLK</code></td>
+					<td>Entrée</td>
+					<td>Bus I2S</td>
+			</tr>
+	</tbody>
 </table>
 <p>Les signaux interrupts ne doivent jamais porter des sections de code &ldquo;lourdes&rdquo; et ne se suffisent pas à gérer des actions complexes.</p>
 <p>La consommation des GPIO doit être limitée à moins de 15 mA, ce qui suffira pour les éléments qui consomment le plus (Led RGB).</p>
@@ -1024,7 +1024,7 @@ La <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p6/">prochaine parti
         </p>
         
         <p class="credits theme-by text-muted">
-          Carbure avec <a href="https://gohugo.io">Hugo v0.161.1</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          Carbure avec <a href="https://gohugo.io">Hugo v0.165.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>
