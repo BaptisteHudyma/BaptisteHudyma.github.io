@@ -1,136 +1,129 @@
 
 
+
 <!DOCTYPE html>
-<html lang="en" itemscope itemtype="http://schema.org/WebPage">
+<html lang="en" itemscope itemtype="https://schema.org/WebPage">
   <head><script>
       (function() {
         var saved = localStorage.getItem('theme');
-        var dark = false;
         if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
         } else if (saved === 'light') {
           document.documentElement.setAttribute('data-theme', 'light');
         } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
-        }
-        var hljsDark = document.getElementById('hljs-dark');
-        if (hljsDark) {
-          hljsDark.disabled = !dark;
         }
       })();
     </script>
 
   <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
  
 
 
+  
   <title>Galaxis Generation - Hu B</title>
 
   <meta name="description" content="After tackling the procedural generation of planetary systems, I decided to step up a bit in universe and try to take on galaxies">
-  <meta name="author" content="Baptiste Hudyma"/><script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#website",
-  "@type": "WebSite",
-  "name": "HUB Logs",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#organization",
-  "@type": "Organization",
-  "name": "Baptiste Hudyma",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
+  <meta name="author" content="Baptiste Hudyma"/>
+
+
+
+
+
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/",
-  "@type": "WebPage",
-  "breadcrumb": {
-    "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/#breadcrumb"
-  },
-  "name": "Galaxis Generation",
-  "url": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/",
-      "name": "Home",
-      "position": 1
+      "@id": "https://BaptisteHudyma.github.io/#website",
+      "@type": "WebSite",
+      "name": "HUB Logs",
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/en/post/",
-      "name": "Posts",
-      "position": 2
+      "@id": "https://BaptisteHudyma.github.io/#organization",
+      "@type": "Organization",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/",
+      "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/en/post/",
+          "name": "Posts",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/",
+          "name": "Galaxis Generation",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/#webpage",
+      "@type": "WebPage",
+      "breadcrumb": {
+        "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://BaptisteHudyma.github.io/#website"
+      },
       "name": "Galaxis Generation",
-      "position": 3
+      "url": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma",
+      "@type": "Person",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/#article",
+      "@type": "Article",
+      "author": [
+        {
+          "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma"
+        }
+      ],
+      "dateCreated": "2020-06-15T00:00:00+00:00",
+      "dateModified": "2020-06-15T00:00:00+00:00",
+      "datePublished": "2020-06-15T00:00:00+00:00",
+      "description": "After tackling the procedural generation of planetary systems, I decided to step up a bit in universe and try to take on galaxies\n",
+      "headline": "Galaxis Generation",
+      "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
+      "inLanguage": "en",
+      "keywords": [
+        "Procedural generation",
+        "Octree"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/#webpage"
+      },
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "wordCount": 1041
     }
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/#article",
-  "@type": "Article",
-  "author": {
-    "@id": "https://BaptisteHudyma.github.io/#author",
-    "@type": "Person",
-    "name": "Baptiste Hudyma",
-    "url": "https://BaptisteHudyma.github.io/"
-  },
-  "dateCreated": "2020-06-15T00:00:00+00:00",
-  "dateModified": "2020-06-15T00:00:00+00:00",
-  "datePublished": "2020-06-15T00:00:00+00:00",
-  "description": "After tackling the procedural generation of planetary systems, I decided to step up a bit in universe and try to take on galaxies\n",
-  "headline": "Galaxis Generation",
-  "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-  "inLanguage": "en",
-  "isPartOf": {
-    "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/"
-  },
-  "keywords": [
-    "Procedural generation",
-    "Octree"
-  ],
-  "mainEntityOfPage": {
-    "@id": "https://BaptisteHudyma.github.io/en/post/galaxy_generation/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "logo": {
-      "@type": "ImageObject",
-      "height": 60,
-      "url": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-      "width": 60
-    },
-    "name": "HUB Logs"
-  },
-  "wordCount": 1041
-}
-</script>
-
-
 <meta property="og:url" content="https://BaptisteHudyma.github.io/en/post/galaxy_generation/">
 	<meta property="og:site_name" content="HUB Logs">
 	<meta property="og:title" content="Galaxis Generation">
@@ -149,25 +142,18 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.165.0">
-<link rel="alternate" href="https://BaptisteHudyma.github.io/en/index.xml" type="application/rss+xml" title="HUB Logs">
+<meta name="generator" content="Hugo 0.170.0">
+<link rel="alternate" href="/en/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/brands.css" integrity="sha384-+PvcAGLOWIanfjuRoscHUyZB100N7wP779T8D3ao0FniyFFKMw9MIJpgtJO3+pdF" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/fontawesome.css" integrity="sha384-mj4mLShEAyWi4Bui9LmFkAjPYWof6WrG8DfS8ebHhjm4/MClMqMMHpQzehNk5HeM" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/regular.css" integrity="sha384-eS8Ja07iO8AOH11Hzegc5aZyN8CpY+oFwClH6MIlOKUOA3J4Oqjt8Xia9VUSU0GB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/solid.css" integrity="sha384-LpGibDKKReBRP3epUOaN9WBgkrQ1pJIvrrTugkYxVQgDvYuMCRaXk6YkrZ/h3aWk" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg.css" integrity="sha384-V18zH+yIEosaHAByV0h4dqHHMPzBxZ7CYz9GQ1YsLTE9QIkEme0jAw9Qir7aIFT+" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg-with-js.css" integrity="sha384-K25UPiwKhSAcEPQskU+UjXpz4iScCTNX5tcEpAGp1hQFNkOoIIwZiV69SfEfaRjK" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-font-face.css" integrity="sha384-YFnAdl87B7pW+Vhp7w9pvA8ZdBL8DQni4/++wrZ0f7o/Sc0pyThczmxZk9xLyc0Z" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-shims.css" integrity="sha384-FnTDI00psVcN3KkfAip/6yRCeN17N3R7HZoAj+2+nttp8n1/vHfYUWvlscoUUhGJ" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v5-font-face.css" integrity="sha384-FUMXkSpZU/e6Ua2owr0Mktp/gtxxiK1OgCS1vDr8Lsz+gbyDFMSiKeHBRa07EjDn" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/all.css" integrity="sha384-EXatlQyrOJgDaM9/a74ArMzy7/2bTMSrZj8ID1IPeVmc3GncfCugefCFWSLj8JL/" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8&#43;LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['$', '$']],
-        displayMath: [['$$', '$$']],
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
         processEscapes: true,
         processEnvironments: true
       },
@@ -176,45 +162,61 @@
       }
     };
   </script>
-
-  <link rel="stylesheet" href="/css/main.css" />
-  <link rel="stylesheet" href="/css/print.css" media="print" /><link rel="stylesheet" href="/css/dark.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM+G04821K1qZao/4QLJbet1pP4tcF+fdXq/9CdqAbWRl/L" crossorigin="anonymous"><link id="hljs-dark" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous"><link rel="stylesheet" href="/css/codeblock.css" /><link rel="stylesheet" href="/css/toc.css" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="/css/beautifulhugo-a80ae261.min.8b8c9bfa8197414c7b293a6c7b4590bd0789ef1f27797305e26c212ca6ce74a5.css" integrity="sha256-i4yb&#43;oGXQUx7KTpse0WQvQeJ7x8neXMF4mwhLKbOdKU=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" media="print" href="/css/print.min.83743dcf7d202ffad5106c6402ada89d7aa3ca6b19c23d0752af00d50d91b42a.css" integrity="sha256-g3Q9z30gL/rVEGxkAq2onXqjymsZwj0HUq8A1Q2RtCo=" crossorigin="anonymous" />
+  
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" />
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM&#43;G04821K1qZao/4QLJbet1pP4tcF&#43;fdXq/9CdqAbWRl/L" crossorigin="anonymous">
+  
+<link rel="stylesheet" id="hljs-dark" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous">
+  <script>
+    
+    (function() {
+      var saved = localStorage.getItem('theme');
+      var hljsDark = document.getElementById('hljs-dark');
+      if (hljsDark && (saved === 'dark' || saved === 'light')) {
+        hljsDark.media = (saved === 'dark') ? 'all' : 'not all';
+      }
+    })();
+  </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei&#43;Zx/1oA/0l8ysE" crossorigin="anonymous">
 
   </head>
   <body>
     <nav class="navbar navbar-expand-md navbar-light navbar-custom fixed-top">
   <div class="container-fluid">
-    <a class="navbar-brand" href="https://BaptisteHudyma.github.io/en/">Hu B</a>
+    
+    <a class="navbar-brand" href="/en/">Hu B</a>
     <div class="d-flex align-items-center">
       
       
       
-      
-      
-      
-      <button class="theme-toggle" id="toc-toggle" aria-label="Table of contents" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table of contents">
+      <button class="theme-toggle" id="toc-toggle" aria-controls="toc-panel" aria-expanded="false" aria-label="Table of Contents" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table of Contents">
         <span class="fas fa-list"></span>
       </button>
       
       
       
       <button class="theme-toggle" id="theme-toggle" aria-label="Theme" data-bs-toggle="tooltip" data-bs-placement="bottom" data-tooltip-auto="Auto (follows system)" data-tooltip-light="Light mode" data-tooltip-dark="Dark mode" title="Auto (follows system)">
-        <span class="fas fa-adjust" id="theme-icon-auto"></span>
+        <span class="fas fa-circle-half-stroke" id="theme-icon-auto"></span>
         <span class="fas fa-sun" id="theme-icon-light" style="display: none;"></span>
         <span class="fas fa-moon" id="theme-icon-dark" style="display: none;"></span>
       </button>
       
       
       <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+  <span class="navbar-toggler-icon"></span>
+</button>
+
     </div>
 
     <div class="collapse navbar-collapse" id="main-navbar">
       <ul class="navbar-nav ms-auto">
         
-          
           
           
             <li class="nav-item" >
@@ -224,13 +226,11 @@
         
           
           
-          
             <li class="nav-item" >
               <a class="nav-link" title="Tags" href="/en/tags">Tags</a>
             </li>
           
         
-          
           
           
             <li class="nav-item" >
@@ -246,7 +246,7 @@
             
               
                 <li class="nav-item" >
-                  <a class="nav-link" href="https://BaptisteHudyma.github.io/post/galaxy_generation/">fr</a>
+                  <a class="nav-link" href="https://BaptisteHudyma.github.io/post/galaxy_generation/"><span class="fas fa-globe" aria-hidden="true"></span> Français</a>
                 </li>
               
             
@@ -264,7 +264,7 @@
       
         <div class="avatar-container">
           <div class="avatar-img-border">
-            <a title="HUB Logs" href="https://BaptisteHudyma.github.io/en/">
+            <a title="HUB Logs" href="/en/">
               <img class="avatar-img" src="/img/github_profile.jpg" alt="HUB Logs" />
              
             </a>
@@ -299,9 +299,7 @@
           <div class="col-md-10 offset-md-1">
             <div class="post-heading">
               
-              
-                <h1>Galaxis Generation</h1>
-              
+              <h1>Galaxis Generation</h1>
               
               
               
@@ -313,11 +311,21 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Posted on June 15, 2020
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1041&nbsp;words
+    <i class="fas fa-calendar"></i>&nbsp;Posted on June 15, 2020
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1041&nbsp;words
+    
   
   
   &nbsp;&bull;&nbsp;Other languages: <a href="https://BaptisteHudyma.github.io/post/galaxy_generation/" lang="fr">fr</a>
@@ -342,8 +350,11 @@
         <article role="main" class="blog-post">
           
 
+
           
 
+          
+          
           <p>After tackling the procedural generation of planetary systems, I decided to step up a bit in universe and try to take on galaxies</p>
 <p>Here, we want to keep some conditions in mind.
 Those conditions are basics for an observer, placed anywhere in the galaxy:</p>
@@ -364,10 +375,12 @@ r(\phi) = \frac{A}{ log(B \tan\frac{\phi}{2N}) }
 $$
 With A a scale parameter, B and N to control the degree and slope of the spiral.</p>
 <p>Some exemples with A = 1:
-<img src="/static/galaxies/parameters.png" alt="Results of shapes"></p>
+<img src="/static/galaxies/parameters.png" alt="Results of shapes" loading="lazy">
+</p>
 <p>I implemented this equation in a way allowing me to use it as a density function of space : We take a point (x, y, z) in space and the function returns the star density of our galaxy at this point.</p>
 <p>Here is a little two armed galaxy:
-<img src="/static/galaxies/full_galaxy.png" alt="Bras de galaxies"></p>
+<img src="/static/galaxies/full_galaxy.png" alt="Bras de galaxies" loading="lazy">
+</p>
 <h1 id="define-densities">Define densities</h1>
 <p>Once the shape defined, I laid out a general algorithm to obtain the density at each point depending on where we are:</p>
 <h2 id="bulge">Bulge</h2>
@@ -390,7 +403,8 @@ $$</p>
 </span></span><span class="line"><span class="cl">    else
 </span></span><span class="line"><span class="cl">        //use arms density
 </span></span></code></pre></div><p>Result of the law of density for the parameters I0 = 2, Br = 0.1, K = 0.2, R5 = 0.2, function of the normalized radius:</p>
-<p><img src="/static/galaxies/galaxy_density.png" alt="Densité galactique"></p>
+<p><img src="/static/galaxies/galaxy_density.png" alt="Densité galactique" loading="lazy">
+</p>
 <p>This equation can describe the density of stars in a galaxy of any shape, and we must add a density formula for the arms.</p>
 <h2 id="arms">Arms</h2>
 <p>$$
@@ -398,7 +412,8 @@ d_{from arms} = e^{-\frac{Da}{Ra}}.
 $$</p>
 <p>With Da the distance from the closest arm and Ra the normalized arm radius.</p>
 <p>And here is our arms, with 4000 stars.
-<img src="/static/galaxies/galaxy_with_stars.png" alt="petites etoiles"></p>
+<img src="/static/galaxies/galaxy_with_stars.png" alt="petites etoiles" loading="lazy">
+</p>
 <p>We can observe that density is higher when we get closer to the center of the galaxy, and center of the arms (Bulge and arm not displayed).</p>
 <h1 id="400-billion-stars-without-burning-ram">400 billion stars without burning RAM</h1>
 <p>In our dear Milky Way, we have an estimate of around 200 to 400 billion stars.
@@ -411,7 +426,8 @@ The biggest cubes are placed at &ldquo;level 0&rdquo;, until the smaller ones at
 <p>The observer is in a cube of level 12, that mean in a cube taking 1/4096 of the all galaxy.
 For the Milky Way, it should represent a cube 126.9 x 126.9 x 126.9 light years, enough to contain the Sun and it&rsquo;s close neighbors, and that represent already a big amount of stars (take a look at <a href="http://atunivers.free.fr/250lys.html">the Sun neighborhood at 250 LY</a>).</p>
 <p>An ilage of the subdivided octree to level 12, with a few stars generated with uniform density.
-<img src="/static/galaxies/octree.png" alt="subdivided octree">
+<img src="/static/galaxies/octree.png" alt="subdivided octree" loading="lazy">
+
 We can see that even with a uniform density, the stars are much more present around the observer.</p>
 <p>Each level of the octree posses a spawning probability of star: the lower levels (0-3) favor the very bright stars, visible from afar, but rare in our galaxy (&lt;1-2% of all stars).
 Intermediate level (4-9) are used for stars dimmer than O and B, but also much more frequent.
@@ -423,12 +439,17 @@ I also currently search for a method to make the octree stars probabilities much
           
           
 
+          
 
         
         
           <div class="blog-tags">
             <span>Tags: </span>
-            <a href="https://BaptisteHudyma.github.io/en/tags/procedural-generation/">Procedural generation</a>&nbsp;<a href="https://BaptisteHudyma.github.io/en/tags/octree/">Octree</a>&nbsp;
+            
+              <a href="/en/tags/procedural-generation/">Procedural generation</a>&nbsp;
+            
+              <a href="/en/tags/octree/">Octree</a>&nbsp;
+            
           </div>
         
 
@@ -437,12 +458,11 @@ I also currently search for a method to make the octree stars probabilities much
             <section id="social-share">
               <div class="footer-links">
                 
-
 <div class="share-box" role="region">
     <ul class="share" aria-label="Social sharing" role="list">
       
       <li role="listitem">
-        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fen%2fpost%2fgalaxy_generation%2f&amp;text=Galaxis%20Generation&amp;via=" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
+        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fen%2fpost%2fgalaxy_generation%2f&amp;text=Galaxis%20Generation" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
           <i class="fab fa-twitter" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Twitter</span>
         </a>
@@ -474,14 +494,6 @@ I also currently search for a method to make the octree stars probabilities much
 
       
       <li role="listitem">
-        <a href="//www.stumbleupon.com/submit?url=https%3a%2f%2fBaptisteHudyma.github.io%2fen%2fpost%2fgalaxy_generation%2f&amp;title=Galaxis%20Generation" target="_blank" rel="noopener noreferrer" title="Share on StumbleUpon">
-          <i class="fab fa-stumbleupon" aria-hidden="true"></i>
-          <span class="visually-hidden">Share on StumbleUpon</span>
-        </a>
-      </li>
-
-      
-      <li role="listitem">
         <a href="//www.pinterest.com/pin/create/button/?url=https%3a%2f%2fBaptisteHudyma.github.io%2fen%2fpost%2fgalaxy_generation%2f&amp;description=Galaxis%20Generation" target="_blank" rel="noopener noreferrer" title="Share on Pinterest">
           <i class="fab fa-pinterest" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Pinterest</span>
@@ -491,13 +503,12 @@ I also currently search for a method to make the octree stars probabilities much
       
       <li role="listitem">
         <a href="mailto:?body=https%3a%2f%2fBaptisteHudyma.github.io%2fen%2fpost%2fgalaxy_generation%2f&amp;subject=Galaxis%20Generation" title="Share via email">
-          <i class="fab fa-at" aria-hidden="true"></i>
+          <i class="fas fa-at" aria-hidden="true"></i>
           <span class="visually-hidden">Share via email</span>
         </a>
       </li>
     </ul>
   </div>
-  
 
               </div>
             </section>
@@ -509,19 +520,19 @@ I also currently search for a method to make the octree stars probabilities much
 
       
         
-          <a href="https://BaptisteHudyma.github.io/en/post/plant_touch_sensor/" class="nav-side-arrow nav-side-prev" title="Tactile Plant" aria-label="Previous Post: Tactile Plant">
+          <a href="/en/post/plant_touch_sensor/" class="nav-side-arrow nav-side-prev" title="Tactile Plant" aria-label="Previous Post: Tactile Plant">
             <i class="fas fa-chevron-left"></i>
           </a>
         
         
-          <a href="https://BaptisteHudyma.github.io/en/post/ppc_intro/" class="nav-side-arrow nav-side-next" title="Constraint Programming" aria-label="Next Post: Constraint Programming">
+          <a href="/en/post/ppc_intro/" class="nav-side-arrow nav-side-next" title="Constraint Programming" aria-label="Next Post: Constraint Programming">
             <i class="fas fa-chevron-right"></i>
           </a>
         
         <ul class="post-pager blog-post-pager">
           
             <li class="pager-prev">
-              <a href="https://BaptisteHudyma.github.io/en/post/plant_touch_sensor/" data-bs-toggle="tooltip" data-bs-placement="top" title="Tactile Plant"><i class="fas fa-chevron-left"></i> Previous Post</a>
+              <a href="/en/post/plant_touch_sensor/" data-bs-toggle="tooltip" data-bs-placement="top" title="Tactile Plant"><i class="fas fa-chevron-left"></i> Previous Post</a>
             </li>
           
           <li class="pager-center">
@@ -530,7 +541,7 @@ I also currently search for a method to make the octree stars probabilities much
           </li>
           
             <li class="pager-next">
-              <a href="https://BaptisteHudyma.github.io/en/post/ppc_intro/" data-bs-toggle="tooltip" data-bs-placement="top" title="Constraint Programming">Next Post <i class="fas fa-chevron-right"></i></a>
+              <a href="/en/post/ppc_intro/" data-bs-toggle="tooltip" data-bs-placement="top" title="Constraint Programming">Next Post <i class="fas fa-chevron-right"></i></a>
             </li>
           
         </ul>
@@ -547,28 +558,24 @@ I also currently search for a method to make the octree stars probabilities much
       
         
       
-
-      <div class="toc-wrapper" id="toc-wrapper" data-toc-mode="headings">
-  <div class="toc-panel" id="toc-panel" role="dialog" aria-label="Table of contents">
-    <div class="toc-header">
-      <span class="toc-title">Table of Contents</span>
-      <button class="toc-close" id="toc-close" aria-label="Close table of contents">&times;</button>
     </div>
-    <nav class="toc-body"><nav id="TableOfContents">
+  </div>
+</div>
+
+    
+    <div class="offcanvas offcanvas-start toc-panel" id="toc-panel" tabindex="-1" aria-labelledby="toc-title" data-toc-mode="headings">
+  <div class="offcanvas-header">
+    <span class="offcanvas-title toc-title" id="toc-title">Table of Contents</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close table of contents"></button>
+  </div>
+  <nav class="offcanvas-body toc-body"><nav id="TableOfContents">
   <ul>
     <li><a href="#bulge">Bulge</a></li>
     <li><a href="#global-density">Global Density</a></li>
     <li><a href="#arms">Arms</a></li>
   </ul>
 </nav></nav>
-  </div>
-  <div class="toc-backdrop" id="toc-backdrop"></div>
 </div>
-
-    </div>
-  </div>
-</div>
-
     
       
 <footer>
@@ -578,9 +585,7 @@ I also currently search for a method to make the octree stars probabilities much
       <div class="col-md-10 offset-md-1">
         <ul class="list-inline text-center footer-links">
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fas fa-envelope fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -589,9 +594,7 @@ I also currently search for a method to make the octree stars probabilities much
               </li>
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-github fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -599,9 +602,7 @@ I also currently search for a method to make the octree stars probabilities much
                 </a>
               </li>
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-gitlab fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -614,15 +615,14 @@ I also currently search for a method to make the octree stars probabilities much
           
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://linkedin.com/in/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://linkedin.com/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-linkedin fa-stack-1x fa-inverse" aria-hidden="true"></i>
                   </span>
                 </a>
               </li>
+          
           
           
           
@@ -685,12 +685,12 @@ I also currently search for a method to make the octree stars probabilities much
             &nbsp;&bull;&nbsp;
           
           
-            <a href="https://BaptisteHudyma.github.io/en/">Hu B</a>
+            <a href="/en/">Hu B</a>
           
         </p>
         
         <p class="credits theme-by text-muted">
-          <a href="https://gohugo.io">Hugo v0.165.0</a> powered &nbsp;&bull;&nbsp; Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapted from <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          <a href="https://gohugo.io">Hugo v0.170.0</a> powered &nbsp;&bull;&nbsp; Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapted from <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>
@@ -702,14 +702,17 @@ I also currently search for a method to make the octree stars probabilities much
 
       
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.min.js" crossorigin="anonymous"></script>
-<script src="https://code.jquery.com/jquery-4.0.0.slim.min.js" integrity="sha384-tcspKDb5tWvyRCOWzevlAeQgHeEzYdUHJpcgnIhcP9w4CnfD7DLAcS+k9QzLbRJO" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
-<script src="/js/main.js"></script><script src="/js/toc.js"></script><script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script><script> hljs.highlightAll(); </script>
-<script> $(document).ready(function() {$("pre.chroma").css("padding","0");}); </script><script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6+U+Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script><script src="/js/load-photoswipe.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM&#43;D2scQbITxI" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script>
+<script> hljs.highlightAll(); </script>
+<script> document.querySelectorAll('pre.chroma').forEach(function (pre) { pre.style.padding = '0'; }); </script>
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6&#43;U&#43;Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script>
+
+<script src="/js/beautifulhugo-10976a71.min.103b7c957d9cbbee7fe2d76ce5fe36fbecfa66e9815897ee0fa6d2660f883964.js" integrity="sha256-EDt8lX2cu&#43;5/4tds5f42&#43;&#43;z6ZumBWJfuD6bSZg&#43;IOWQ=" crossorigin="anonymous"></script>
 
 
 

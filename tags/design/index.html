@@ -1,55 +1,150 @@
 
 
+
 <!DOCTYPE html>
-<html lang="fr" itemscope itemtype="http://schema.org/WebPage">
+<html lang="fr" itemscope itemtype="https://schema.org/WebPage">
   <head><script>
       (function() {
         var saved = localStorage.getItem('theme');
-        var dark = false;
         if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
         } else if (saved === 'light') {
           document.documentElement.setAttribute('data-theme', 'light');
         } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
-        }
-        var hljsDark = document.getElementById('hljs-dark');
-        if (hljsDark) {
-          hljsDark.disabled = !dark;
         }
       })();
     </script>
 
   <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
  
 
 
+  
   <title>Overview of all pages with the tag #Design - Hu B</title>
 
   <meta name="description" content="Overview of all pages with the tag #Design, such as: Lampda - Partie 7">
-  <meta name="author" content="Baptiste Hudyma"/><script type="application/ld+json">
+  <meta name="author" content="Baptiste Hudyma"/>
+
+
+
+
+
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#website",
-  "@type": "WebSite",
-  "name": "HUB Logs",
-  "url": "https://BaptisteHudyma.github.io/"
+  "@graph": [
+    {
+      "@id": "https://BaptisteHudyma.github.io/#website",
+      "@type": "WebSite",
+      "name": "HUB Logs",
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "url": "https://BaptisteHudyma.github.io/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/#organization",
+      "@type": "Organization",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/tags/design/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/",
+          "name": "Accueil",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/tags/",
+          "name": "Tags",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/tags/design/",
+          "name": "Design",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/tags/design/#collectionpage",
+      "@type": "CollectionPage",
+      "breadcrumb": {
+        "@id": "https://BaptisteHudyma.github.io/tags/design/#breadcrumb"
+      },
+      "description": "Explorez tous les articles et réflexions liés à Design",
+      "isPartOf": {
+        "@id": "https://BaptisteHudyma.github.io/#website"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "name": "Lampda - Partie 7",
+            "position": 1,
+            "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p7/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Lampda - Partie 6",
+            "position": 2,
+            "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Lampda - Partie 5",
+            "position": 3,
+            "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p5/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Lampda - Partie 4",
+            "position": 4,
+            "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p4/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Lampda - Partie 3",
+            "position": 5,
+            "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Lampda - Partie 2",
+            "position": 6,
+            "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p2/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Lampda - Partie 1",
+            "position": 7,
+            "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p1/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Construction d'une lanterne compacte",
+            "position": 8,
+            "url": "https://BaptisteHudyma.github.io/post/lamp-da/"
+          }
+        ],
+        "numberOfItems": 8
+      },
+      "name": "Articles étiquetés 'Design'",
+      "url": "https://BaptisteHudyma.github.io/tags/design/"
+    }
+  ]
 }
 </script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#organization",
-  "@type": "Organization",
-  "name": "Baptiste Hudyma",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
-
 <meta property="og:url" content="https://BaptisteHudyma.github.io/tags/design/">
 	<meta property="og:site_name" content="HUB Logs">
 	<meta property="og:title" content="Design">
@@ -61,25 +156,18 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.165.0">
-<link rel="alternate" href="https://BaptisteHudyma.github.io/index.xml" type="application/rss+xml" title="HUB Logs">
+<meta name="generator" content="Hugo 0.170.0">
+<link rel="alternate" href="/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/brands.css" integrity="sha384-+PvcAGLOWIanfjuRoscHUyZB100N7wP779T8D3ao0FniyFFKMw9MIJpgtJO3+pdF" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/fontawesome.css" integrity="sha384-mj4mLShEAyWi4Bui9LmFkAjPYWof6WrG8DfS8ebHhjm4/MClMqMMHpQzehNk5HeM" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/regular.css" integrity="sha384-eS8Ja07iO8AOH11Hzegc5aZyN8CpY+oFwClH6MIlOKUOA3J4Oqjt8Xia9VUSU0GB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/solid.css" integrity="sha384-LpGibDKKReBRP3epUOaN9WBgkrQ1pJIvrrTugkYxVQgDvYuMCRaXk6YkrZ/h3aWk" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg.css" integrity="sha384-V18zH+yIEosaHAByV0h4dqHHMPzBxZ7CYz9GQ1YsLTE9QIkEme0jAw9Qir7aIFT+" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg-with-js.css" integrity="sha384-K25UPiwKhSAcEPQskU+UjXpz4iScCTNX5tcEpAGp1hQFNkOoIIwZiV69SfEfaRjK" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-font-face.css" integrity="sha384-YFnAdl87B7pW+Vhp7w9pvA8ZdBL8DQni4/++wrZ0f7o/Sc0pyThczmxZk9xLyc0Z" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-shims.css" integrity="sha384-FnTDI00psVcN3KkfAip/6yRCeN17N3R7HZoAj+2+nttp8n1/vHfYUWvlscoUUhGJ" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v5-font-face.css" integrity="sha384-FUMXkSpZU/e6Ua2owr0Mktp/gtxxiK1OgCS1vDr8Lsz+gbyDFMSiKeHBRa07EjDn" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/all.css" integrity="sha384-EXatlQyrOJgDaM9/a74ArMzy7/2bTMSrZj8ID1IPeVmc3GncfCugefCFWSLj8JL/" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8&#43;LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['$', '$']],
-        displayMath: [['$$', '$$']],
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
         processEscapes: true,
         processEnvironments: true
       },
@@ -88,41 +176,62 @@
       }
     };
   </script>
-
-  <link rel="stylesheet" href="/css/main.css" />
-  <link rel="stylesheet" href="/css/print.css" media="print" /><link rel="stylesheet" href="/css/dark.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM+G04821K1qZao/4QLJbet1pP4tcF+fdXq/9CdqAbWRl/L" crossorigin="anonymous"><link id="hljs-dark" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous"><link rel="stylesheet" href="/css/codeblock.css" /><link rel="stylesheet" href="/css/toc.css" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="/css/beautifulhugo-a80ae261.min.8b8c9bfa8197414c7b293a6c7b4590bd0789ef1f27797305e26c212ca6ce74a5.css" integrity="sha256-i4yb&#43;oGXQUx7KTpse0WQvQeJ7x8neXMF4mwhLKbOdKU=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" media="print" href="/css/print.min.83743dcf7d202ffad5106c6402ada89d7aa3ca6b19c23d0752af00d50d91b42a.css" integrity="sha256-g3Q9z30gL/rVEGxkAq2onXqjymsZwj0HUq8A1Q2RtCo=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" href="/css/hugo-easy-gallery.min.ea0200f0a4c1a78cf78ae24dd377e3d184195fa18f49eac5b4f2c5d4578aafe1.css" integrity="sha256-6gIA8KTBp4z3iuJN03fj0YQZX6GPSerFtPLF1FeKr&#43;E=" crossorigin="anonymous" />
+      
+<script defer src="/js/mermaid.217b66ef4279c33c141b4afe22effad10a91c02558dc70917be2c0981e78ed87.js" integrity="sha256-IXtm70J5wzwUG0r&#43;Iu/60QqRwCVY3HCRe&#43;LAmB547Yc=" crossorigin="anonymous"></script>
+      
+<script defer src="/js/mermaid-render.min.2460c639393cdd91a68e53f39f596c84f96a5947ecdd841d5069981e09606e4a.js" integrity="sha256-JGDGOTk83ZGmjlPzn1lshPlqWUfs3YQdUGmYHglgbko=" crossorigin="anonymous"></script>
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" />
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM&#43;G04821K1qZao/4QLJbet1pP4tcF&#43;fdXq/9CdqAbWRl/L" crossorigin="anonymous">
+  
+<link rel="stylesheet" id="hljs-dark" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous">
+  <script>
+    
+    (function() {
+      var saved = localStorage.getItem('theme');
+      var hljsDark = document.getElementById('hljs-dark');
+      if (hljsDark && (saved === 'dark' || saved === 'light')) {
+        hljsDark.media = (saved === 'dark') ? 'all' : 'not all';
+      }
+    })();
+  </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei&#43;Zx/1oA/0l8ysE" crossorigin="anonymous">
 
   </head>
   <body>
     <nav class="navbar navbar-expand-md navbar-light navbar-custom fixed-top">
   <div class="container-fluid">
-    <a class="navbar-brand" href="https://BaptisteHudyma.github.io/">Hu B</a>
+    
+    <a class="navbar-brand" href="/">Hu B</a>
     <div class="d-flex align-items-center">
       
       
       
       
       
-      
-      
-      
       <button class="theme-toggle" id="theme-toggle" aria-label="Thème" data-bs-toggle="tooltip" data-bs-placement="bottom" data-tooltip-auto="Auto (suit le système)" data-tooltip-light="Mode clair" data-tooltip-dark="Mode sombre" title="Auto (suit le système)">
-        <span class="fas fa-adjust" id="theme-icon-auto"></span>
+        <span class="fas fa-circle-half-stroke" id="theme-icon-auto"></span>
         <span class="fas fa-sun" id="theme-icon-light" style="display: none;"></span>
         <span class="fas fa-moon" id="theme-icon-dark" style="display: none;"></span>
       </button>
       
       
       <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Activer la navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+  <span class="navbar-toggler-icon"></span>
+</button>
+
     </div>
 
     <div class="collapse navbar-collapse" id="main-navbar">
       <ul class="navbar-nav ms-auto">
         
-          
           
           
             <li class="nav-item" >
@@ -132,13 +241,11 @@
         
           
           
-          
             <li class="nav-item" >
               <a class="nav-link" title="Tags" href="/tags">Tags</a>
             </li>
           
         
-          
           
           
             <li class="nav-item" >
@@ -154,7 +261,7 @@
             
               
                 <li class="nav-item" >
-                  <a class="nav-link" href="https://BaptisteHudyma.github.io/en/tags/design/">en</a>
+                  <a class="nav-link" href="https://BaptisteHudyma.github.io/en/tags/design/"><span class="fas fa-globe" aria-hidden="true"></span> English</a>
                 </li>
               
             
@@ -172,7 +279,7 @@
       
         <div class="avatar-container">
           <div class="avatar-img-border">
-            <a title="HUB Logs" href="https://BaptisteHudyma.github.io/">
+            <a title="HUB Logs" href="/">
               <img class="avatar-img" src="/img/github_profile.jpg" alt="HUB Logs" />
              
             </a>
@@ -207,9 +314,7 @@
           <div class="col-md-10 offset-md-1">
             <div class="tags-heading">
               
-              
-                <h1>Design</h1>
-              
+              <h1>Design</h1>
               
               
                 <hr class="small">
@@ -238,15 +343,13 @@
           
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p7/">
+    <a href="/post/lamp-da_2_p7/">
         <h2 class="post-title">Lampda - Partie 7</h2>
         
         <h3 class="post-subtitle">
             Postmortem &amp; conclusion (Créer un produit embarqué industriel)
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -255,30 +358,54 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le août 1, 2025
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1926&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le août 1, 2025
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1980&nbsp;mots
+    
   
   
   
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p><em><strong>Partie 7 - Postmortem &amp; conclusion</strong></em></p>
-        <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p7/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p><em><strong>Partie 7 - Postmortem &amp; conclusion</strong></em></p>
+            <a href="/post/lamp-da_2_p7/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/electronic/">Electronic</a>&nbsp;
+        
+        <a href="/tags/design/">Design</a>&nbsp;
+        
         
     </div>
     
@@ -287,15 +414,13 @@
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p6/">
+    <a href="/post/lamp-da_2_p6/">
         <h2 class="post-title">Lampda - Partie 6</h2>
         
         <h3 class="post-subtitle">
             Pré-série industrielle (Créer un produit embarqué industriel)
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -304,31 +429,55 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le juillet 1, 2025
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;2335&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le juillet 1, 2025
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;2786&nbsp;mots
+    
   
   
   
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p><em><strong>Partie 6 - Pré-série industrielle (construction de 200 lanternes)</strong></em>
+        
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p><em><strong>Partie 6 - Pré-série industrielle (construction de 200 lanternes)</strong></em>
 <em>We call it &ldquo;Le Realité Check&rdquo;</em></p>
-        <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p6/" class="post-read-more">[Lire]</a>
-        
+            <a href="/post/lamp-da_2_p6/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/electronic/">Electronic</a>&nbsp;
+        
+        <a href="/tags/design/">Design</a>&nbsp;
+        
         
     </div>
     
@@ -337,15 +486,13 @@
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p5/">
+    <a href="/post/lamp-da_2_p5/">
         <h2 class="post-title">Lampda - Partie 5</h2>
         
         <h3 class="post-subtitle">
             Conception logicielle (Créer un produit embarqué industriel)
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -354,30 +501,54 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le juin 1, 2025
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;2085&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le juin 1, 2025
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;2552&nbsp;mots
+    
   
   
   
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p><em><strong>Partie 5 - Conception logicielle</strong></em></p>
-        <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p5/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p><em><strong>Partie 5 - Conception logicielle</strong></em></p>
+            <a href="/post/lamp-da_2_p5/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/electronic/">Electronic</a>&nbsp;
+        
+        <a href="/tags/design/">Design</a>&nbsp;
+        
         
     </div>
     
@@ -386,15 +557,13 @@
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p4/">
+    <a href="/post/lamp-da_2_p4/">
         <h2 class="post-title">Lampda - Partie 4</h2>
         
         <h3 class="post-subtitle">
             Conception mécanique (Créer un produit embarqué industriel)
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -403,30 +572,54 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le mai 1, 2025
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1497&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le mai 1, 2025
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1453&nbsp;mots
+    
   
   
   
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p><em><strong>Partie 4 - Conception mécanique</strong></em></p>
-        <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p4/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p><em><strong>Partie 4 - Conception mécanique</strong></em></p>
+            <a href="/post/lamp-da_2_p4/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/electronic/">Electronic</a>&nbsp;
+        
+        <a href="/tags/design/">Design</a>&nbsp;
+        
         
     </div>
     
@@ -435,15 +628,13 @@
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p3/">
+    <a href="/post/lamp-da_2_p3/">
         <h2 class="post-title">Lampda - Partie 3</h2>
         
         <h3 class="post-subtitle">
             Conception électronique (Créer un produit embarqué industriel)
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -452,30 +643,54 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le avril 1, 2025
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;3401&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le avril 1, 2025
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;3357&nbsp;mots
+    
   
   
   
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p><em><strong>Partie 3 - Conception électronique</strong></em></p>
-        <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p3/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p><em><strong>Partie 3 - Conception électronique</strong></em></p>
+            <a href="/post/lamp-da_2_p3/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/electronic/">Electronic</a>&nbsp;
+        
+        <a href="/tags/design/">Design</a>&nbsp;
+        
         
     </div>
     
@@ -484,15 +699,13 @@
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p2/">
+    <a href="/post/lamp-da_2_p2/">
         <h2 class="post-title">Lampda - Partie 2</h2>
         
         <h3 class="post-subtitle">
             Choix techniques (Créer un produit embarqué industriel)
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -501,30 +714,54 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le mars 1, 2025
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;5946&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le mars 1, 2025
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;5902&nbsp;mots
+    
   
   
   
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p><em><strong>Partie 2 - Choix techniques</strong></em></p>
-        <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p2/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p><em><strong>Partie 2 - Choix techniques</strong></em></p>
+            <a href="/post/lamp-da_2_p2/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/electronic/">Electronic</a>&nbsp;
+        
+        <a href="/tags/design/">Design</a>&nbsp;
+        
         
     </div>
     
@@ -533,15 +770,13 @@
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p1/">
+    <a href="/post/lamp-da_2_p1/">
         <h2 class="post-title">Lampda - Partie 1</h2>
         
         <h3 class="post-subtitle">
             Créer un produit embarqué industriel
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -550,30 +785,54 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le février 1, 2025
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;633&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le février 1, 2025
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;590&nbsp;mots
+    
   
   
   
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p><em><strong>Partie 1 - Post-mortem des lanternes V0, Objectifs et spécifications des lanternes V1.</strong></em></p>
-        <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p1/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p><em><strong>Partie 1 - Post-mortem des lanternes V0, Objectifs et spécifications des lanternes V1.</strong></em></p>
+            <a href="/post/lamp-da_2_p1/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/electronic/">Electronic</a>&nbsp;
+        
+        <a href="/tags/design/">Design</a>&nbsp;
+        
         
     </div>
     
@@ -582,14 +841,12 @@
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/lamp-da/">
+    <a href="/post/lamp-da/">
         <h2 class="post-title">Construction d&#39;une lanterne compacte</h2>
         
         <h3 class="post-subtitle">
             Le tuto Lamp-da
         </h3>
-        
-        
         
     </a>
 
@@ -599,30 +856,56 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le novembre 22, 2023
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;3664&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le novembre 22, 2023
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;3664&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/lamp-da/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p>Tuto construction d&rsquo;une lanterne compacte et solide.</p>
-        <a href="https://BaptisteHudyma.github.io/post/lamp-da/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p>Tuto construction d&rsquo;une lanterne compacte et solide.</p>
+            <a href="/post/lamp-da/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/3d-print/">3D print</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/electronic/">Electronic</a>&nbsp;
+        
+        <a href="/tags/design/">Design</a>&nbsp;
+        
+        <a href="/tags/3d-print/">3D print</a>&nbsp;
+        
         
     </div>
     
@@ -635,9 +918,10 @@
 
       </div>
     </div>
-    
   </div>
 
+    
+    
     
       
 <footer>
@@ -647,9 +931,7 @@
       <div class="col-md-10 offset-md-1">
         <ul class="list-inline text-center footer-links">
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fas fa-envelope fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -658,9 +940,7 @@
               </li>
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-github fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -668,9 +948,7 @@
                 </a>
               </li>
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-gitlab fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -683,15 +961,14 @@
           
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://linkedin.com/in/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://linkedin.com/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-linkedin fa-stack-1x fa-inverse" aria-hidden="true"></i>
                   </span>
                 </a>
               </li>
+          
           
           
           
@@ -754,12 +1031,12 @@
             &nbsp;&bull;&nbsp;
           
           
-            <a href="https://BaptisteHudyma.github.io/">Hu B</a>
+            <a href="/">Hu B</a>
           
         </p>
         
         <p class="credits theme-by text-muted">
-          Carbure avec <a href="https://gohugo.io">Hugo v0.165.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          Carbure avec <a href="https://gohugo.io">Hugo v0.170.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>
@@ -771,14 +1048,17 @@
 
       
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.min.js" crossorigin="anonymous"></script>
-<script src="https://code.jquery.com/jquery-4.0.0.slim.min.js" integrity="sha384-tcspKDb5tWvyRCOWzevlAeQgHeEzYdUHJpcgnIhcP9w4CnfD7DLAcS+k9QzLbRJO" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
-<script src="/js/main.js"></script><script src="/js/toc.js"></script><script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script><script> hljs.highlightAll(); </script>
-<script> $(document).ready(function() {$("pre.chroma").css("padding","0");}); </script><script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6+U+Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script><script src="/js/load-photoswipe.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM&#43;D2scQbITxI" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script>
+<script> hljs.highlightAll(); </script>
+<script> document.querySelectorAll('pre.chroma').forEach(function (pre) { pre.style.padding = '0'; }); </script>
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6&#43;U&#43;Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script>
+
+<script src="/js/beautifulhugo-10976a71.min.103b7c957d9cbbee7fe2d76ce5fe36fbecfa66e9815897ee0fa6d2660f883964.js" integrity="sha256-EDt8lX2cu&#43;5/4tds5f42&#43;&#43;z6ZumBWJfuD6bSZg&#43;IOWQ=" crossorigin="anonymous"></script>
 
 
 

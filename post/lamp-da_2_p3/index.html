@@ -1,137 +1,130 @@
 
 
+
 <!DOCTYPE html>
-<html lang="fr" itemscope itemtype="http://schema.org/WebPage">
+<html lang="fr" itemscope itemtype="https://schema.org/WebPage">
   <head><script>
       (function() {
         var saved = localStorage.getItem('theme');
-        var dark = false;
         if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
         } else if (saved === 'light') {
           document.documentElement.setAttribute('data-theme', 'light');
         } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
-        }
-        var hljsDark = document.getElementById('hljs-dark');
-        if (hljsDark) {
-          hljsDark.disabled = !dark;
         }
       })();
     </script>
 
   <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
  
 
 
+  
   <title>Lampda - Partie 3 - Hu B</title>
 
   <meta name="description" content="Conception électronique (Créer un produit embarqué industriel)">
-  <meta name="author" content="Baptiste Hudyma"/><script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#website",
-  "@type": "WebSite",
-  "name": "HUB Logs",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#organization",
-  "@type": "Organization",
-  "name": "Baptiste Hudyma",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
+  <meta name="author" content="Baptiste Hudyma"/>
+
+
+
+
+
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/",
-  "@type": "WebPage",
-  "breadcrumb": {
-    "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/#breadcrumb"
-  },
-  "name": "Lampda - Partie 3",
-  "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/",
-      "name": "Home",
-      "position": 1
+      "@id": "https://BaptisteHudyma.github.io/#website",
+      "@type": "WebSite",
+      "name": "HUB Logs",
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/post/",
-      "name": "Posts",
-      "position": 2
+      "@id": "https://BaptisteHudyma.github.io/#organization",
+      "@type": "Organization",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/",
+      "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/",
+          "name": "Accueil",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/post/",
+          "name": "Posts",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/",
+          "name": "Lampda - Partie 3",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/#webpage",
+      "@type": "WebPage",
+      "breadcrumb": {
+        "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://BaptisteHudyma.github.io/#website"
+      },
       "name": "Lampda - Partie 3",
-      "position": 3
+      "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma",
+      "@type": "Person",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/#article",
+      "@type": "Article",
+      "author": [
+        {
+          "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma"
+        }
+      ],
+      "dateCreated": "2025-04-01T00:00:00+00:00",
+      "dateModified": "2025-04-01T00:00:00+00:00",
+      "datePublished": "2025-04-01T00:00:00+00:00",
+      "description": "Partie 3 - Conception électronique\n",
+      "headline": "Lampda - Partie 3",
+      "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
+      "inLanguage": "fr",
+      "keywords": [
+        "Electronic",
+        "Design"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/#webpage"
+      },
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "timeRequired": "PT16M",
+      "wordCount": 3357
     }
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/#article",
-  "@type": "Article",
-  "author": {
-    "@id": "https://BaptisteHudyma.github.io/#author",
-    "@type": "Person",
-    "name": "Baptiste Hudyma",
-    "url": "https://BaptisteHudyma.github.io/"
-  },
-  "dateCreated": "2025-04-01T00:00:00+00:00",
-  "dateModified": "2025-04-01T00:00:00+00:00",
-  "datePublished": "2025-04-01T00:00:00+00:00",
-  "description": "Partie 3 - Conception électronique\n",
-  "headline": "Lampda - Partie 3",
-  "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-  "inLanguage": "fr",
-  "isPartOf": {
-    "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/"
-  },
-  "keywords": [
-    "Electronic",
-    "Design"
-  ],
-  "mainEntityOfPage": {
-    "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p3/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "logo": {
-      "@type": "ImageObject",
-      "height": 60,
-      "url": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-      "width": 60
-    },
-    "name": "HUB Logs"
-  },
-  "timeRequired": "PT16M",
-  "wordCount": 3401
-}
-</script>
-
-
 <meta property="og:url" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p3/">
 	<meta property="og:site_name" content="HUB Logs">
 	<meta property="og:title" content="Lampda - Partie 3">
@@ -143,6 +136,12 @@
 		<meta property="article:modified_time" content="2025-04-01T00:00:00+00:00">
 		<meta property="article:tag" content="Electronic">
 		<meta property="article:tag" content="Design">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p1/">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p2/">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p4/">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p5/">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p6/">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p7/">
 <link rel="canonical" href="https://BaptisteHudyma.github.io/post/lamp-da_2_p3/" />
   <meta name="twitter:title" content="Lampda - Partie 3" />
   <meta name="twitter:description" content="Conception électronique (Créer un produit embarqué industriel)">
@@ -150,25 +149,18 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.165.0">
-<link rel="alternate" href="https://BaptisteHudyma.github.io/index.xml" type="application/rss+xml" title="HUB Logs">
+<meta name="generator" content="Hugo 0.170.0">
+<link rel="alternate" href="/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/brands.css" integrity="sha384-+PvcAGLOWIanfjuRoscHUyZB100N7wP779T8D3ao0FniyFFKMw9MIJpgtJO3+pdF" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/fontawesome.css" integrity="sha384-mj4mLShEAyWi4Bui9LmFkAjPYWof6WrG8DfS8ebHhjm4/MClMqMMHpQzehNk5HeM" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/regular.css" integrity="sha384-eS8Ja07iO8AOH11Hzegc5aZyN8CpY+oFwClH6MIlOKUOA3J4Oqjt8Xia9VUSU0GB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/solid.css" integrity="sha384-LpGibDKKReBRP3epUOaN9WBgkrQ1pJIvrrTugkYxVQgDvYuMCRaXk6YkrZ/h3aWk" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg.css" integrity="sha384-V18zH+yIEosaHAByV0h4dqHHMPzBxZ7CYz9GQ1YsLTE9QIkEme0jAw9Qir7aIFT+" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg-with-js.css" integrity="sha384-K25UPiwKhSAcEPQskU+UjXpz4iScCTNX5tcEpAGp1hQFNkOoIIwZiV69SfEfaRjK" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-font-face.css" integrity="sha384-YFnAdl87B7pW+Vhp7w9pvA8ZdBL8DQni4/++wrZ0f7o/Sc0pyThczmxZk9xLyc0Z" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-shims.css" integrity="sha384-FnTDI00psVcN3KkfAip/6yRCeN17N3R7HZoAj+2+nttp8n1/vHfYUWvlscoUUhGJ" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v5-font-face.css" integrity="sha384-FUMXkSpZU/e6Ua2owr0Mktp/gtxxiK1OgCS1vDr8Lsz+gbyDFMSiKeHBRa07EjDn" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/all.css" integrity="sha384-EXatlQyrOJgDaM9/a74ArMzy7/2bTMSrZj8ID1IPeVmc3GncfCugefCFWSLj8JL/" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8&#43;LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['$', '$']],
-        displayMath: [['$$', '$$']],
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
         processEscapes: true,
         processEnvironments: true
       },
@@ -177,45 +169,66 @@
       }
     };
   </script>
-
-  <link rel="stylesheet" href="/css/main.css" />
-  <link rel="stylesheet" href="/css/print.css" media="print" /><link rel="stylesheet" href="/css/dark.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM+G04821K1qZao/4QLJbet1pP4tcF+fdXq/9CdqAbWRl/L" crossorigin="anonymous"><link id="hljs-dark" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous"><link rel="stylesheet" href="/css/codeblock.css" /><link rel="stylesheet" href="/css/toc.css" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="/css/beautifulhugo-a80ae261.min.8b8c9bfa8197414c7b293a6c7b4590bd0789ef1f27797305e26c212ca6ce74a5.css" integrity="sha256-i4yb&#43;oGXQUx7KTpse0WQvQeJ7x8neXMF4mwhLKbOdKU=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" media="print" href="/css/print.min.83743dcf7d202ffad5106c6402ada89d7aa3ca6b19c23d0752af00d50d91b42a.css" integrity="sha256-g3Q9z30gL/rVEGxkAq2onXqjymsZwj0HUq8A1Q2RtCo=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" href="/css/hugo-easy-gallery.min.ea0200f0a4c1a78cf78ae24dd377e3d184195fa18f49eac5b4f2c5d4578aafe1.css" integrity="sha256-6gIA8KTBp4z3iuJN03fj0YQZX6GPSerFtPLF1FeKr&#43;E=" crossorigin="anonymous" />
+      
+<script defer src="/js/mermaid.217b66ef4279c33c141b4afe22effad10a91c02558dc70917be2c0981e78ed87.js" integrity="sha256-IXtm70J5wzwUG0r&#43;Iu/60QqRwCVY3HCRe&#43;LAmB547Yc=" crossorigin="anonymous"></script>
+      
+<script defer src="/js/mermaid-render.min.2460c639393cdd91a68e53f39f596c84f96a5947ecdd841d5069981e09606e4a.js" integrity="sha256-JGDGOTk83ZGmjlPzn1lshPlqWUfs3YQdUGmYHglgbko=" crossorigin="anonymous"></script>
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" />
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM&#43;G04821K1qZao/4QLJbet1pP4tcF&#43;fdXq/9CdqAbWRl/L" crossorigin="anonymous">
+  
+<link rel="stylesheet" id="hljs-dark" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous">
+  <script>
+    
+    (function() {
+      var saved = localStorage.getItem('theme');
+      var hljsDark = document.getElementById('hljs-dark');
+      if (hljsDark && (saved === 'dark' || saved === 'light')) {
+        hljsDark.media = (saved === 'dark') ? 'all' : 'not all';
+      }
+    })();
+  </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei&#43;Zx/1oA/0l8ysE" crossorigin="anonymous">
 
   </head>
   <body>
     <nav class="navbar navbar-expand-md navbar-light navbar-custom fixed-top">
   <div class="container-fluid">
-    <a class="navbar-brand" href="https://BaptisteHudyma.github.io/">Hu B</a>
+    
+    <a class="navbar-brand" href="/">Hu B</a>
     <div class="d-flex align-items-center">
       
       
       
-      
-      
-      
-      <button class="theme-toggle" id="toc-toggle" aria-label="Table of contents" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table of contents">
+      <button class="theme-toggle" id="toc-toggle" aria-controls="toc-panel" aria-expanded="false" aria-label="Table des matières" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table des matières">
         <span class="fas fa-list"></span>
       </button>
       
       
       
       <button class="theme-toggle" id="theme-toggle" aria-label="Thème" data-bs-toggle="tooltip" data-bs-placement="bottom" data-tooltip-auto="Auto (suit le système)" data-tooltip-light="Mode clair" data-tooltip-dark="Mode sombre" title="Auto (suit le système)">
-        <span class="fas fa-adjust" id="theme-icon-auto"></span>
+        <span class="fas fa-circle-half-stroke" id="theme-icon-auto"></span>
         <span class="fas fa-sun" id="theme-icon-light" style="display: none;"></span>
         <span class="fas fa-moon" id="theme-icon-dark" style="display: none;"></span>
       </button>
       
       
       <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Activer la navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+  <span class="navbar-toggler-icon"></span>
+</button>
+
     </div>
 
     <div class="collapse navbar-collapse" id="main-navbar">
       <ul class="navbar-nav ms-auto">
         
-          
           
           
             <li class="nav-item" >
@@ -225,13 +238,11 @@
         
           
           
-          
             <li class="nav-item" >
               <a class="nav-link" title="Tags" href="/tags">Tags</a>
             </li>
           
         
-          
           
           
             <li class="nav-item" >
@@ -259,7 +270,7 @@
       
         <div class="avatar-container">
           <div class="avatar-img-border">
-            <a title="HUB Logs" href="https://BaptisteHudyma.github.io/">
+            <a title="HUB Logs" href="/">
               <img class="avatar-img" src="/img/github_profile.jpg" alt="HUB Logs" />
              
             </a>
@@ -294,9 +305,7 @@
           <div class="col-md-10 offset-md-1">
             <div class="post-heading">
               
-              
-                <h1>Lampda - Partie 3</h1>
-              
+              <h1>Lampda - Partie 3</h1>
               
               
               
@@ -312,11 +321,21 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le avril 1, 2025
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;3401&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le avril 1, 2025
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;3357&nbsp;mots
+    
   
   
   
@@ -341,19 +360,28 @@
         <article role="main" class="blog-post">
           
 
+
           
 
+          
+<nav class="series-box" aria-label="Série: Lampda">
+  <div class="series-box-header">
+    <span class="series-box-label">Série</span>
+    <a class="series-box-title" href="/series/lampda/">Lampda</a>
+    <span class="series-box-count">Partie 3 sur 7</span>
+  </div>
+  <ol class="series-box-list">
+    <li><a href="/post/lamp-da_2_p1/">Partie 1: Post-mortem V0, objectifs et spécifications des V1</a></li>
+    <li><a href="/post/lamp-da_2_p2/">Partie 2: Choix techniques</a></li>
+    <li class="series-box-current" aria-current="page">Partie 3: Conception électronique</li>
+    <li><a href="/post/lamp-da_2_p4/">Partie 4: Conception mécanique</a></li>
+    <li><a href="/post/lamp-da_2_p5/">Partie 5: Conception logicielle</a></li>
+    <li><a href="/post/lamp-da_2_p6/">Partie 6: Pré-série industrielle (construction de 200 lanternes)</a></li>
+    <li><a href="/post/lamp-da_2_p7/">Partie 7: Post-mortem &amp; conclusion</a></li>
+  </ol>
+</nav>
+          
           <p><em><strong>Partie 3 - Conception électronique</strong></em></p>
-<p>Index :</p>
-<ul>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p1/">Partie 1: Post-mortem V0, objectifs et spécifications des V1</a></li>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p2/">Partie 2: Choix techniques</a></li>
-<li><strong>Partie 3 (vous êtes ici)</strong> : Conception électronique</li>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p4/">Partie 4: Conception mécanique</a></li>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p5/">Partie 5: Conception logicielle</a></li>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p6/">Partie 6: Pré-série industrielle (construction de 200 lanternes)</a></li>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p7/">Partie 7: Post-mortem &amp; conclusion</a></li>
-</ul>
 <p>Ce chapitre est réservé à la conception du circuit intégré, utilisant les composants choisis dans la Partie 2.</p>
 <h2 id="évaluation-des-optimisations-de-coût-de-fabrication">Évaluation des optimisations de coût de fabrication</h2>
 <p>En première étape, j&rsquo;ai réalisé une estimation avec les fabricants de PCB pour repérer les paliers d’augmentation de tarifs, à prendre en compte lors du design.</p>
@@ -375,139 +403,137 @@ La sélection des composants m&rsquo;a pris plusieurs semaines, et je me suis ai
 <p>Pas exemple, le BQ25713 nécessite des condensateurs avec un certain derating, voltage, capacité&hellip; Mais également des MOSFETs avec une dizaine de paramètres à vérifier, etc.
 Certains composants nécessitent des calculs pour obtenir les valeurs à sélectionner, c&rsquo;est un gigantesque casse-tête.</p>
 <p>Mais après plusieurs semaines à lire des documents techniques, plusieurs semaines à relier les composants entre eux, et plusieurs semaines à se relire pour vérifier qu&rsquo;il n&rsquo;y a pas d&rsquo;erreurs, voici le résultat :</p>
-
-<link rel="stylesheet" href="/css/hugo-easy-gallery.css" />
-<div class="gallery caption-position-bottom caption-effect-fade hover-effect-zoom hover-transition" itemscope itemtype="http://schema.org/ImageGallery">
+<div class="gallery caption-position-bottom caption-effect-fade hover-effect-zoom hover-transition" itemscope itemtype="https://schema.org/ImageGallery">
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/33v_line.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/33v_line.png" alt="33v line" />
 				    </div>
 			      <figcaption>
 		          <p>33v line</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/33v_line.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/33v_line.png" itemprop="contentUrl" data-pswp-width="1476" data-pswp-height="312"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/balancer.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/balancer.png" alt="Balancer" />
 				    </div>
 			      <figcaption>
 		          <p>Balancer</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/balancer.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/balancer.png" itemprop="contentUrl" data-pswp-width="1290" data-pswp-height="899"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/liion_charger.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/liion_charger.png" alt="Liion charger" />
 				    </div>
 			      <figcaption>
 		          <p>Liion charger</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/liion_charger.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/liion_charger.png" itemprop="contentUrl" data-pswp-width="1122" data-pswp-height="837"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/microcontroler.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/microcontroler.png" alt="Microcontroler" />
 				    </div>
 			      <figcaption>
 		          <p>Microcontroler</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/microcontroler.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/microcontroler.png" itemprop="contentUrl" data-pswp-width="1178" data-pswp-height="777"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/ports.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/ports.png" alt="Ports" />
 				    </div>
 			      <figcaption>
 		          <p>Ports</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/ports.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/ports.png" itemprop="contentUrl" data-pswp-width="766" data-pswp-height="703"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/power_gate.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/power_gate.png" alt="Power gate" />
 				    </div>
 			      <figcaption>
 		          <p>Power gate</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/power_gate.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/power_gate.png" itemprop="contentUrl" data-pswp-width="994" data-pswp-height="457"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/sensor_imu.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/sensor_imu.png" alt="Sensor imu" />
 				    </div>
 			      <figcaption>
 		          <p>Sensor imu</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/sensor_imu.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/sensor_imu.png" itemprop="contentUrl" data-pswp-width="695" data-pswp-height="394"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/sensor_mems.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/sensor_mems.png" alt="Sensor mems" />
 				    </div>
 			      <figcaption>
 		          <p>Sensor mems</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/sensor_mems.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/sensor_mems.png" itemprop="contentUrl" data-pswp-width="1092" data-pswp-height="315"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/usb_negociation.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/usb_negociation.png" alt="USB negociation" />
 				    </div>
 			      <figcaption>
 		          <p>USB negociation</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/usb_negociation.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/usb_negociation.png" itemprop="contentUrl" data-pswp-width="989" data-pswp-height="552"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/usb_protection.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/usb_protection.png" alt="USB protection" />
 				    </div>
 			      <figcaption>
 		          <p>USB protection</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/usb_protection.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/usb_protection.png" itemprop="contentUrl" data-pswp-width="1161" data-pswp-height="459"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/usb_signal.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/usb_signal.png" alt="USB signal" />
 				    </div>
 			      <figcaption>
 		          <p>USB signal</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/usb_signal.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/usb_signal.png" itemprop="contentUrl" data-pswp-width="922" data-pswp-height="366"></a>
 				  </figure>
 				</div>
 				<div class="box">
-				  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+				  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
 				    <div class="img" style="background-image: url('/static/lamp_da_2/electrical/vbus_gate.png');" >
 				      <img itemprop="thumbnail" src="/static/lamp_da_2/electrical/vbus_gate.png" alt="Vbus gate" />
 				    </div>
 			      <figcaption>
 		          <p>Vbus gate</p>
 			      </figcaption>
-				    <a href="/static/lamp_da_2/electrical/vbus_gate.png" itemprop="contentUrl"></a>
+				    <a href="/static/lamp_da_2/electrical/vbus_gate.png" itemprop="contentUrl" data-pswp-width="1213" data-pswp-height="704"></a>
 				  </figure>
 				</div>
 </div>
@@ -525,9 +551,8 @@ Ces encoches asymétriques servent également à toujours installer le PCB de la
 Cette régularité permet de calibrer une seule fois la position et rotation de l&rsquo;IMU et réutiliser cette calibration dans toutes les lampes.
 Cela permet aussi d&rsquo;avoir toujours les mêmes distances entre les connecteurs physiques et les connecteurs du PCB.</p>
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade center" style="max-width:50%">
-  <figure class="center" itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+  <figure class="center" itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
     <div class="img">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_shape.png" alt="Format final du PCB"/>
     </div>
@@ -593,9 +618,8 @@ Cela permet aussi d&rsquo;avoir toujours les mêmes distances entre les connecte
 <p>Le placement des composants contraint également le placement des ports de la carte.
 Sur l&rsquo;image ci-dessous, vous pourrez noter la position du port des Leds, du port USB, du connecteur des batteries et des GPIO.</p>
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade center" style="max-width:50%">
-  <figure class="center" itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+  <figure class="center" itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
     <div class="img">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_areas.png" alt="Zone des composants sur le PCB"/>
     </div>
@@ -626,15 +650,12 @@ Heureusement ça n&rsquo;a posé aucun problèmes en fonctionnement.</p>
 </ul>
 <p>Ci-dessous, des images du placement des composants sur le PCB.
 Ce processus est itératif, je n&rsquo;ai pas obtenu ce résultat en un essai, mais en plusieurs semaines de travail.</p>
-
-
-<div class="gallery caption-position-bottom caption-effect-fade hover-effect-grow hover-transition" itemscope itemtype="http://schema.org/ImageGallery">
+<div class="gallery caption-position-bottom caption-effect-fade hover-effect-grow hover-transition" itemscope itemtype="https://schema.org/ImageGallery">
 	  
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" >
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-    <div class="img" style="background-image: url('/static/lamp_da_2/pcb_components.png');">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
+    <div class="img" style="background-image: url(&#39;/static/lamp_da_2/pcb_components.png&#39;);">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_components.png" alt="Placement des composants"/>
     </div>
     <a href="/static/lamp_da_2/pcb_components.png" itemprop="contentUrl" target="_blank"></a>
@@ -645,10 +666,9 @@ Ce processus est itératif, je n&rsquo;ai pas obtenu ce résultat en un essai, m
 
 
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" >
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-    <div class="img" style="background-image: url('/static/lamp_da_2/pcb_components_render.png');">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
+    <div class="img" style="background-image: url(&#39;/static/lamp_da_2/pcb_components_render.png&#39;);">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_components_render.png" alt="Placement des composants (render)"/>
     </div>
     <a href="/static/lamp_da_2/pcb_components_render.png" itemprop="contentUrl" target="_blank"></a>
@@ -700,16 +720,13 @@ J&rsquo;ai donc placé le port femelle du connecteur XH en dessous du PCB.</p>
 <p>Le dernier point important est la largeur des pistes.
 Certaines pistes de ce PCB vont transporter jusqu&rsquo;à 3 ampères à 20 volts, et doivent avoir une grande largeur en conséquence.
 Cette largeur dépend de l&rsquo;épaisseur des couches et la qualité du cuivre, et est donc dépendante du fabricant.
-Pour ma part, j&rsquo;ai pu tester avec des prototypes que la largeur que j&rsquo;avais choisis était suffisante.</p>
-
-
-<div class="gallery caption-position-bottom caption-effect-fade hover-effect-grow hover-transition" itemscope itemtype="http://schema.org/ImageGallery">
+Pour ma part, j&rsquo;ai pu tester avec des prototypes que la largeur que j&rsquo;avais choisie était suffisante.</p>
+<div class="gallery caption-position-bottom caption-effect-fade hover-effect-grow hover-transition" itemscope itemtype="https://schema.org/ImageGallery">
 	  
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" >
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-    <div class="img" style="background-image: url('/static/lamp_da_2/pcb_routed.png');">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
+    <div class="img" style="background-image: url(&#39;/static/lamp_da_2/pcb_routed.png&#39;);">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_routed.png" alt="Routage final (sans plan de masse)"/>
     </div>
     <a href="/static/lamp_da_2/pcb_routed.png" itemprop="contentUrl" target="_blank"></a>
@@ -720,10 +737,9 @@ Pour ma part, j&rsquo;ai pu tester avec des prototypes que la largeur que j&rsqu
 
 
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" >
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-    <div class="img" style="background-image: url('/static/lamp_da_2/pcb_routed_front_render.png');">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
+    <div class="img" style="background-image: url(&#39;/static/lamp_da_2/pcb_routed_front_render.png&#39;);">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_routed_front_render.png" alt="Routage final avant (render)"/>
     </div>
     <a href="/static/lamp_da_2/pcb_routed_front_render.png" itemprop="contentUrl" target="_blank"></a>
@@ -734,10 +750,9 @@ Pour ma part, j&rsquo;ai pu tester avec des prototypes que la largeur que j&rsqu
 
 
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" >
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-    <div class="img" style="background-image: url('/static/lamp_da_2/pcb_routed_back_render.png');">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
+    <div class="img" style="background-image: url(&#39;/static/lamp_da_2/pcb_routed_back_render.png&#39;);">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_routed_back_render.png" alt="Routage final arrière (render)"/>
     </div>
     <a href="/static/lamp_da_2/pcb_routed_back_render.png" itemprop="contentUrl" target="_blank"></a>
@@ -760,8 +775,6 @@ Je ne suis pas formé à la conception de circuits intégrés, et j&rsquo;ai app
 <p>En tout, six générations de prototypes de circuit ont été construits.
 Ils représentent la vraie temporalité du projet, avec tous les problèmes qui ont été corrigés.
 Les résolutions de ces problèmes ont été mentionnés dans les spécifications comme des données d’entrée, mais dans les faits, ils ont été le fruit d’un travail itératif.</p>
-<script defer src="/js/mermaid.js"></script>
-<script defer src="/js/mermaid-render.js"></script>
 <div class="mermaid-container" style="text-align:center"><div class="theme-light"></div>
   <div class="theme-dark"></div></div>
 <pre class="mermaid-src" style="display:none">
@@ -806,9 +819,8 @@ gantt
 	</tbody>
 </table>
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" style="max-width:50%">
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
     <div class="img">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_proto_1.png" alt="Prototype 1 (render)"/>
     </div>
@@ -846,9 +858,8 @@ Je n&rsquo;avais pas encore réalisé que le mode OTG était capable de jouer ce
 	</tbody>
 </table>
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" style="max-width:50%">
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
     <div class="img">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_proto_2.png" alt="Prototype 2 (render)"/>
     </div>
@@ -886,7 +897,7 @@ De plus, j&rsquo;ai souvent eu des frais supplémentaires à payer après que la
 J&rsquo;ai donc changé de fournisseur et je ne travaillerai plus jamais avec eux.</p>
 <p>J&rsquo;utilise maintenant PCB WAY, qui sont plus chers, mais dont je n&rsquo;ai jamais eu à me plaindre.
 Leur travail est à mon avis de bien meilleure qualité.
-Je n&rsquo;ai malheureusement pas trouvé de fabriquant en Europe qui acceptait ma commande, notamment à cause du composant BGA.</p>
+Je n&rsquo;ai malheureusement pas trouvé de fabricant en Europe qui acceptait ma commande, notamment à cause du composant BGA.</p>
 <p>Après réparation des deux derniers circuits encore fonctionnels, j&rsquo;ai pu continuer les tests de cette génération.</p>
 <p>La négociation USB-PD fonctionne sans accrocs, la charge des batteries est parfaite, le circuit est stable en tension et température.
 L&rsquo;alimentation des Leds fonctionne sans accros également.</p>
@@ -912,9 +923,8 @@ L&rsquo;alimentation des Leds fonctionne sans accros également.</p>
 	</tbody>
 </table>
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" style="max-width:50%">
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
     <div class="img">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_proto_3.png" alt="Prototype 3 (render)"/>
     </div>
@@ -929,7 +939,7 @@ L&rsquo;alimentation des Leds fonctionne sans accros également.</p>
 <p>Avec la dernière génération en grande majorité fonctionnelle, j&rsquo;ai commandé plus de PCB qu&rsquo;avant.</p>
 <p>Sur les 10 circuits, cinq fonctionnent parfaitement !</p>
 <p>Les autres ont été détruits dans des tests assez violents.
-J&rsquo;ai par exemple tenté d&rsquo;alimenter un ruban RGB avec le contrôleur CV, ce qui a juste produit des surtentions sur la GPIO de contrôle des Leds indexables.
+J&rsquo;ai par exemple tenté d&rsquo;alimenter un ruban RGB avec le contrôleur CV, ce qui a juste produit des surtensions sur la GPIO de contrôle des Leds indexables.
 D&rsquo;autres tests de sureté sur les surtensions/courants sur VBUS et la batterie ont aussi eu raison de certains circuits.</p>
 <table>
 	<thead>
@@ -958,9 +968,8 @@ D&rsquo;autres tests de sureté sur les surtensions/courants sur VBUS et la batt
 	</tbody>
 </table>
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" style="max-width:50%">
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
     <div class="img">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_proto_4.png" alt="Prototype 4 (render)"/>
     </div>
@@ -1016,9 +1025,8 @@ Ces ports de programmation ne coûtent rien, car ils sont définis uniquement so
 <p>Sur cette génération, j&rsquo;ai commencé à fatiguer de faire des cours circuits en soudant les fils de batteries (hot wires), et j&rsquo;ai donc décidé d&rsquo;ajouter le connecteur XH pour les batteries sur la prochaine version.</p>
 <p>Le PCB commence à être bien mature, la prochaine génération sera celle de la production de masse.</p>
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" style="max-width:50%">
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
     <div class="img">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_proto_5.png" alt="Prototype 5 (render)"/>
     </div>
@@ -1044,18 +1052,15 @@ Les circuits arrivent un mois plus tard et les tests effectués dans l&rsquo;anx
 <p>Les circuits V1.1 ont tout de même des petits problèmes, que j&rsquo;ai corrigé pour la V1.2 pour la plupart :</p>
 <ul>
 <li>Les rubans jaunes scintillent : C&rsquo;est à peine visible, mais je mesure une oscillation de 15 Hz avec une amplitude de quelques millivolts qui suffit à produire un scintillement visible. Je n&rsquo;ai toujours pas trouvé la cause.</li>
-<li>Quand le système est très chaud, un voltage de 4.5 V apparait sur VBUS même si aucun cable USB n&rsquo;est branché. J&rsquo;ai identifié que ce voltage provient d&rsquo;une diode Schottky qui devient passante au-dessus de 70°C. Ajout d&rsquo;une pulldown sur la ligne VBUS_5V. En attendant, j&rsquo;ai développé un fix Software pour les circuits V1.0 et V1.1.</li>
+<li>Quand le système est très chaud, un voltage de 4.5 V apparait sur VBUS même si aucun câble USB n&rsquo;est branché. J&rsquo;ai identifié que ce voltage provient d&rsquo;une diode Schottky qui devient passante au-dessus de 70°C. Ajout d&rsquo;une pulldown sur la ligne VBUS_5V. En attendant, j&rsquo;ai développé un fix Software pour les circuits V1.0 et V1.1.</li>
 </ul>
 <p>Et on y est ! Des circuits fonctionnels, tout le design en place, il est temps de construire des lampes.</p>
-
-
-<div class="gallery caption-position-bottom caption-effect-fade hover-effect-grow hover-transition" itemscope itemtype="http://schema.org/ImageGallery">
+<div class="gallery caption-position-bottom caption-effect-fade hover-effect-grow hover-transition" itemscope itemtype="https://schema.org/ImageGallery">
 	  
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" >
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-    <div class="img" style="background-image: url('/static/lamp_da_2/pcb_v11_back.jpeg');">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
+    <div class="img" style="background-image: url(&#39;/static/lamp_da_2/pcb_v11_back.jpeg&#39;);">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_v11_back.jpeg" alt="PCB version 1.1 arrière"/>
     </div>
     <a href="/static/lamp_da_2/pcb_v11_back.jpeg" itemprop="contentUrl" target="_blank"></a>
@@ -1066,10 +1071,9 @@ Les circuits arrivent un mois plus tard et les tests effectués dans l&rsquo;anx
 
 
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" >
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-    <div class="img" style="background-image: url('/static/lamp_da_2/pcb_v11_front.jpeg');">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
+    <div class="img" style="background-image: url(&#39;/static/lamp_da_2/pcb_v11_front.jpeg&#39;);">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_v11_front.jpeg" alt="PCB version 1.1 avant"/>
     </div>
     <a href="/static/lamp_da_2/pcb_v11_front.jpeg" itemprop="contentUrl" target="_blank"></a>
@@ -1080,10 +1084,9 @@ Les circuits arrivent un mois plus tard et les tests effectués dans l&rsquo;anx
 
 
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" >
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-    <div class="img" style="background-image: url('/static/lamp_da_2/pcb_proto_6.png');">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
+    <div class="img" style="background-image: url(&#39;/static/lamp_da_2/pcb_proto_6.png&#39;);">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_proto_6.png" alt="PCB version 1.1 (render)"/>
     </div>
     <a href="/static/lamp_da_2/pcb_proto_6.png" itemprop="contentUrl" target="_blank"></a>
@@ -1094,10 +1097,9 @@ Les circuits arrivent un mois plus tard et les tests effectués dans l&rsquo;anx
 
 
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" >
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-    <div class="img" style="background-image: url('/static/lamp_da_2/pcb_test_1.jpeg');">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
+    <div class="img" style="background-image: url(&#39;/static/lamp_da_2/pcb_test_1.jpeg&#39;);">
       <img itemprop="thumbnail" src="/static/lamp_da_2/pcb_test_1.jpeg" alt="Test d&#39;un PCB avec des condensateurs électrolytiques"/>
     </div>
     <a href="/static/lamp_da_2/pcb_test_1.jpeg" itemprop="contentUrl" target="_blank"></a>
@@ -1108,10 +1110,9 @@ Les circuits arrivent un mois plus tard et les tests effectués dans l&rsquo;anx
 
 
 
-
 <div class="box fancy-figure caption-position-bottom caption-effect-fade" >
-  <figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-    <div class="img" style="background-image: url('/static/lamp_da_2/rgb_lamp_test.jpeg');">
+  <figure itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
+    <div class="img" style="background-image: url(&#39;/static/lamp_da_2/rgb_lamp_test.jpeg&#39;);">
       <img itemprop="thumbnail" src="/static/lamp_da_2/rgb_lamp_test.jpeg" alt="Test de la lampe colorée avec un circuit 1.0"/>
     </div>
     <a href="/static/lamp_da_2/rgb_lamp_test.jpeg" itemprop="contentUrl" target="_blank"></a>
@@ -1193,12 +1194,17 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
           
           
 
+          
 
         
         
           <div class="blog-tags">
-            <span>Tags: </span>
-            <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;
+            <span>Étiquettes : </span>
+            
+              <a href="/tags/electronic/">Electronic</a>&nbsp;
+            
+              <a href="/tags/design/">Design</a>&nbsp;
+            
           </div>
         
 
@@ -1207,12 +1213,11 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
             <section id="social-share">
               <div class="footer-links">
                 
-
 <div class="share-box" role="region">
     <ul class="share" aria-label="Social sharing" role="list">
       
       <li role="listitem">
-        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da_2_p3%2f&amp;text=Lampda%20-%20Partie%203&amp;via=" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
+        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da_2_p3%2f&amp;text=Lampda%20-%20Partie%203" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
           <i class="fab fa-twitter" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Twitter</span>
         </a>
@@ -1244,14 +1249,6 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
 
       
       <li role="listitem">
-        <a href="//www.stumbleupon.com/submit?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da_2_p3%2f&amp;title=Lampda%20-%20Partie%203" target="_blank" rel="noopener noreferrer" title="Share on StumbleUpon">
-          <i class="fab fa-stumbleupon" aria-hidden="true"></i>
-          <span class="visually-hidden">Share on StumbleUpon</span>
-        </a>
-      </li>
-
-      
-      <li role="listitem">
         <a href="//www.pinterest.com/pin/create/button/?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da_2_p3%2f&amp;description=Lampda%20-%20Partie%203" target="_blank" rel="noopener noreferrer" title="Share on Pinterest">
           <i class="fab fa-pinterest" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Pinterest</span>
@@ -1261,13 +1258,12 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
       
       <li role="listitem">
         <a href="mailto:?body=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da_2_p3%2f&amp;subject=Lampda%20-%20Partie%203" title="Share via email">
-          <i class="fab fa-at" aria-hidden="true"></i>
+          <i class="fas fa-at" aria-hidden="true"></i>
           <span class="visually-hidden">Share via email</span>
         </a>
       </li>
     </ul>
   </div>
-  
 
               </div>
             </section>
@@ -1277,28 +1273,28 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
             <h4 class="see-also">Suggestions de lecture :</h4>
             <div class="see-also-list">
               
-                <a href="/post/lamp-da_2_p7/" class="see-also-item">
-                  <span class="see-also-item-title">| Lampda - Partie 7</span>
-                  
-                </a>
-              
-                <a href="/post/lamp-da_2_p6/" class="see-also-item">
-                  <span class="see-also-item-title">| Lampda - Partie 6</span>
-                  
-                </a>
-              
-                <a href="/post/lamp-da_2_p5/" class="see-also-item">
-                  <span class="see-also-item-title">| Lampda - Partie 5</span>
-                  
-                </a>
-              
-                <a href="/post/lamp-da_2_p4/" class="see-also-item">
-                  <span class="see-also-item-title">| Lampda - Partie 4</span>
-                  
-                </a>
-              
                 <a href="/post/lamp-da_2_p2/" class="see-also-item">
                   <span class="see-also-item-title">| Lampda - Partie 2</span>
+                  
+                </a>
+              
+                <a href="/post/lamp-da_2_p1/" class="see-also-item">
+                  <span class="see-also-item-title">| Lampda - Partie 1</span>
+                  
+                </a>
+              
+                <a href="/post/lamp-da/" class="see-also-item">
+                  <span class="see-also-item-title">| Construction d&#39;une lanterne compacte</span>
+                  
+                </a>
+              
+                <a href="/post/plant_touch_sensor/" class="see-also-item">
+                  <span class="see-also-item-title">| Plante tactile</span>
+                  
+                </a>
+              
+                <a href="/post/harpe_laser/" class="see-also-item">
+                  <span class="see-also-item-title">| Harpe laser</span>
                   
                 </a>
               
@@ -1309,19 +1305,19 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
 
       
         
-          <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p2/" class="nav-side-arrow nav-side-prev" title="Lampda - Partie 2" aria-label="Post précédent: Lampda - Partie 2">
+          <a href="/post/lamp-da_2_p2/" class="nav-side-arrow nav-side-prev" title="Lampda - Partie 2" aria-label="Post précédent: Lampda - Partie 2">
             <i class="fas fa-chevron-left"></i>
           </a>
         
         
-          <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p4/" class="nav-side-arrow nav-side-next" title="Lampda - Partie 4" aria-label="Post suivant: Lampda - Partie 4">
+          <a href="/post/lamp-da_2_p4/" class="nav-side-arrow nav-side-next" title="Lampda - Partie 4" aria-label="Post suivant: Lampda - Partie 4">
             <i class="fas fa-chevron-right"></i>
           </a>
         
         <ul class="post-pager blog-post-pager">
           
             <li class="pager-prev">
-              <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p2/" data-bs-toggle="tooltip" data-bs-placement="top" title="Lampda - Partie 2"><i class="fas fa-chevron-left"></i> Post précédent</a>
+              <a href="/post/lamp-da_2_p2/" data-bs-toggle="tooltip" data-bs-placement="top" title="Lampda - Partie 2"><i class="fas fa-chevron-left"></i> Post précédent</a>
             </li>
           
           <li class="pager-center">
@@ -1330,7 +1326,7 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
           </li>
           
             <li class="pager-next">
-              <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p4/" data-bs-toggle="tooltip" data-bs-placement="top" title="Lampda - Partie 4">Post suivant <i class="fas fa-chevron-right"></i></a>
+              <a href="/post/lamp-da_2_p4/" data-bs-toggle="tooltip" data-bs-placement="top" title="Lampda - Partie 4">Post suivant <i class="fas fa-chevron-right"></i></a>
             </li>
           
         </ul>
@@ -1347,14 +1343,17 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
       
         
       
-
-      <div class="toc-wrapper" id="toc-wrapper" data-toc-mode="headings">
-  <div class="toc-panel" id="toc-panel" role="dialog" aria-label="Table of contents">
-    <div class="toc-header">
-      <span class="toc-title">Table of Contents</span>
-      <button class="toc-close" id="toc-close" aria-label="Close table of contents">&times;</button>
     </div>
-    <nav class="toc-body"><nav id="TableOfContents">
+  </div>
+</div>
+
+    
+    <div class="offcanvas offcanvas-start toc-panel" id="toc-panel" tabindex="-1" aria-labelledby="toc-title" data-toc-mode="headings">
+  <div class="offcanvas-header">
+    <span class="offcanvas-title toc-title" id="toc-title">Table des matières</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer la table des matières"></button>
+  </div>
+  <nav class="offcanvas-body toc-body"><nav id="TableOfContents">
   <ul>
     <li><a href="#évaluation-des-optimisations-de-coût-de-fabrication">Évaluation des optimisations de coût de fabrication</a></li>
     <li><a href="#schématique">Schématique</a></li>
@@ -1378,14 +1377,7 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
     <li><a href="#conclusion">Conclusion</a></li>
   </ul>
 </nav></nav>
-  </div>
-  <div class="toc-backdrop" id="toc-backdrop"></div>
 </div>
-
-    </div>
-  </div>
-</div>
-
     
       
 <footer>
@@ -1395,9 +1387,7 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
       <div class="col-md-10 offset-md-1">
         <ul class="list-inline text-center footer-links">
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fas fa-envelope fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -1406,9 +1396,7 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
               </li>
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-github fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -1416,9 +1404,7 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
                 </a>
               </li>
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-gitlab fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -1431,15 +1417,14 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
           
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://linkedin.com/in/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://linkedin.com/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-linkedin fa-stack-1x fa-inverse" aria-hidden="true"></i>
                   </span>
                 </a>
               </li>
+          
           
           
           
@@ -1502,12 +1487,12 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
             &nbsp;&bull;&nbsp;
           
           
-            <a href="https://BaptisteHudyma.github.io/">Hu B</a>
+            <a href="/">Hu B</a>
           
         </p>
         
         <p class="credits theme-by text-muted">
-          Carbure avec <a href="https://gohugo.io">Hugo v0.165.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          Carbure avec <a href="https://gohugo.io">Hugo v0.170.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>
@@ -1519,14 +1504,17 @@ Les circuits V1.1 sont en circulation depuis octobre 2025 avec beaucoup de succ�
 
       
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.min.js" crossorigin="anonymous"></script>
-<script src="https://code.jquery.com/jquery-4.0.0.slim.min.js" integrity="sha384-tcspKDb5tWvyRCOWzevlAeQgHeEzYdUHJpcgnIhcP9w4CnfD7DLAcS+k9QzLbRJO" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
-<script src="/js/main.js"></script><script src="/js/toc.js"></script><script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script><script> hljs.highlightAll(); </script>
-<script> $(document).ready(function() {$("pre.chroma").css("padding","0");}); </script><script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6+U+Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script><script src="/js/load-photoswipe.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM&#43;D2scQbITxI" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script>
+<script> hljs.highlightAll(); </script>
+<script> document.querySelectorAll('pre.chroma').forEach(function (pre) { pre.style.padding = '0'; }); </script>
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6&#43;U&#43;Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script>
+
+<script src="/js/beautifulhugo-10976a71.min.103b7c957d9cbbee7fe2d76ce5fe36fbecfa66e9815897ee0fa6d2660f883964.js" integrity="sha256-EDt8lX2cu&#43;5/4tds5f42&#43;&#43;z6ZumBWJfuD6bSZg&#43;IOWQ=" crossorigin="anonymous"></script>
 
 
 

@@ -1,136 +1,130 @@
 
 
+
 <!DOCTYPE html>
-<html lang="fr" itemscope itemtype="http://schema.org/WebPage">
+<html lang="fr" itemscope itemtype="https://schema.org/WebPage">
   <head><script>
       (function() {
         var saved = localStorage.getItem('theme');
-        var dark = false;
         if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
         } else if (saved === 'light') {
           document.documentElement.setAttribute('data-theme', 'light');
         } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
-        }
-        var hljsDark = document.getElementById('hljs-dark');
-        if (hljsDark) {
-          hljsDark.disabled = !dark;
         }
       })();
     </script>
 
   <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
  
 
 
+  
   <title>Génération de galaxies - Hu B</title>
 
   <meta name="description" content="Après m&rsquo;être attaqué a la génération procédurale de systèmes planétaires, j&rsquo;ai décidé de monter un peu dans l&rsquo;échelle de l&rsquo;univers en tentant ma chance sur les galaxies.">
-  <meta name="author" content="Baptiste Hudyma"/><script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#website",
-  "@type": "WebSite",
-  "name": "HUB Logs",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#organization",
-  "@type": "Organization",
-  "name": "Baptiste Hudyma",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
+  <meta name="author" content="Baptiste Hudyma"/>
+
+
+
+
+
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/",
-  "@type": "WebPage",
-  "breadcrumb": {
-    "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/#breadcrumb"
-  },
-  "name": "Génération de galaxies",
-  "url": "https://BaptisteHudyma.github.io/post/galaxy_generation/"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/",
-      "name": "Home",
-      "position": 1
+      "@id": "https://BaptisteHudyma.github.io/#website",
+      "@type": "WebSite",
+      "name": "HUB Logs",
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/post/",
-      "name": "Posts",
-      "position": 2
+      "@id": "https://BaptisteHudyma.github.io/#organization",
+      "@type": "Organization",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/post/galaxy_generation/",
+      "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/",
+          "name": "Accueil",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/post/",
+          "name": "Posts",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/post/galaxy_generation/",
+          "name": "Génération de galaxies",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/#webpage",
+      "@type": "WebPage",
+      "breadcrumb": {
+        "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://BaptisteHudyma.github.io/#website"
+      },
       "name": "Génération de galaxies",
-      "position": 3
+      "url": "https://BaptisteHudyma.github.io/post/galaxy_generation/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma",
+      "@type": "Person",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/#article",
+      "@type": "Article",
+      "author": [
+        {
+          "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma"
+        }
+      ],
+      "dateCreated": "2020-06-15T00:00:00+00:00",
+      "dateModified": "2020-06-15T00:00:00+00:00",
+      "datePublished": "2020-06-15T00:00:00+00:00",
+      "description": "Après m’être attaqué a la génération procédurale de systèmes planétaires, j’ai décidé de monter un peu dans l’échelle de l’univers en tentant ma chance sur les galaxies.\n",
+      "headline": "Génération de galaxies",
+      "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
+      "inLanguage": "fr",
+      "keywords": [
+        "Procedural generation",
+        "Octree"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/#webpage"
+      },
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "timeRequired": "PT6M",
+      "wordCount": 1063
     }
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/#article",
-  "@type": "Article",
-  "author": {
-    "@id": "https://BaptisteHudyma.github.io/#author",
-    "@type": "Person",
-    "name": "Baptiste Hudyma",
-    "url": "https://BaptisteHudyma.github.io/"
-  },
-  "dateCreated": "2020-06-15T00:00:00+00:00",
-  "dateModified": "2020-06-15T00:00:00+00:00",
-  "datePublished": "2020-06-15T00:00:00+00:00",
-  "description": "Après m’être attaqué a la génération procédurale de systèmes planétaires, j’ai décidé de monter un peu dans l’échelle de l’univers en tentant ma chance sur les galaxies.\n",
-  "headline": "Génération de galaxies",
-  "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-  "inLanguage": "fr",
-  "isPartOf": {
-    "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/"
-  },
-  "keywords": [
-    "Procedural generation",
-    "Octree"
-  ],
-  "mainEntityOfPage": {
-    "@id": "https://BaptisteHudyma.github.io/post/galaxy_generation/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "logo": {
-      "@type": "ImageObject",
-      "height": 60,
-      "url": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-      "width": 60
-    },
-    "name": "HUB Logs"
-  },
-  "wordCount": 1063
-}
-</script>
-
-
 <meta property="og:url" content="https://BaptisteHudyma.github.io/post/galaxy_generation/">
 	<meta property="og:site_name" content="HUB Logs">
 	<meta property="og:title" content="Génération de galaxies">
@@ -149,25 +143,18 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.165.0">
-<link rel="alternate" href="https://BaptisteHudyma.github.io/index.xml" type="application/rss+xml" title="HUB Logs">
+<meta name="generator" content="Hugo 0.170.0">
+<link rel="alternate" href="/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/brands.css" integrity="sha384-+PvcAGLOWIanfjuRoscHUyZB100N7wP779T8D3ao0FniyFFKMw9MIJpgtJO3+pdF" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/fontawesome.css" integrity="sha384-mj4mLShEAyWi4Bui9LmFkAjPYWof6WrG8DfS8ebHhjm4/MClMqMMHpQzehNk5HeM" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/regular.css" integrity="sha384-eS8Ja07iO8AOH11Hzegc5aZyN8CpY+oFwClH6MIlOKUOA3J4Oqjt8Xia9VUSU0GB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/solid.css" integrity="sha384-LpGibDKKReBRP3epUOaN9WBgkrQ1pJIvrrTugkYxVQgDvYuMCRaXk6YkrZ/h3aWk" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg.css" integrity="sha384-V18zH+yIEosaHAByV0h4dqHHMPzBxZ7CYz9GQ1YsLTE9QIkEme0jAw9Qir7aIFT+" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg-with-js.css" integrity="sha384-K25UPiwKhSAcEPQskU+UjXpz4iScCTNX5tcEpAGp1hQFNkOoIIwZiV69SfEfaRjK" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-font-face.css" integrity="sha384-YFnAdl87B7pW+Vhp7w9pvA8ZdBL8DQni4/++wrZ0f7o/Sc0pyThczmxZk9xLyc0Z" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-shims.css" integrity="sha384-FnTDI00psVcN3KkfAip/6yRCeN17N3R7HZoAj+2+nttp8n1/vHfYUWvlscoUUhGJ" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v5-font-face.css" integrity="sha384-FUMXkSpZU/e6Ua2owr0Mktp/gtxxiK1OgCS1vDr8Lsz+gbyDFMSiKeHBRa07EjDn" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/all.css" integrity="sha384-EXatlQyrOJgDaM9/a74ArMzy7/2bTMSrZj8ID1IPeVmc3GncfCugefCFWSLj8JL/" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8&#43;LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['$', '$']],
-        displayMath: [['$$', '$$']],
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
         processEscapes: true,
         processEnvironments: true
       },
@@ -176,45 +163,61 @@
       }
     };
   </script>
-
-  <link rel="stylesheet" href="/css/main.css" />
-  <link rel="stylesheet" href="/css/print.css" media="print" /><link rel="stylesheet" href="/css/dark.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM+G04821K1qZao/4QLJbet1pP4tcF+fdXq/9CdqAbWRl/L" crossorigin="anonymous"><link id="hljs-dark" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous"><link rel="stylesheet" href="/css/codeblock.css" /><link rel="stylesheet" href="/css/toc.css" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="/css/beautifulhugo-a80ae261.min.8b8c9bfa8197414c7b293a6c7b4590bd0789ef1f27797305e26c212ca6ce74a5.css" integrity="sha256-i4yb&#43;oGXQUx7KTpse0WQvQeJ7x8neXMF4mwhLKbOdKU=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" media="print" href="/css/print.min.83743dcf7d202ffad5106c6402ada89d7aa3ca6b19c23d0752af00d50d91b42a.css" integrity="sha256-g3Q9z30gL/rVEGxkAq2onXqjymsZwj0HUq8A1Q2RtCo=" crossorigin="anonymous" />
+  
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" />
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM&#43;G04821K1qZao/4QLJbet1pP4tcF&#43;fdXq/9CdqAbWRl/L" crossorigin="anonymous">
+  
+<link rel="stylesheet" id="hljs-dark" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous">
+  <script>
+    
+    (function() {
+      var saved = localStorage.getItem('theme');
+      var hljsDark = document.getElementById('hljs-dark');
+      if (hljsDark && (saved === 'dark' || saved === 'light')) {
+        hljsDark.media = (saved === 'dark') ? 'all' : 'not all';
+      }
+    })();
+  </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei&#43;Zx/1oA/0l8ysE" crossorigin="anonymous">
 
   </head>
   <body>
     <nav class="navbar navbar-expand-md navbar-light navbar-custom fixed-top">
   <div class="container-fluid">
-    <a class="navbar-brand" href="https://BaptisteHudyma.github.io/">Hu B</a>
+    
+    <a class="navbar-brand" href="/">Hu B</a>
     <div class="d-flex align-items-center">
       
       
       
-      
-      
-      
-      <button class="theme-toggle" id="toc-toggle" aria-label="Table of contents" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table of contents">
+      <button class="theme-toggle" id="toc-toggle" aria-controls="toc-panel" aria-expanded="false" aria-label="Table des matières" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table des matières">
         <span class="fas fa-list"></span>
       </button>
       
       
       
       <button class="theme-toggle" id="theme-toggle" aria-label="Thème" data-bs-toggle="tooltip" data-bs-placement="bottom" data-tooltip-auto="Auto (suit le système)" data-tooltip-light="Mode clair" data-tooltip-dark="Mode sombre" title="Auto (suit le système)">
-        <span class="fas fa-adjust" id="theme-icon-auto"></span>
+        <span class="fas fa-circle-half-stroke" id="theme-icon-auto"></span>
         <span class="fas fa-sun" id="theme-icon-light" style="display: none;"></span>
         <span class="fas fa-moon" id="theme-icon-dark" style="display: none;"></span>
       </button>
       
       
       <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Activer la navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+  <span class="navbar-toggler-icon"></span>
+</button>
+
     </div>
 
     <div class="collapse navbar-collapse" id="main-navbar">
       <ul class="navbar-nav ms-auto">
         
-          
           
           
             <li class="nav-item" >
@@ -224,13 +227,11 @@
         
           
           
-          
             <li class="nav-item" >
               <a class="nav-link" title="Tags" href="/tags">Tags</a>
             </li>
           
         
-          
           
           
             <li class="nav-item" >
@@ -246,7 +247,7 @@
             
               
                 <li class="nav-item" >
-                  <a class="nav-link" href="https://BaptisteHudyma.github.io/en/post/galaxy_generation/">en</a>
+                  <a class="nav-link" href="https://BaptisteHudyma.github.io/en/post/galaxy_generation/"><span class="fas fa-globe" aria-hidden="true"></span> English</a>
                 </li>
               
             
@@ -264,7 +265,7 @@
       
         <div class="avatar-container">
           <div class="avatar-img-border">
-            <a title="HUB Logs" href="https://BaptisteHudyma.github.io/">
+            <a title="HUB Logs" href="/">
               <img class="avatar-img" src="/img/github_profile.jpg" alt="HUB Logs" />
              
             </a>
@@ -299,9 +300,7 @@
           <div class="col-md-10 offset-md-1">
             <div class="post-heading">
               
-              
-                <h1>Génération de galaxies</h1>
-              
+              <h1>Génération de galaxies</h1>
               
               
               
@@ -313,11 +312,21 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le juin 15, 2020
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1063&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le juin 15, 2020
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1063&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/galaxy_generation/" lang="en">en</a>
@@ -342,8 +351,11 @@
         <article role="main" class="blog-post">
           
 
+
           
 
+          
+          
           <p>Après m&rsquo;être attaqué a la génération procédurale de systèmes planétaires, j&rsquo;ai décidé de monter un peu dans l&rsquo;échelle de l&rsquo;univers en tentant ma chance sur les galaxies.</p>
 <p>On cherche à respecter plusieurs conditions essentielles pour un observateur qui peut se trouver n&rsquo;importe où dans la galaxie :</p>
 <ul>
@@ -363,10 +375,12 @@ r(\phi) = \frac{A}{ log(B \tan\frac{\phi}{2N}) }
 $$
 Avec A un paramètre d&rsquo;échelle, B et N des paramètres pour contrôler le degré de pente de la spirale.</p>
 <p>Quelques exemples avec A fixé à 1 :
-<img src="/static/galaxies/parameters.png" alt="Results of shapes"></p>
+<img src="/static/galaxies/parameters.png" alt="Results of shapes" loading="lazy">
+</p>
 <p>J&rsquo;ai implémenté cette équation de façon à pouvoir l&rsquo;utiliser par la suite comme une fonction de densité de l&rsquo;espace : On prend un point (x, y, z) dans l&rsquo;espace, on obtient la densité d&rsquo;étoile en ce point.</p>
 <p>Voilà une petite galaxie à deux bras :
-<img src="/static/galaxies/full_galaxy.png" alt="Bras de galaxies"></p>
+<img src="/static/galaxies/full_galaxy.png" alt="Bras de galaxies" loading="lazy">
+</p>
 <h1 id="définir-des-densités">Définir des densités</h1>
 <p>Une fois la forme de la galaxie définie, j&rsquo;ai posé un algorithme général pour obtenir en chaque point de l&rsquo;espace la probabilité d&rsquo;y trouver une étoile :</p>
 <h2 id="bulbe-central">Bulbe central</h2>
@@ -388,7 +402,8 @@ $$</p>
 </span></span><span class="line"><span class="cl">    else
 </span></span><span class="line"><span class="cl">        //use arms density
 </span></span></code></pre></div><p>Résultat de la loi de densité pour les paramètres I0 = 2, Br = 0.1, K = 0.2, R5 = 0.2, en fonction du rayon normalisé :</p>
-<p><img src="/static/galaxies/galaxy_density.png" alt="Densité galactique"></p>
+<p><img src="/static/galaxies/galaxy_density.png" alt="Densité galactique" loading="lazy">
+</p>
 <p>Cette équation peut décrire la densité d&rsquo;étoiles dans une galaxie de n&rsquo;importe quel forme, et il nous faut donc ajouter une formule de densité pour les bras .</p>
 <h2 id="bras">Bras</h2>
 <p>$$
@@ -396,7 +411,8 @@ d_{from arms} = e^{-\frac{Da}{Ra}}.
 $$</p>
 <p>Avec Da la distance au bras le plus proche et Ra le rayon (normalisé) d&rsquo;un bras.</p>
 <p>Et voilà les bras peuplés selon la loi de densité par 4000 étoiles.
-<img src="/static/galaxies/galaxy_with_stars.png" alt="petites etoiles"></p>
+<img src="/static/galaxies/galaxy_with_stars.png" alt="petites etoiles" loading="lazy">
+</p>
 <p>On observe que la densité est plus forte vers le centre de la galaxie ainsi qu&rsquo;au centre des bras (le centre et la barre ne sont pas représentés).</p>
 <h1 id="400-milliards-détoiles-sans-bruler-la-ram">400 milliards d&rsquo;étoiles sans bruler la RAM</h1>
 <p>Dans notre chère Voie Lactée, on estime qu&rsquo;on peut y trouver de 200 à 400 milliards d&rsquo;étoiles.
@@ -409,7 +425,8 @@ Les cubes les plus grands sont placés au &ldquo;niveau 0&rdquo;, jusqu&rsquo;au
 <p>L&rsquo;observateur se situe dans un cube de niveau 12, c&rsquo;est-à-dire dans un cube occupant 1/4096 ème de la galaxie.
 Pour la voie lactée, ça représenterait un cube de 126.9 x 126.9 x 126.9 années-lumière, assez pour contenir le soleil et son voisinage proche, ce qui représente un nombre considérable d&rsquo;étoiles (voir un exemple du <a href="http://atunivers.free.fr/250lys.html">voisinage à 250 années lumières du soleil</a>).</p>
 <p>Image de l&rsquo;octree subdivisé jusqu&rsquo;au niveau 12, avec quelques étoiles réparties avec une loi de densité uniforme.
-<img src="/static/galaxies/octree.png" alt="subdivided octree">
+<img src="/static/galaxies/octree.png" alt="subdivided octree" loading="lazy">
+
 On peut voir que même avec une répartition uniforme, les étoiles sont affichées en plus grand nombre autour de l&rsquo;observateur.</p>
 <p>Chaque niveau de cet octree possède une probabilité d&rsquo;apparition des étoiles : les niveaux les plus bas (0-3) favorisent l&rsquo;apparition des étoiles très lumineuses, visibles de très loin mais dont l&rsquo;apparition dans l&rsquo;univers est assez rare (1-2%).
 Les niveaux intermédiaires (4-9) gèrent l&rsquo;apparition d&rsquo;étoiles intermédiaires, moins lumineuses que les O et B, mais également bien plus nombreuses.
@@ -421,12 +438,17 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
           
           
 
+          
 
         
         
           <div class="blog-tags">
-            <span>Tags: </span>
-            <a href="https://BaptisteHudyma.github.io/tags/procedural-generation/">Procedural generation</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/octree/">Octree</a>&nbsp;
+            <span>Étiquettes : </span>
+            
+              <a href="/tags/procedural-generation/">Procedural generation</a>&nbsp;
+            
+              <a href="/tags/octree/">Octree</a>&nbsp;
+            
           </div>
         
 
@@ -435,12 +457,11 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
             <section id="social-share">
               <div class="footer-links">
                 
-
 <div class="share-box" role="region">
     <ul class="share" aria-label="Social sharing" role="list">
       
       <li role="listitem">
-        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2fgalaxy_generation%2f&amp;text=G%c3%a9n%c3%a9ration%20de%20galaxies&amp;via=" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
+        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2fgalaxy_generation%2f&amp;text=G%c3%a9n%c3%a9ration%20de%20galaxies" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
           <i class="fab fa-twitter" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Twitter</span>
         </a>
@@ -472,14 +493,6 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
 
       
       <li role="listitem">
-        <a href="//www.stumbleupon.com/submit?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2fgalaxy_generation%2f&amp;title=G%c3%a9n%c3%a9ration%20de%20galaxies" target="_blank" rel="noopener noreferrer" title="Share on StumbleUpon">
-          <i class="fab fa-stumbleupon" aria-hidden="true"></i>
-          <span class="visually-hidden">Share on StumbleUpon</span>
-        </a>
-      </li>
-
-      
-      <li role="listitem">
         <a href="//www.pinterest.com/pin/create/button/?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2fgalaxy_generation%2f&amp;description=G%c3%a9n%c3%a9ration%20de%20galaxies" target="_blank" rel="noopener noreferrer" title="Share on Pinterest">
           <i class="fab fa-pinterest" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Pinterest</span>
@@ -489,13 +502,12 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
       
       <li role="listitem">
         <a href="mailto:?body=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2fgalaxy_generation%2f&amp;subject=G%c3%a9n%c3%a9ration%20de%20galaxies" title="Share via email">
-          <i class="fab fa-at" aria-hidden="true"></i>
+          <i class="fas fa-at" aria-hidden="true"></i>
           <span class="visually-hidden">Share via email</span>
         </a>
       </li>
     </ul>
   </div>
-  
 
               </div>
             </section>
@@ -507,19 +519,19 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
 
       
         
-          <a href="https://BaptisteHudyma.github.io/post/plant_touch_sensor/" class="nav-side-arrow nav-side-prev" title="Plante tactile" aria-label="Post précédent: Plante tactile">
+          <a href="/post/plant_touch_sensor/" class="nav-side-arrow nav-side-prev" title="Plante tactile" aria-label="Post précédent: Plante tactile">
             <i class="fas fa-chevron-left"></i>
           </a>
         
         
-          <a href="https://BaptisteHudyma.github.io/post/ppc_intro/" class="nav-side-arrow nav-side-next" title="Programmation par Contraintes" aria-label="Post suivant: Programmation par Contraintes">
+          <a href="/post/ppc_intro/" class="nav-side-arrow nav-side-next" title="Programmation par Contraintes" aria-label="Post suivant: Programmation par Contraintes">
             <i class="fas fa-chevron-right"></i>
           </a>
         
         <ul class="post-pager blog-post-pager">
           
             <li class="pager-prev">
-              <a href="https://BaptisteHudyma.github.io/post/plant_touch_sensor/" data-bs-toggle="tooltip" data-bs-placement="top" title="Plante tactile"><i class="fas fa-chevron-left"></i> Post précédent</a>
+              <a href="/post/plant_touch_sensor/" data-bs-toggle="tooltip" data-bs-placement="top" title="Plante tactile"><i class="fas fa-chevron-left"></i> Post précédent</a>
             </li>
           
           <li class="pager-center">
@@ -528,7 +540,7 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
           </li>
           
             <li class="pager-next">
-              <a href="https://BaptisteHudyma.github.io/post/ppc_intro/" data-bs-toggle="tooltip" data-bs-placement="top" title="Programmation par Contraintes">Post suivant <i class="fas fa-chevron-right"></i></a>
+              <a href="/post/ppc_intro/" data-bs-toggle="tooltip" data-bs-placement="top" title="Programmation par Contraintes">Post suivant <i class="fas fa-chevron-right"></i></a>
             </li>
           
         </ul>
@@ -545,28 +557,24 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
       
         
       
-
-      <div class="toc-wrapper" id="toc-wrapper" data-toc-mode="headings">
-  <div class="toc-panel" id="toc-panel" role="dialog" aria-label="Table of contents">
-    <div class="toc-header">
-      <span class="toc-title">Table of Contents</span>
-      <button class="toc-close" id="toc-close" aria-label="Close table of contents">&times;</button>
     </div>
-    <nav class="toc-body"><nav id="TableOfContents">
+  </div>
+</div>
+
+    
+    <div class="offcanvas offcanvas-start toc-panel" id="toc-panel" tabindex="-1" aria-labelledby="toc-title" data-toc-mode="headings">
+  <div class="offcanvas-header">
+    <span class="offcanvas-title toc-title" id="toc-title">Table des matières</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer la table des matières"></button>
+  </div>
+  <nav class="offcanvas-body toc-body"><nav id="TableOfContents">
   <ul>
     <li><a href="#bulbe-central">Bulbe central</a></li>
     <li><a href="#densité-générale">Densité générale</a></li>
     <li><a href="#bras">Bras</a></li>
   </ul>
 </nav></nav>
-  </div>
-  <div class="toc-backdrop" id="toc-backdrop"></div>
 </div>
-
-    </div>
-  </div>
-</div>
-
     
       
 <footer>
@@ -576,9 +584,7 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
       <div class="col-md-10 offset-md-1">
         <ul class="list-inline text-center footer-links">
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fas fa-envelope fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -587,9 +593,7 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
               </li>
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-github fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -597,9 +601,7 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
                 </a>
               </li>
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-gitlab fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -612,15 +614,14 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
           
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://linkedin.com/in/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://linkedin.com/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-linkedin fa-stack-1x fa-inverse" aria-hidden="true"></i>
                   </span>
                 </a>
               </li>
+          
           
           
           
@@ -683,12 +684,12 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
             &nbsp;&bull;&nbsp;
           
           
-            <a href="https://BaptisteHudyma.github.io/">Hu B</a>
+            <a href="/">Hu B</a>
           
         </p>
         
         <p class="credits theme-by text-muted">
-          Carbure avec <a href="https://gohugo.io">Hugo v0.165.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          Carbure avec <a href="https://gohugo.io">Hugo v0.170.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>
@@ -700,14 +701,17 @@ Je cherche en ce moment une méthode pour rendre les coefficients d&rsquo;appari
 
       
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.min.js" crossorigin="anonymous"></script>
-<script src="https://code.jquery.com/jquery-4.0.0.slim.min.js" integrity="sha384-tcspKDb5tWvyRCOWzevlAeQgHeEzYdUHJpcgnIhcP9w4CnfD7DLAcS+k9QzLbRJO" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
-<script src="/js/main.js"></script><script src="/js/toc.js"></script><script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script><script> hljs.highlightAll(); </script>
-<script> $(document).ready(function() {$("pre.chroma").css("padding","0");}); </script><script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6+U+Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script><script src="/js/load-photoswipe.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM&#43;D2scQbITxI" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script>
+<script> hljs.highlightAll(); </script>
+<script> document.querySelectorAll('pre.chroma').forEach(function (pre) { pre.style.padding = '0'; }); </script>
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6&#43;U&#43;Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script>
+
+<script src="/js/beautifulhugo-10976a71.min.103b7c957d9cbbee7fe2d76ce5fe36fbecfa66e9815897ee0fa6d2660f883964.js" integrity="sha256-EDt8lX2cu&#43;5/4tds5f42&#43;&#43;z6ZumBWJfuD6bSZg&#43;IOWQ=" crossorigin="anonymous"></script>
 
 
 

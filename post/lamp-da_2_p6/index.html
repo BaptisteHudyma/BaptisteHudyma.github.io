@@ -1,137 +1,130 @@
 
 
+
 <!DOCTYPE html>
-<html lang="fr" itemscope itemtype="http://schema.org/WebPage">
+<html lang="fr" itemscope itemtype="https://schema.org/WebPage">
   <head><script>
       (function() {
         var saved = localStorage.getItem('theme');
-        var dark = false;
         if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
         } else if (saved === 'light') {
           document.documentElement.setAttribute('data-theme', 'light');
         } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
-        }
-        var hljsDark = document.getElementById('hljs-dark');
-        if (hljsDark) {
-          hljsDark.disabled = !dark;
         }
       })();
     </script>
 
   <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
  
 
 
+  
   <title>Lampda - Partie 6 - Hu B</title>
 
   <meta name="description" content="Pré-série industrielle (Créer un produit embarqué industriel)">
-  <meta name="author" content="Baptiste Hudyma"/><script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#website",
-  "@type": "WebSite",
-  "name": "HUB Logs",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#organization",
-  "@type": "Organization",
-  "name": "Baptiste Hudyma",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
+  <meta name="author" content="Baptiste Hudyma"/>
+
+
+
+
+
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/",
-  "@type": "WebPage",
-  "breadcrumb": {
-    "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/#breadcrumb"
-  },
-  "name": "Lampda - Partie 6",
-  "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/",
-      "name": "Home",
-      "position": 1
+      "@id": "https://BaptisteHudyma.github.io/#website",
+      "@type": "WebSite",
+      "name": "HUB Logs",
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/post/",
-      "name": "Posts",
-      "position": 2
+      "@id": "https://BaptisteHudyma.github.io/#organization",
+      "@type": "Organization",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/",
+      "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/",
+          "name": "Accueil",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/post/",
+          "name": "Posts",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/",
+          "name": "Lampda - Partie 6",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/#webpage",
+      "@type": "WebPage",
+      "breadcrumb": {
+        "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://BaptisteHudyma.github.io/#website"
+      },
       "name": "Lampda - Partie 6",
-      "position": 3
+      "url": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma",
+      "@type": "Person",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/#article",
+      "@type": "Article",
+      "author": [
+        {
+          "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma"
+        }
+      ],
+      "dateCreated": "2025-07-01T00:00:00+00:00",
+      "dateModified": "2025-07-01T00:00:00+00:00",
+      "datePublished": "2025-07-01T00:00:00+00:00",
+      "description": "Partie 6 - Pré-série industrielle (construction de 200 lanternes) We call it “Le Realité Check”\n",
+      "headline": "Lampda - Partie 6",
+      "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
+      "inLanguage": "fr",
+      "keywords": [
+        "Electronic",
+        "Design"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/#webpage"
+      },
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "timeRequired": "PT14M",
+      "wordCount": 2786
     }
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/#article",
-  "@type": "Article",
-  "author": {
-    "@id": "https://BaptisteHudyma.github.io/#author",
-    "@type": "Person",
-    "name": "Baptiste Hudyma",
-    "url": "https://BaptisteHudyma.github.io/"
-  },
-  "dateCreated": "2025-07-01T00:00:00+00:00",
-  "dateModified": "2025-07-01T00:00:00+00:00",
-  "datePublished": "2025-07-01T00:00:00+00:00",
-  "description": "Partie 6 - Pré-série industrielle (construction de 200 lanternes) We call it “Le Realité Check”\n",
-  "headline": "Lampda - Partie 6",
-  "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-  "inLanguage": "fr",
-  "isPartOf": {
-    "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/"
-  },
-  "keywords": [
-    "Electronic",
-    "Design"
-  ],
-  "mainEntityOfPage": {
-    "@id": "https://BaptisteHudyma.github.io/post/lamp-da_2_p6/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "logo": {
-      "@type": "ImageObject",
-      "height": 60,
-      "url": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-      "width": 60
-    },
-    "name": "HUB Logs"
-  },
-  "timeRequired": "PT11M",
-  "wordCount": 2335
-}
-</script>
-
-
 <meta property="og:url" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p6/">
 	<meta property="og:site_name" content="HUB Logs">
 	<meta property="og:title" content="Lampda - Partie 6">
@@ -143,6 +136,12 @@
 		<meta property="article:modified_time" content="2025-07-01T00:00:00+00:00">
 		<meta property="article:tag" content="Electronic">
 		<meta property="article:tag" content="Design">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p1/">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p2/">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p3/">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p4/">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p5/">
+			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p7/">
 <link rel="canonical" href="https://BaptisteHudyma.github.io/post/lamp-da_2_p6/" />
   <meta name="twitter:title" content="Lampda - Partie 6" />
   <meta name="twitter:description" content="Pré-série industrielle (Créer un produit embarqué industriel)">
@@ -150,25 +149,18 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.165.0">
-<link rel="alternate" href="https://BaptisteHudyma.github.io/index.xml" type="application/rss+xml" title="HUB Logs">
+<meta name="generator" content="Hugo 0.170.0">
+<link rel="alternate" href="/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/brands.css" integrity="sha384-+PvcAGLOWIanfjuRoscHUyZB100N7wP779T8D3ao0FniyFFKMw9MIJpgtJO3+pdF" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/fontawesome.css" integrity="sha384-mj4mLShEAyWi4Bui9LmFkAjPYWof6WrG8DfS8ebHhjm4/MClMqMMHpQzehNk5HeM" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/regular.css" integrity="sha384-eS8Ja07iO8AOH11Hzegc5aZyN8CpY+oFwClH6MIlOKUOA3J4Oqjt8Xia9VUSU0GB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/solid.css" integrity="sha384-LpGibDKKReBRP3epUOaN9WBgkrQ1pJIvrrTugkYxVQgDvYuMCRaXk6YkrZ/h3aWk" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg.css" integrity="sha384-V18zH+yIEosaHAByV0h4dqHHMPzBxZ7CYz9GQ1YsLTE9QIkEme0jAw9Qir7aIFT+" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg-with-js.css" integrity="sha384-K25UPiwKhSAcEPQskU+UjXpz4iScCTNX5tcEpAGp1hQFNkOoIIwZiV69SfEfaRjK" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-font-face.css" integrity="sha384-YFnAdl87B7pW+Vhp7w9pvA8ZdBL8DQni4/++wrZ0f7o/Sc0pyThczmxZk9xLyc0Z" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-shims.css" integrity="sha384-FnTDI00psVcN3KkfAip/6yRCeN17N3R7HZoAj+2+nttp8n1/vHfYUWvlscoUUhGJ" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v5-font-face.css" integrity="sha384-FUMXkSpZU/e6Ua2owr0Mktp/gtxxiK1OgCS1vDr8Lsz+gbyDFMSiKeHBRa07EjDn" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/all.css" integrity="sha384-EXatlQyrOJgDaM9/a74ArMzy7/2bTMSrZj8ID1IPeVmc3GncfCugefCFWSLj8JL/" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8&#43;LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['$', '$']],
-        displayMath: [['$$', '$$']],
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
         processEscapes: true,
         processEnvironments: true
       },
@@ -177,45 +169,62 @@
       }
     };
   </script>
-
-  <link rel="stylesheet" href="/css/main.css" />
-  <link rel="stylesheet" href="/css/print.css" media="print" /><link rel="stylesheet" href="/css/dark.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM+G04821K1qZao/4QLJbet1pP4tcF+fdXq/9CdqAbWRl/L" crossorigin="anonymous"><link id="hljs-dark" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous"><link rel="stylesheet" href="/css/codeblock.css" /><link rel="stylesheet" href="/css/toc.css" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="/css/beautifulhugo-a80ae261.min.8b8c9bfa8197414c7b293a6c7b4590bd0789ef1f27797305e26c212ca6ce74a5.css" integrity="sha256-i4yb&#43;oGXQUx7KTpse0WQvQeJ7x8neXMF4mwhLKbOdKU=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" media="print" href="/css/print.min.83743dcf7d202ffad5106c6402ada89d7aa3ca6b19c23d0752af00d50d91b42a.css" integrity="sha256-g3Q9z30gL/rVEGxkAq2onXqjymsZwj0HUq8A1Q2RtCo=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" href="/css/hugo-easy-gallery.min.ea0200f0a4c1a78cf78ae24dd377e3d184195fa18f49eac5b4f2c5d4578aafe1.css" integrity="sha256-6gIA8KTBp4z3iuJN03fj0YQZX6GPSerFtPLF1FeKr&#43;E=" crossorigin="anonymous" />
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" />
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM&#43;G04821K1qZao/4QLJbet1pP4tcF&#43;fdXq/9CdqAbWRl/L" crossorigin="anonymous">
+  
+<link rel="stylesheet" id="hljs-dark" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous">
+  <script>
+    
+    (function() {
+      var saved = localStorage.getItem('theme');
+      var hljsDark = document.getElementById('hljs-dark');
+      if (hljsDark && (saved === 'dark' || saved === 'light')) {
+        hljsDark.media = (saved === 'dark') ? 'all' : 'not all';
+      }
+    })();
+  </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei&#43;Zx/1oA/0l8ysE" crossorigin="anonymous">
 
   </head>
   <body>
     <nav class="navbar navbar-expand-md navbar-light navbar-custom fixed-top">
   <div class="container-fluid">
-    <a class="navbar-brand" href="https://BaptisteHudyma.github.io/">Hu B</a>
+    
+    <a class="navbar-brand" href="/">Hu B</a>
     <div class="d-flex align-items-center">
       
       
       
-      
-      
-      
-      <button class="theme-toggle" id="toc-toggle" aria-label="Table of contents" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table of contents">
+      <button class="theme-toggle" id="toc-toggle" aria-controls="toc-panel" aria-expanded="false" aria-label="Table des matières" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table des matières">
         <span class="fas fa-list"></span>
       </button>
       
       
       
       <button class="theme-toggle" id="theme-toggle" aria-label="Thème" data-bs-toggle="tooltip" data-bs-placement="bottom" data-tooltip-auto="Auto (suit le système)" data-tooltip-light="Mode clair" data-tooltip-dark="Mode sombre" title="Auto (suit le système)">
-        <span class="fas fa-adjust" id="theme-icon-auto"></span>
+        <span class="fas fa-circle-half-stroke" id="theme-icon-auto"></span>
         <span class="fas fa-sun" id="theme-icon-light" style="display: none;"></span>
         <span class="fas fa-moon" id="theme-icon-dark" style="display: none;"></span>
       </button>
       
       
       <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Activer la navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+  <span class="navbar-toggler-icon"></span>
+</button>
+
     </div>
 
     <div class="collapse navbar-collapse" id="main-navbar">
       <ul class="navbar-nav ms-auto">
         
-          
           
           
             <li class="nav-item" >
@@ -225,13 +234,11 @@
         
           
           
-          
             <li class="nav-item" >
               <a class="nav-link" title="Tags" href="/tags">Tags</a>
             </li>
           
         
-          
           
           
             <li class="nav-item" >
@@ -259,7 +266,7 @@
       
         <div class="avatar-container">
           <div class="avatar-img-border">
-            <a title="HUB Logs" href="https://BaptisteHudyma.github.io/">
+            <a title="HUB Logs" href="/">
               <img class="avatar-img" src="/img/github_profile.jpg" alt="HUB Logs" />
              
             </a>
@@ -294,9 +301,7 @@
           <div class="col-md-10 offset-md-1">
             <div class="post-heading">
               
-              
-                <h1>Lampda - Partie 6</h1>
-              
+              <h1>Lampda - Partie 6</h1>
               
               
               
@@ -312,11 +317,21 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le juillet 1, 2025
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;2335&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le juillet 1, 2025
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;2786&nbsp;mots
+    
   
   
   
@@ -341,27 +356,36 @@
         <article role="main" class="blog-post">
           
 
+
           
 
+          
+<nav class="series-box" aria-label="Série: Lampda">
+  <div class="series-box-header">
+    <span class="series-box-label">Série</span>
+    <a class="series-box-title" href="/series/lampda/">Lampda</a>
+    <span class="series-box-count">Partie 6 sur 7</span>
+  </div>
+  <ol class="series-box-list">
+    <li><a href="/post/lamp-da_2_p1/">Partie 1: Post-mortem V0, objectifs et spécifications des V1</a></li>
+    <li><a href="/post/lamp-da_2_p2/">Partie 2: Choix techniques</a></li>
+    <li><a href="/post/lamp-da_2_p3/">Partie 3: Conception électronique</a></li>
+    <li><a href="/post/lamp-da_2_p4/">Partie 4: Conception mécanique</a></li>
+    <li><a href="/post/lamp-da_2_p5/">Partie 5: Conception logicielle</a></li>
+    <li class="series-box-current" aria-current="page">Partie 6: Pré-série industrielle (construction de 200 lanternes)</li>
+    <li><a href="/post/lamp-da_2_p7/">Partie 7: Post-mortem &amp; conclusion</a></li>
+  </ol>
+</nav>
+          
           <p><em><strong>Partie 6 - Pré-série industrielle (construction de 200 lanternes)</strong></em>
 <em>We call it &ldquo;Le Realité Check&rdquo;</em></p>
-<p>Index :</p>
-<ul>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p1/">Partie 1: Post-mortem V0, objectifs et spécifications des V1</a></li>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p2/">Partie 2: Choix techniques</a></li>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p3/">Partie 3: Conception électronique</a></li>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p4/">Partie 4: Conception mécanique</a></li>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p5/">Partie 5: Conception logicielle</a></li>
-<li><strong>Partie 6 (vous êtes ici)</strong>: Pré-série industrielle (construction de 200 lanternes)</li>
-<li><a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p7/">Partie 7: Post-mortem &amp; conclusion</a></li>
-</ul>
-<h2 id="introduction-lobjectif">Introduction: L&rsquo;objectif</h2>
-<p>Aprés quelques simulations et statistiques, j’ai décidé de fabriquer 200 lampes, avec un taux d’erreur/casse possible de 5%.
-200 lampes repérésente presque loin de la totalité de mes économies, et représenterait 4 mois de travail poru tout assembler (estimation très fiable a base de doigt mouillé, qui s&rsquo;est avérée correcte).
+<h2 id="introduction-lobjectif">Introduction : L&rsquo;objectif</h2>
+<p>Après quelques simulations et statistiques, j’ai décidé de fabriquer 200 lampes, avec un taux d’erreur/casse possible de 5%.
+Le matériel pour 200 lampes consiste en presque la totalité de mes économies, et représenterait quatre mois de travail pour tout assembler (estimatioà très fiable à base de doigt mouillé, qui s&rsquo;est avérée correcte).
 J&rsquo;ai planifié un total de 190 lanternes, composées de 40 colorées et 150 jaunes.</p>
 <h3 id="détermination-du-prix">Détermination du prix</h3>
 <p>La première étape est de déterminer le prix d&rsquo;une lampe.
-L&rsquo;objectif du projet était de rembourser les 2883€ dépensés dans les prototypes, pas nécéssairement de gagner de l&rsquo;argent, elles seront donc venues avec peu de bénéfices.
+L&rsquo;objectif du projet était de rembourser les 2883€ dépensés dans les prototypes, pas nécessairement de gagner de l&rsquo;argent, elles seront donc venues avec peu de bénéfices.
 Les prototypes ajouteront donc environ 15€ au prix total de chaque lampe.</p>
 <table>
 	<thead>
@@ -419,15 +443,14 @@ Les prototypes ajouteront donc environ 15€ au prix total de chaque lampe.</p>
 </table>
 <p>Les lampes jaunes et colorées ont strictement le même matériel à part le ruban, ce qui facilite déjà la tâche.
 J&rsquo;ai fait faire des devis par des fournisseurs pour pouvoir affiner mon estimation, en découvrant au passage que pour certains composants, je profitais du prix d&rsquo;usine (réduction du coût de base de 9.95€ pour la jaune, et 12.62€ pour la colorée).</p>
-<p>Les devis matériel incluent la TVA.</p>
+<p>Les devis matériels incluent la TVA.</p>
 <p>Pour moi, les lampes jaunes méritaient d&rsquo;être moins chères que les colorées qui sont plus gadgets, j&rsquo;ai donc fixé le prix <strong>des jaunes à 75€</strong>, et reporté la différence sur les colorées, ce qui a monté leur prix à 96.33€, arrondi à un total de <strong>100€ pour une colorée</strong>.</p>
-<p>De plus j&rsquo;avais une incertitude sur quelle taxe s&rsquo;applique en premier, l&rsquo;impôt sur le revenu des petites entreprises a 12.8% ou celle du système de payement à 1.99% (et au final je ne sais toujours pas).</p>
-<p>L&rsquo;utilisation d&rsquo;un système de payement était essentiel pour moi, car je ne pouvais pas imaginer gèrer 15300€ en liquide.</p>
-<p>les coûts de développement du software ne sont pas comptés, c&rsquo;est un projet open source que je continue sur mon temps libre.</p>
+<p>De plus j&rsquo;avais une incertitude sur quelle taxe s&rsquo;applique en premier, l&rsquo;impôt sur le revenu des petites entreprises à 12.8% ou celle du système de payement à 1.99% (et au final, je ne sais toujours pas).</p>
+<p>L&rsquo;utilisation d&rsquo;un système de payement était essentiel pour moi, car je ne pouvais pas imaginer gérer 15300€ en liquide.</p>
+<p>Les coûts de développement du software ne sont pas comptés, c&rsquo;est un projet open source que je continue sur mon temps libre.</p>
 
-<link rel="stylesheet" href="/css/hugo-easy-gallery.css" />
 <div class="box fancy-figure caption-position-bottom caption-effect-fade center" style="max-width:50%">
-  <figure class="center" itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
+  <figure class="center" itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
     <div class="img">
       <img itemprop="thumbnail" src="/static/lamp_da_2/infographie_prix.png" alt="Infographie des prix pour le prospectus (merci 2k6 !)"/>
     </div>
@@ -442,84 +465,266 @@ J&rsquo;ai fait faire des devis par des fournisseurs pour pouvoir affiner mon es
 <p>Le processus de réservation s&rsquo;est fait en 3 vagues d&rsquo;une semaine chacune :</p>
 <ul>
 <li>La première semaine réservée aux personnes ayant aidé aux prototypes (7 personnes)</li>
-<li>La deuxième semaine réservée aux personnes ayant aidé a l&rsquo;atelier (30 personnes)</li>
-<li>La troisième semaine ouverte a tous et toute</li>
+<li>La deuxième semaine réservée aux personnes ayant aidé à l&rsquo;atelier (30 personnes)</li>
+<li>La troisième semaine ouverte à tous et toute.</li>
 </ul>
-<p>En parallèle des commandes, j&rsquo;ai monté une page Instagram pour relater un le processus de création et tenir les gens informés, ainsi qu&rsquo;un mail de contact.</p>
-<p>Avec de l&rsquo;assistance (merci Clémence !), <a href="https://drive.google.com/file/d/1FIn2e5XcF-JNxAH7_lGSMFj9sc0h-sv8/view?usp=drive_link">un prospectus explicatif (si le lien est toujours en vie)</a> a été créé et distribué, notament via Instagram et le bouche à oreille.
-Les commandes étaient limitées à 2 jaunes et 1 colorée par personne maximum, afin de laisser sa chance à tout le monde.
-J&rsquo;ai validé chaque commande a la main, avec un tableur pour être sur de ne pas dépasser les 190 lampes réservées, mais ca n&rsquo;a pas suffit, il y a eu tout de même 3 lampes colorées réservées en trop (on croise les doigts pour avoir moins que 5% de perte matérielle).</p>
-<p>La réservation étaient sans payement ni engagement pour les peronnes intéressées, mais purement prévisionnelle pour moi, et ont permis de me rassurer que je n&rsquo;allais pas me retrouver avec 190 lanternes sans personne pour les adopter.
+<p>En parallèle des commandes, j&rsquo;ai monté une page Instagram pour relater le processus de création et tenir les gens informés, ainsi qu&rsquo;un mail de contact.</p>
+<p>Avec de l&rsquo;assistance (merci Clémence !), <a href="https://drive.google.com/file/d/1FIn2e5XcF-JNxAH7_lGSMFj9sc0h-sv8/view?usp=drive_link">un prospectus explicatif (si le lien est toujours en vie)</a> a été créé et distribué, notamment via Instagram et lebouche-à-oreillee.
+Les commandes étaient limitées à deux jaunes et une colorée par personne maximum, afin de laisser sa chance à tout le monde.
+J&rsquo;ai validé chaque commande à la main, avec un tableur pour être sûr de ne pas dépasser les 190 lampes réservées, mais ça n&rsquo;a pas suffi, il y a eu tout de même trois lampes colorées réservées en trop (on croise les doigts pour avoir moins que 5% de perte matérielle).</p>
+<p>La réservation était sans payement ni engagement pour les personnes intéressées, mais purement prévisionnelle pour moi, et ont permis de me rassurer que je n&rsquo;allais pas me retrouver avec 190 lanternes sans personne pour les adopter.
 Les réservations ont été ouvertes fin juin 2025, et dés fin juillet 2025, 140 lampes étaient déjà réservées, dont la totalité des colorées !</p>
 <h2 id="production--supply-chain">Production &amp; Supply chain</h2>
-<h2 id="commandes-matériel">Commandes matériel</h2>
-<p>j&rsquo;ai commencé par mettre au propre la liste exhaustive du matériel a commander par lampe et par fournisseurs dans un tableur, et faire les calculs pour les quantités de matériel total a commander.
-Malgrés l&rsquo;infaillibilité des tableurs, j&rsquo;ai quand même réussit à  commander deux fois moins de cordelette que nécéssaire, heuresement une erreur facilement rattrapable.</p>
-<p>Le fait de bénéficier des prix d&rsquo;usine à enlevé une bonne part du budget matériel, mais j&rsquo;ai du entrer en communication avec des producteurs, notamment chinois, pour des commandes spéciales.</p>
-<p>Les rubans Led par exemple, sont facturés au mètre, mais produits par rouleaux; l&rsquo;usine facture également un coût au rouleaux si la longeur de Led par rouleau n&rsquo;est pas 5 mètres.
+<h2 id="commandes-matérielles">Commandes matérielles</h2>
+<p>J&rsquo;ai commencé par mettre au propre la liste exhaustive du matériel à commander par lampe et par fournisseurs dans un tableur, et faire les calculs pour les quantités de matériel total à commander.
+Malgré l&rsquo;infaillibilité des tableurs, j&rsquo;ai quand même réussit à commander deux fois moins de cordelette que nécessaire, heureusement une erreur facilement rattrapable.</p>
+<p>Le fait de bénéficier des prix d&rsquo;usine a enlevé une bonne part du budget matériel, mais j&rsquo;ai dû entrer en communication avec des producteurs, notamment chinois, pour des commandes spéciales.</p>
+<p>Les rubans Led par exemple, sont facturés au mètre, mais produits par rouleaux ; l&rsquo;usine facture également un coût au rouleau si la longueur de Led par rouleau n&rsquo;est pas 5 mètres.
 J&rsquo;ai donc négocié des rouleaux de 4 mètres pour les Leds RGB et les Leds jaunes, ce qui ajoutera plus tard une étape manuelle de découpage et soudure des rubans jaunes.
-Commander des rouleau a la bonne longeur évite également en principe d&rsquo;avoir des raccords de soudure au milieu d&rsquo;une bande Led, ce qui produit des fragilités à l&rsquo;usure, et n&rsquo;est pas beau.
+Commander des rouleaux a la bonne longueur évite aussi en principe d&rsquo;avoir des raccords de soudure au milieu d&rsquo;une bande Led, ce qui produit des fragilités à l&rsquo;usure, et n&rsquo;est pas beau.
 Dans la pratique, les usines ne pouvaient pas garantir de la présence ou non de raccords, et j&rsquo;ai eu les rubans jaunes sans raccords, et RGB avec.</p>
 <p>De plus, impossible de confirmer la couleur des rubans jaunes.
 Impossible d&rsquo;avoir des images comparatives fiables.
-J&rsquo;ai donc pris le pari que j&rsquo;aurais la couleur désirée, en croisant les doigts pour ne pas avoir commandé 300 mètres de ruban jaune d&rsquo;une couleur désagréable.</p>
+J&rsquo;ai donc pris le pari que j&rsquo;aurais la couleur désiré, en croisant les doigts pour ne pas avoir commandé 300 mètres de ruban jaune d&rsquo;une couleur désagréable.</p>
 <p>La couleur des rubans jaunes est au final très proche de celle des prototypes, mais pas exactement identique.
 Il lui manque une composante rosée qui rend la lumière un peu plus agréable, mais les utilisateurs ne remarquent pas la différence, donc je classe ca dans la catégorie des choses que je serai le seul à remarquer.</p>
-<p>Une partie (20 mètres) des rubans jaunes sont également&hellip; blancs.
-je n&rsquo;ai pas remarqué avant la fin de l&rsquo;assemblage des lampes, ce qui fait qu&rsquo;on s&rsquo;est retrouvé avec 140 lanternes jaunes et 10 blanches.
-Elles ont heureusement trouvé une maison d&rsquo;adoption du côté des photographes, qui ont préférés cette lumière (que j&rsquo;estime proche de 3000K, ce qui reste assez chaud).</p>
-<p>La commande des batteries est passée par un fournisseur Européen (NKon), ce qui a grandement simplifié la tracabilité et les détails techniques.
-J&rsquo;ai donc commandé un lot de batteries issues d&rsquo;un projet automobile avorté, ce qui à permis de diminuer le coût global.
-Certains sont un peu âbimé, et ont été classés dans les 5% de matériel déffectueux.
-La majorité sont dans un état neuf, absolument impecables.</p>
+<p>Une partie (20 mètres, c.-à-d. environ 6% du total) des rubans jaunes sont également&hellip; blancs.
+Je n&rsquo;ai pas remarqué avant la fin de l&rsquo;assemblage des lampes, ce qui fait qu&rsquo;on s&rsquo;est retrouvé avec 140 lanternes jaunes et 10 blanches.
+Elles ont heureusement trouvé une maison d&rsquo;adoption du côté des photographes, qui ont préféré cette lumière (que j&rsquo;estime proche de 3000K, ce qui reste assez chaud).</p>
+<p>La commande des batteries est passée par un fournisseur Européen (NKon), ce qui a grandement simplifié la traçabilité et les détails techniques.
+J&rsquo;ai donc commandé un lot de batteries issues d&rsquo;un projet automobile avorté, ce qui a permis de diminuer le coût global.
+Certains sont un peu abîmés, et ont été classés dans les 5% de matériel défectueux.
+La majorité sont dans un état neuf, absolument impeccables.</p>
 <p>Les pièces 3D proviennent également d&rsquo;un fournisseur Européen (ProtoLab), qui fourni un service de grande qualité.
 La commande de confirmation des pièces (un échantillon afin de vérifier les tolérances) était d&rsquo;une qualité déplorable, bon pour le recyclage, mais ils ont reconnu leur erreur et l&rsquo;ont réparé.
-Les pièces sont sans défauts, parfaitement en tolérance, à part la taille d&rsquo;un trou latéral, qui est due a l&rsquo;écrasement des couches d&rsquo;impression 3D.</p>
+Les pièces sont sans défauts, parfaitement en tolérance, à part la taille d&rsquo;un trou latéral, qui est due à l&rsquo;écrasement des couches d&rsquo;impression 3D.</p>
 <p>Les boutons RGB ont été commandés à un fournisseur et pas une usine, ce qui m&rsquo;a coûté assez cher.
 C&rsquo;est une occasion manquée.</p>
-<p>La gaine thermorétractable est également commandée en vrac en usine.
-Comme pour les rubans Leds, j&rsquo;ai croisé les doigts pour qu&rsquo;elle est la bonne épaisseur et transparence, et également que la livraison ne se passe pas pendant des jours trop chauds : Une précédente livraison de gaine m&rsquo;était arrivée pendant une vague de chaleur, déjà rétractée ! (donc inutilisable)
-Au final, pas de soucis, la gaine est un tout petit plus épaisse que prévu, ce qui retiendra un peu plus la chaleur mais sera plus résistant.</p>
-<p>Les ports USB, les connecteurs de batterie et les goupilles métalliques ont été commandé à un fournisseur, sans inquiètude car ce sont des composants standards et peu chers.
-Je n&rsquo;avais jamais pu testé les goupilles avant la livraison, heureusement les tailles et tolérances sont comme annoncées.</p>
-<p>La cordelette est commandée chez un fournisseur classique en france, c&rsquo;est une cordelette d&rsquo;escalade standard.
-Petit coup de chaud quand j&rsquo;ai du recommander la deuxième moitié précédemment oubliée, car la bonne couleur n&rsquo;était plus disponible.
-La pénurie n&rsquo;a pas duré et la situation à été réglée.</p>
+<p>La gaine thermorétractable est aussi commandée en vrac en usine.
+Comme pour les rubans Leds, j&rsquo;ai croisé les doigts pour qu&rsquo;elle est la bonne épaisseur et transparence, et également que la livraison ne se passe pas pendant des jours trop chauds : Une précédente livraison de gaine m&rsquo;était arrivée durant une vague de chaleur, déjà rétractée ! (donc inutilisable)
+Au final, pas de soucis, la gaine est un tout petit plus épaisse que prévu, ce qui retiendra un peu plus la chaleur, mais sera plus résistant.</p>
+<p>Les ports USB, les connecteurs de batterie et les goupilles métalliques ont été commandés à un fournisseur, sans inquiétude, car ce sont des composants standards et peu chers.
+Je n&rsquo;avais jamais pu tester les goupilles avant la livraison, heureusement les tailles et tolérances sont comme annoncé.</p>
+<p>La cordelette est commandée chez un fournisseur classique en France, c&rsquo;est une cordelette d&rsquo;escalade standard.
+Petit coup de chaud quand j&rsquo;ai dû recommander la deuxième moitié précédemment oubliée, car la bonne couleur n&rsquo;était plus disponible.
+La pénurie n&rsquo;a pas duré et la situation a été réglée.</p>
 <p>Les tubes PVC ont été achetés dans le LeroyMerlin le plus proche, la totalité des 25 mètres en 13 tubes de 2 mètres.
-Le diamètre de chaque tube à été vérifié à l&rsquo;aide d&rsquo;un gabari que j&rsquo;avais prévu pour l&rsquo;occasion, et le total à été transporté grâce à Soupole et sa Soupomobile (merci !).</p>
+Le diamètre de chaque tube a été vérifié à l&rsquo;aide d&rsquo;un gabarit que j&rsquo;avais prévu pour l&rsquo;occasion, et le total a été transporté grâce à Soupole et sa Soupomobile (merci !).</p>
 <p>Une fois toutes les commandes passées, j&rsquo;ai pu augmenter la certitude sur les prix, et baisser le prix des lampes au prix indiqué dans le premier paragraphe.</p>
-<p>Bien sur il y a eu des imprévus sur les taxes et les coûts d&rsquo;import, car même si je pensais avoir tout prévu, il y a toujours une taxe en plus (et une taxe sur cette taxe, c&rsquo;était surprenant).
-Le total à été augmenté d&rsquo;environ 200€.</p>
-<h3 id="matériel-nécéssaire-à-lassemblage">Matériel nécéssaire à l’assemblage</h3>
-<p>Pour l&rsquo;assemblage des lampes, j&rsquo;ai également rassemblé le reste du matériel nécéssaire:</p>
+<p>Bien sûr, il y a eu des imprévus sur les taxes et les coûts d&rsquo;import, car même si je pensais avoir tout prévu, il y a toujours une taxe en plus (et une taxe sur cette taxe, c&rsquo;était surprenant).
+Le total a été augmenté d&rsquo;environ 200€.</p>
+<h3 id="matériel-nécessaire-à-lassemblage">Matériel nécessaire à l’assemblage</h3>
+<p>Pour l&rsquo;assemblage des lampes, j&rsquo;ai également rassemblé le reste du matériel nécessaire:</p>
 <ul>
-<li>Une soudeuse a points et des bande de nickel pour les les batteries</li>
-<li>Un fer a souder pour l&rsquo;assemblage du circuit</li>
+<li>Une soudeuse a points et des bandes de nickel pour les batteries</li>
+<li>Un fer à souder pour l&rsquo;assemblage du circuit</li>
 <li>Des gants latex pour manipuler tout ce qui est métallique</li>
 <li>Un décapeur thermique pour la gaine thermorétractable</li>
-<li>Des gants thermiques pour l&rsquo;utilisation du décapeur thermique</li>
+<li>Des gants thermiques pour l&rsquo;utilisation du décapeur thermique.</li>
+<li>La sonde de programmation JTAG</li>
 </ul>
 <h3 id="lieu-de-travail">Lieu de travail</h3>
-<p>→ Atelier Synergique, prêt du local de mars a juin 2025.</p>
-<pre><code>→ Assez grand pour acceuillir des gens motivés, de la place pour stocker le matériel, du matériel dispo sur place (scie pendulaire, décapeur, fer a souder, …) un frigo pour les boissons fraiche
-
-→ Accessible jusqu’a 1h du matin, je ferai en sorte de venir aprés le travail pour ouvrir vers 18h30, et commencer à ranger/nettoyer à minuit. Ca fait journée de taf + deuxième journée de taf, ca va être quelques mois complexes.
-</code></pre>
+<p>Pour l&rsquo;assemblage, il me fallait un endroit assez grand pour stocker le matériel et les outils, et avoir des espaces de travail pour accueillir les personnes qui souhaitent aider.</p>
+<p>L&rsquo;association &ldquo;Ateliers Synergique&rdquo; m&rsquo;a donc prêté son local du mars à juin 2025.
+Cette association est un atelier de Coopération créative permettant à ses membres de participer à des projets créatifs ou les assister dans les leurs.
+L&rsquo;association à un grand local, déjà équipé avec des outils et des établis, prêt à accueillir une petite chaine de production.
+Il y a également en frigo, outil bienvenu l&rsquo;été pour accueillir glaces et boissons fraiches.</p>
+<p>Le local est accessible toute la journée jusqu&rsquo;à une heure du matin, et j&rsquo;ai donc planifié toutes les séances pour venir après ma journée de travail vers 18h30 afin d&rsquo;y travailler, puis commencer à ranger et nettoyer le local vers minuit pour qu&rsquo;il soit prêt pour le lendemain.
+Les journées vont être longues pendant ces quelques mois.</p>
+<p>De nombreuses personnes ont proposé leur aide pour la fabrication, et j&rsquo;ai donc créé des groupes de discutions pour s&rsquo;organiser, planifier les séances, et afficher le progrès total.</p>
 <h3 id="planning">Planning</h3>
-<p>Je commence par décomposer la construction en étapes indépendantes.</p>
-<pre><code>→ Découpage en tâches principales, divisées en tâches basiques faciles a expliquer et reproduire en autonomie (Fordisme ? Merde alors. On forcera le roulement des étapes entre les personnes pour que tout le monde apprenne des choses)
-
-→ Je construit une lampe en chronométrant chaque étapes. Estimation de la durée réelle des étapes en multipliant par 1.5 
-</code></pre>
-<p>En utilisant l’estimation de temps de chaque étape, et les dates estimées de livraison, je peux estimer quand le projet sera fini.
-Ca sera octobre dans le pire des cas. Ah mais heu et l’atelier qui ferme en juin ? Oups.
-Remaniement de l’ordre des tâches pour optimiser le temps de fabrication avec le matériel déjà dispo (batteries !), pour commencer le plus tôt possible le travail a l’atelier.
-Estimation du nombre de gens chauds pour aider ! Mais malgrés tout ca ca passe pas, impossible de finir le projet a l’atelier.
-Tant pis, je sais d’avance que je finirai ça dans ma chambre, mais 70 à 90% du travail sera déjà effectué.</p>
+<p>La première étape, avant tout atelier, est de décomposer la construction des lanternes en tâches principales, puis décomposer ces tâches macro en tâches atomiques.
+Ces tâches atomiques doivent être faciles et rapides à expliquer et reproduire en autonomie, même pour des personnes sans expérience.
+Tous les participants sont bénévoles et je voulais que chacun puisse tester les différentes étapes pour bien les comprendre, ce qui à conduit à des entrainements mutuels entre participants.</p>
+<p>J&rsquo;ai déjà identifié les <strong>tâches macro</strong> lors de la construction des prototypes : ce sont des tâches sur des blocs physiques principaux, qui peuvent être réalisés en parallèle avant un assemblage global final.
+Les voici :</p>
+<table>
+	<thead>
+			<tr>
+					<th>Tâche macro</th>
+					<th>Proportion du travail total estimé</th>
+					<th>Temps réel estimé (minutes)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Assemblage des batteries</td>
+					<td>23%</td>
+					<td>9.75</td>
+			</tr>
+			<tr>
+					<td>Préparation des tubes et enroulage des Leds</td>
+					<td>37%</td>
+					<td>15.38</td>
+			</tr>
+			<tr>
+					<td>Soudage du bouton et port USB au circuit</td>
+					<td>29%</td>
+					<td>12</td>
+			</tr>
+			<tr>
+					<td>Assemblage final</td>
+					<td>11%</td>
+					<td>4.67</td>
+			</tr>
+	</tbody>
+</table>
+<p>J&rsquo;ai estimé la proportion du travail de chaque tâche en me chronométrant pendant la construction de deux lampes test, pour une moyenne de 41.8 minutes par lampes.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Tâche macro</th>
+					<th>Tâche atomique</th>
+					<th>Proportion par tâche macro</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Assemblage des batteries</td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Découpe du tube</td>
+					<td>7%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Perçage du tube</td>
+					<td>13%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Enroulage des Leds</td>
+					<td>33%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Thermorétractation</td>
+					<td>35%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Découpage gaine thermo</td>
+					<td>13%</td>
+			</tr>
+			<tr>
+					<td>Préparation des tubes et enroulage des Leds</td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Solidarisation des accus</td>
+					<td>7%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Découpage bandes de nickel (grandes)</td>
+					<td>22%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Découpage bandes de nickel (petites)</td>
+					<td>15%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Soudage par point des bandes de nickel</td>
+					<td>10%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Soudage du connecteur</td>
+					<td>45%</td>
+			</tr>
+			<tr>
+					<td>Soudage du bouton et port USB au circuit</td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Vissage du bouton et USB-C</td>
+					<td>17%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Préparation des fils à souder</td>
+					<td>25%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Soudage des fils du bouton</td>
+					<td>25%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Insert de batterie le tube</td>
+					<td>17%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Soudure du bouton, port USB-C et Leds au circuit</td>
+					<td>17%</td>
+			</tr>
+			<tr>
+					<td>Assemblage final</td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Assemblage du capuchon bas sur le tube</td>
+					<td>11%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Colle des trois supports verticaux</td>
+					<td>11%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Préparation des cordes d&rsquo;attache</td>
+					<td>14%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Flash du bootloader</td>
+					<td>21%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Flash du programme</td>
+					<td>21%</td>
+			</tr>
+			<tr>
+					<td></td>
+					<td>Goupillage final</td>
+					<td>21%</td>
+			</tr>
+	</tbody>
+</table>
+<p>Grâce à ces estimations, je suis capable de déterminer le temps total de travail et donc le nombre de séances.
+Les séances de constructions seront aussi organisées en fonction des dates estimées de réception du matériel, avec une présence estimée de 3 personnes par séance en moyenne.</p>
+<p>Pour ne pas trop compter sur ces estimations, j&rsquo;ai estimé qu&rsquo;une lampe prendra 1h, et multiplié le total 1.5 pour avoir une marge réaliste.
+Avec tout ça, je détermine environ 300 heures de travail, ce qui pousse les séances de mars à octobre 2025 dans le pire des cas (retards de livraison, matériel à recommander, peu de volontaires&hellip;).</p>
+<p>Et là, problème : l&rsquo;atelier ferme début juillet, et je n&rsquo;aurai donc plus accès vers mi-juin, impossible de finir le projet à l&rsquo;atelier.
+J&rsquo;ai donc remanié l&rsquo;ordre des tâches pour prioriser celles nécessitant des outils et un endroit de travail adapté afin que toutes ces tâches soient faites à l&rsquo;atelier, et les tâches restantes seront finies chez moi (70% à 90% du travail aura été fait en atelier).</p>
 <h3 id="au-boulot-">Au boulot !</h3>
-<p>→ Nourrir et abreuver la main d’oeuvre (ca à un coût), non prévu dans le projet, ca sortira des potentiels benefices du projet.</p>
+<p>Il est temps de passer au concret, la vraie réalisation des lanternes aprés ces mois de planification.
+A chaque séance, je dois prévoir de quoi nourrir et abreuver les personnes venues aider.</p>
+<p>Il y avait bien plus de personnes motivées que j&rsquo;avais prévu, c&rsquo;était très agréable de voir autant de personnes motivées pour aider un projet personnel, et tout le monde a été au top !</p>
+<details class="details-shortcode"><summary>Merci encore aux 30 personnes qui ont apportés leur contribution !</summary>
+<p>
+<p>Dans un ordre non déterminé :</p>
+<p>Kuitochette, Papi, Atreyu, Greg, Piers, Bobby, le scout, Scarlett, Chouette, Le Cartographe, Epsilon, Latha, Fourmiz, Shadal, 86, Incandescent, Dova, Larabou, Eclipse, Lem, Orvus, Soupole, 2K6, Legist, Toxico, Yoyo, Julot, Kundun, Valaar, Neudz</p>
+
+</p>
+</details>
+
 <p>→ Oups une semaine de canicule en plein milieu. Heureusement, le local reste assez frai, et on achète des glaces pour soulager les ouvier(e)s.</p>
-<p>→ Plus de gens motivés que j’aurai pensé ! Au totale N personnes volontaires, dont l’aide a été au top, merci !</p>
 <p>→ Je fais le compte de l’avancement des tâches avant de fermer le local a chaque séance, pour estimer l’avancement global.</p>
 <pre><code>→ Les estimations sont bonnes dans l’ensemble, mais certaines tâches différent:
 
@@ -531,7 +736,7 @@ Tant pis, je sais d’avance que je finirai ça dans ma chambre, mais 70 à 90% 
 
 → le temps des apéros avait été oublié dans l’estimation des séances, et c’est important !
 </code></pre>
-<p>→ En moyenne N personnes par séances</p>
+<p>→ En moyenne 3 personnes par séances, total de 21 séances à l&rsquo;atelier.</p>
 <p>→ On manquait de sécurité de stockage de batteries. Et d’une manière de gèrer les feux de batteries. Deux accidents de court circuits de batteries : j’ai isolé les accus chez moi, les gardant sous contrôle de caméra thermique jusqu’au retour a la normale. Ils ont été marqués et utilisés pour s’autres choses que des lanternes.</p>
 <p>→ J’ai fait en sorte de fournir des lanternes a des testeur/euses et programmeur/euse motivées pour améliorer le tout avant d’en donner a tout le monde. Ca a permis de trouver pleins de choses en avance, merci !</p>
 <p>→ Mise en place du système de payement et micro entreprise en parallèle pour commencer a recevoir des payements et réparer le trou de 9700€ de mon compte en banque.</p>
@@ -552,12 +757,17 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
           
           
 
+          
 
         
         
           <div class="blog-tags">
-            <span>Tags: </span>
-            <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;
+            <span>Étiquettes : </span>
+            
+              <a href="/tags/electronic/">Electronic</a>&nbsp;
+            
+              <a href="/tags/design/">Design</a>&nbsp;
+            
           </div>
         
 
@@ -566,12 +776,11 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
             <section id="social-share">
               <div class="footer-links">
                 
-
 <div class="share-box" role="region">
     <ul class="share" aria-label="Social sharing" role="list">
       
       <li role="listitem">
-        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da_2_p6%2f&amp;text=Lampda%20-%20Partie%206&amp;via=" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
+        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da_2_p6%2f&amp;text=Lampda%20-%20Partie%206" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
           <i class="fab fa-twitter" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Twitter</span>
         </a>
@@ -603,14 +812,6 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
 
       
       <li role="listitem">
-        <a href="//www.stumbleupon.com/submit?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da_2_p6%2f&amp;title=Lampda%20-%20Partie%206" target="_blank" rel="noopener noreferrer" title="Share on StumbleUpon">
-          <i class="fab fa-stumbleupon" aria-hidden="true"></i>
-          <span class="visually-hidden">Share on StumbleUpon</span>
-        </a>
-      </li>
-
-      
-      <li role="listitem">
         <a href="//www.pinterest.com/pin/create/button/?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da_2_p6%2f&amp;description=Lampda%20-%20Partie%206" target="_blank" rel="noopener noreferrer" title="Share on Pinterest">
           <i class="fab fa-pinterest" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Pinterest</span>
@@ -620,13 +821,12 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
       
       <li role="listitem">
         <a href="mailto:?body=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da_2_p6%2f&amp;subject=Lampda%20-%20Partie%206" title="Share via email">
-          <i class="fab fa-at" aria-hidden="true"></i>
+          <i class="fas fa-at" aria-hidden="true"></i>
           <span class="visually-hidden">Share via email</span>
         </a>
       </li>
     </ul>
   </div>
-  
 
               </div>
             </section>
@@ -635,11 +835,6 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
         
             <h4 class="see-also">Suggestions de lecture :</h4>
             <div class="see-also-list">
-              
-                <a href="/post/lamp-da_2_p7/" class="see-also-item">
-                  <span class="see-also-item-title">| Lampda - Partie 7</span>
-                  
-                </a>
               
                 <a href="/post/lamp-da_2_p5/" class="see-also-item">
                   <span class="see-also-item-title">| Lampda - Partie 5</span>
@@ -661,6 +856,11 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
                   
                 </a>
               
+                <a href="/post/lamp-da_2_p1/" class="see-also-item">
+                  <span class="see-also-item-title">| Lampda - Partie 1</span>
+                  
+                </a>
+              
             </div>
           
         
@@ -668,19 +868,19 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
 
       
         
-          <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p5/" class="nav-side-arrow nav-side-prev" title="Lampda - Partie 5" aria-label="Post précédent: Lampda - Partie 5">
+          <a href="/post/lamp-da_2_p5/" class="nav-side-arrow nav-side-prev" title="Lampda - Partie 5" aria-label="Post précédent: Lampda - Partie 5">
             <i class="fas fa-chevron-left"></i>
           </a>
         
         
-          <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p7/" class="nav-side-arrow nav-side-next" title="Lampda - Partie 7" aria-label="Post suivant: Lampda - Partie 7">
+          <a href="/post/lamp-da_2_p7/" class="nav-side-arrow nav-side-next" title="Lampda - Partie 7" aria-label="Post suivant: Lampda - Partie 7">
             <i class="fas fa-chevron-right"></i>
           </a>
         
         <ul class="post-pager blog-post-pager">
           
             <li class="pager-prev">
-              <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p5/" data-bs-toggle="tooltip" data-bs-placement="top" title="Lampda - Partie 5"><i class="fas fa-chevron-left"></i> Post précédent</a>
+              <a href="/post/lamp-da_2_p5/" data-bs-toggle="tooltip" data-bs-placement="top" title="Lampda - Partie 5"><i class="fas fa-chevron-left"></i> Post précédent</a>
             </li>
           
           <li class="pager-center">
@@ -689,7 +889,7 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
           </li>
           
             <li class="pager-next">
-              <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p7/" data-bs-toggle="tooltip" data-bs-placement="top" title="Lampda - Partie 7">Post suivant <i class="fas fa-chevron-right"></i></a>
+              <a href="/post/lamp-da_2_p7/" data-bs-toggle="tooltip" data-bs-placement="top" title="Lampda - Partie 7">Post suivant <i class="fas fa-chevron-right"></i></a>
             </li>
           
         </ul>
@@ -706,25 +906,28 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
       
         
       
-
-      <div class="toc-wrapper" id="toc-wrapper" data-toc-mode="headings">
-  <div class="toc-panel" id="toc-panel" role="dialog" aria-label="Table of contents">
-    <div class="toc-header">
-      <span class="toc-title">Table of Contents</span>
-      <button class="toc-close" id="toc-close" aria-label="Close table of contents">&times;</button>
     </div>
-    <nav class="toc-body"><nav id="TableOfContents">
+  </div>
+</div>
+
+    
+    <div class="offcanvas offcanvas-start toc-panel" id="toc-panel" tabindex="-1" aria-labelledby="toc-title" data-toc-mode="headings">
+  <div class="offcanvas-header">
+    <span class="offcanvas-title toc-title" id="toc-title">Table des matières</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer la table des matières"></button>
+  </div>
+  <nav class="offcanvas-body toc-body"><nav id="TableOfContents">
   <ul>
-    <li><a href="#introduction-lobjectif">Introduction: L&rsquo;objectif</a>
+    <li><a href="#introduction-lobjectif">Introduction : L&rsquo;objectif</a>
       <ul>
         <li><a href="#détermination-du-prix">Détermination du prix</a></li>
         <li><a href="#réservations-et-commandes">Réservations et commandes</a></li>
       </ul>
     </li>
     <li><a href="#production--supply-chain">Production &amp; Supply chain</a></li>
-    <li><a href="#commandes-matériel">Commandes matériel</a>
+    <li><a href="#commandes-matérielles">Commandes matérielles</a>
       <ul>
-        <li><a href="#matériel-nécéssaire-à-lassemblage">Matériel nécéssaire à l’assemblage</a></li>
+        <li><a href="#matériel-nécessaire-à-lassemblage">Matériel nécessaire à l’assemblage</a></li>
         <li><a href="#lieu-de-travail">Lieu de travail</a></li>
         <li><a href="#planning">Planning</a></li>
         <li><a href="#au-boulot-">Au boulot !</a></li>
@@ -732,14 +935,7 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
     </li>
   </ul>
 </nav></nav>
-  </div>
-  <div class="toc-backdrop" id="toc-backdrop"></div>
 </div>
-
-    </div>
-  </div>
-</div>
-
     
       
 <footer>
@@ -749,9 +945,7 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
       <div class="col-md-10 offset-md-1">
         <ul class="list-inline text-center footer-links">
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fas fa-envelope fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -760,9 +954,7 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
               </li>
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-github fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -770,9 +962,7 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
                 </a>
               </li>
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-gitlab fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -785,15 +975,14 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
           
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://linkedin.com/in/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://linkedin.com/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-linkedin fa-stack-1x fa-inverse" aria-hidden="true"></i>
                   </span>
                 </a>
               </li>
+          
           
           
           
@@ -856,12 +1045,12 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
             &nbsp;&bull;&nbsp;
           
           
-            <a href="https://BaptisteHudyma.github.io/">Hu B</a>
+            <a href="/">Hu B</a>
           
         </p>
         
         <p class="credits theme-by text-muted">
-          Carbure avec <a href="https://gohugo.io">Hugo v0.165.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          Carbure avec <a href="https://gohugo.io">Hugo v0.170.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>
@@ -873,14 +1062,17 @@ Et ca a pris de juin a septembre, c’est long de bosser seul.</p>
 
       
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.min.js" crossorigin="anonymous"></script>
-<script src="https://code.jquery.com/jquery-4.0.0.slim.min.js" integrity="sha384-tcspKDb5tWvyRCOWzevlAeQgHeEzYdUHJpcgnIhcP9w4CnfD7DLAcS+k9QzLbRJO" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
-<script src="/js/main.js"></script><script src="/js/toc.js"></script><script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script><script> hljs.highlightAll(); </script>
-<script> $(document).ready(function() {$("pre.chroma").css("padding","0");}); </script><script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6+U+Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script><script src="/js/load-photoswipe.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM&#43;D2scQbITxI" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script>
+<script> hljs.highlightAll(); </script>
+<script> document.querySelectorAll('pre.chroma').forEach(function (pre) { pre.style.padding = '0'; }); </script>
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6&#43;U&#43;Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script>
+
+<script src="/js/beautifulhugo-10976a71.min.103b7c957d9cbbee7fe2d76ce5fe36fbecfa66e9815897ee0fa6d2660f883964.js" integrity="sha256-EDt8lX2cu&#43;5/4tds5f42&#43;&#43;z6ZumBWJfuD6bSZg&#43;IOWQ=" crossorigin="anonymous"></script>
 
 
 

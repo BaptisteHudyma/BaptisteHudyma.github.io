@@ -1,140 +1,133 @@
 
 
+
 <!DOCTYPE html>
-<html lang="en" itemscope itemtype="http://schema.org/WebPage">
+<html lang="en" itemscope itemtype="https://schema.org/WebPage">
   <head><script>
       (function() {
         var saved = localStorage.getItem('theme');
-        var dark = false;
         if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
         } else if (saved === 'light') {
           document.documentElement.setAttribute('data-theme', 'light');
         } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
-        }
-        var hljsDark = document.getElementById('hljs-dark');
-        if (hljsDark) {
-          hljsDark.disabled = !dark;
         }
       })();
     </script>
 
   <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
  
 
 
+  
   <title>Monocular Depth Map - Hu B</title>
 
   <meta name="description" content="Generate a depth map from a monocular video">
-  <meta name="author" content="Baptiste Hudyma"/><script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#website",
-  "@type": "WebSite",
-  "name": "HUB Logs",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#organization",
-  "@type": "Organization",
-  "name": "Baptiste Hudyma",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
+  <meta name="author" content="Baptiste Hudyma"/>
+
+
+
+
+
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/",
-  "@type": "WebPage",
-  "breadcrumb": {
-    "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/#breadcrumb"
-  },
-  "name": "Monocular Depth Map",
-  "url": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/",
-      "name": "Home",
-      "position": 1
+      "@id": "https://BaptisteHudyma.github.io/#website",
+      "@type": "WebSite",
+      "name": "HUB Logs",
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/en/post/",
-      "name": "Posts",
-      "position": 2
+      "@id": "https://BaptisteHudyma.github.io/#organization",
+      "@type": "Organization",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/",
+      "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/en/post/",
+          "name": "Posts",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/",
+          "name": "Monocular Depth Map",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/#webpage",
+      "@type": "WebPage",
+      "breadcrumb": {
+        "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://BaptisteHudyma.github.io/#website"
+      },
       "name": "Monocular Depth Map",
-      "position": 3
+      "url": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma",
+      "@type": "Person",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/#article",
+      "@type": "Article",
+      "author": [
+        {
+          "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma"
+        }
+      ],
+      "dateCreated": "2021-01-24T00:00:00+00:00",
+      "dateModified": "2021-01-24T00:00:00+00:00",
+      "datePublished": "2021-01-24T00:00:00+00:00",
+      "description": "Use a video taken by a single camera to estimate the depth of objects in an image. A small dip in the world of epipolar geometry and key points analysis.\n",
+      "headline": "Monocular Depth Map",
+      "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
+      "inLanguage": "en",
+      "keywords": [
+        "Computer vision",
+        "Cpp",
+        "OpenCV",
+        "Depth map",
+        "rgb-d"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/#webpage"
+      },
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "timeRequired": "PT7M",
+      "wordCount": 1333
     }
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/#article",
-  "@type": "Article",
-  "author": {
-    "@id": "https://BaptisteHudyma.github.io/#author",
-    "@type": "Person",
-    "name": "Baptiste Hudyma",
-    "url": "https://BaptisteHudyma.github.io/"
-  },
-  "dateCreated": "2021-01-24T00:00:00+00:00",
-  "dateModified": "2021-01-24T00:00:00+00:00",
-  "datePublished": "2021-01-24T00:00:00+00:00",
-  "description": "Use a video taken by a single camera to estimate the depth of objects in an image. A small dip in the world of epipolar geometry and key points analysis.\n",
-  "headline": "Monocular Depth Map",
-  "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-  "inLanguage": "en",
-  "isPartOf": {
-    "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/"
-  },
-  "keywords": [
-    "Computer vision",
-    "Cpp",
-    "OpenCV",
-    "Depth map",
-    "rgb-d"
-  ],
-  "mainEntityOfPage": {
-    "@id": "https://BaptisteHudyma.github.io/en/post/monocular_depth_map/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "logo": {
-      "@type": "ImageObject",
-      "height": 60,
-      "url": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-      "width": 60
-    },
-    "name": "HUB Logs"
-  },
-  "timeRequired": "PT7M",
-  "wordCount": 1333
-}
-</script>
-
-
 <meta property="og:url" content="https://BaptisteHudyma.github.io/en/post/monocular_depth_map/">
 	<meta property="og:site_name" content="HUB Logs">
 	<meta property="og:title" content="Monocular Depth Map">
@@ -148,7 +141,7 @@
 		<meta property="article:tag" content="Cpp">
 		<meta property="article:tag" content="OpenCV">
 		<meta property="article:tag" content="Depth Map">
-		<meta property="article:tag" content="Rgb-D">
+		<meta property="article:tag" content="RGB-D">
 <link rel="canonical" href="https://BaptisteHudyma.github.io/en/post/monocular_depth_map/" />
   <meta name="twitter:title" content="Monocular Depth Map" />
   <meta name="twitter:description" content="Generate a depth map from a monocular video">
@@ -156,25 +149,18 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.165.0">
-<link rel="alternate" href="https://BaptisteHudyma.github.io/en/index.xml" type="application/rss+xml" title="HUB Logs">
+<meta name="generator" content="Hugo 0.170.0">
+<link rel="alternate" href="/en/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/brands.css" integrity="sha384-+PvcAGLOWIanfjuRoscHUyZB100N7wP779T8D3ao0FniyFFKMw9MIJpgtJO3+pdF" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/fontawesome.css" integrity="sha384-mj4mLShEAyWi4Bui9LmFkAjPYWof6WrG8DfS8ebHhjm4/MClMqMMHpQzehNk5HeM" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/regular.css" integrity="sha384-eS8Ja07iO8AOH11Hzegc5aZyN8CpY+oFwClH6MIlOKUOA3J4Oqjt8Xia9VUSU0GB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/solid.css" integrity="sha384-LpGibDKKReBRP3epUOaN9WBgkrQ1pJIvrrTugkYxVQgDvYuMCRaXk6YkrZ/h3aWk" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg.css" integrity="sha384-V18zH+yIEosaHAByV0h4dqHHMPzBxZ7CYz9GQ1YsLTE9QIkEme0jAw9Qir7aIFT+" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg-with-js.css" integrity="sha384-K25UPiwKhSAcEPQskU+UjXpz4iScCTNX5tcEpAGp1hQFNkOoIIwZiV69SfEfaRjK" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-font-face.css" integrity="sha384-YFnAdl87B7pW+Vhp7w9pvA8ZdBL8DQni4/++wrZ0f7o/Sc0pyThczmxZk9xLyc0Z" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-shims.css" integrity="sha384-FnTDI00psVcN3KkfAip/6yRCeN17N3R7HZoAj+2+nttp8n1/vHfYUWvlscoUUhGJ" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v5-font-face.css" integrity="sha384-FUMXkSpZU/e6Ua2owr0Mktp/gtxxiK1OgCS1vDr8Lsz+gbyDFMSiKeHBRa07EjDn" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/all.css" integrity="sha384-EXatlQyrOJgDaM9/a74ArMzy7/2bTMSrZj8ID1IPeVmc3GncfCugefCFWSLj8JL/" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8&#43;LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['$', '$']],
-        displayMath: [['$$', '$$']],
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
         processEscapes: true,
         processEnvironments: true
       },
@@ -183,45 +169,61 @@
       }
     };
   </script>
-
-  <link rel="stylesheet" href="/css/main.css" />
-  <link rel="stylesheet" href="/css/print.css" media="print" /><link rel="stylesheet" href="/css/dark.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM+G04821K1qZao/4QLJbet1pP4tcF+fdXq/9CdqAbWRl/L" crossorigin="anonymous"><link id="hljs-dark" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous"><link rel="stylesheet" href="/css/codeblock.css" /><link rel="stylesheet" href="/css/toc.css" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="/css/beautifulhugo-a80ae261.min.8b8c9bfa8197414c7b293a6c7b4590bd0789ef1f27797305e26c212ca6ce74a5.css" integrity="sha256-i4yb&#43;oGXQUx7KTpse0WQvQeJ7x8neXMF4mwhLKbOdKU=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" media="print" href="/css/print.min.83743dcf7d202ffad5106c6402ada89d7aa3ca6b19c23d0752af00d50d91b42a.css" integrity="sha256-g3Q9z30gL/rVEGxkAq2onXqjymsZwj0HUq8A1Q2RtCo=" crossorigin="anonymous" />
+  
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" />
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM&#43;G04821K1qZao/4QLJbet1pP4tcF&#43;fdXq/9CdqAbWRl/L" crossorigin="anonymous">
+  
+<link rel="stylesheet" id="hljs-dark" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous">
+  <script>
+    
+    (function() {
+      var saved = localStorage.getItem('theme');
+      var hljsDark = document.getElementById('hljs-dark');
+      if (hljsDark && (saved === 'dark' || saved === 'light')) {
+        hljsDark.media = (saved === 'dark') ? 'all' : 'not all';
+      }
+    })();
+  </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei&#43;Zx/1oA/0l8ysE" crossorigin="anonymous">
 
   </head>
   <body>
     <nav class="navbar navbar-expand-md navbar-light navbar-custom fixed-top">
   <div class="container-fluid">
-    <a class="navbar-brand" href="https://BaptisteHudyma.github.io/en/">Hu B</a>
+    
+    <a class="navbar-brand" href="/en/">Hu B</a>
     <div class="d-flex align-items-center">
       
       
       
-      
-      
-      
-      <button class="theme-toggle" id="toc-toggle" aria-label="Table of contents" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table of contents">
+      <button class="theme-toggle" id="toc-toggle" aria-controls="toc-panel" aria-expanded="false" aria-label="Table of Contents" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table of Contents">
         <span class="fas fa-list"></span>
       </button>
       
       
       
       <button class="theme-toggle" id="theme-toggle" aria-label="Theme" data-bs-toggle="tooltip" data-bs-placement="bottom" data-tooltip-auto="Auto (follows system)" data-tooltip-light="Light mode" data-tooltip-dark="Dark mode" title="Auto (follows system)">
-        <span class="fas fa-adjust" id="theme-icon-auto"></span>
+        <span class="fas fa-circle-half-stroke" id="theme-icon-auto"></span>
         <span class="fas fa-sun" id="theme-icon-light" style="display: none;"></span>
         <span class="fas fa-moon" id="theme-icon-dark" style="display: none;"></span>
       </button>
       
       
       <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+  <span class="navbar-toggler-icon"></span>
+</button>
+
     </div>
 
     <div class="collapse navbar-collapse" id="main-navbar">
       <ul class="navbar-nav ms-auto">
         
-          
           
           
             <li class="nav-item" >
@@ -231,13 +233,11 @@
         
           
           
-          
             <li class="nav-item" >
               <a class="nav-link" title="Tags" href="/en/tags">Tags</a>
             </li>
           
         
-          
           
           
             <li class="nav-item" >
@@ -253,7 +253,7 @@
             
               
                 <li class="nav-item" >
-                  <a class="nav-link" href="https://BaptisteHudyma.github.io/post/monocular_depth_map/">fr</a>
+                  <a class="nav-link" href="https://BaptisteHudyma.github.io/post/monocular_depth_map/"><span class="fas fa-globe" aria-hidden="true"></span> Français</a>
                 </li>
               
             
@@ -271,7 +271,7 @@
       
         <div class="avatar-container">
           <div class="avatar-img-border">
-            <a title="HUB Logs" href="https://BaptisteHudyma.github.io/en/">
+            <a title="HUB Logs" href="/en/">
               <img class="avatar-img" src="/img/github_profile.jpg" alt="HUB Logs" />
              
             </a>
@@ -306,9 +306,7 @@
           <div class="col-md-10 offset-md-1">
             <div class="post-heading">
               
-              
-                <h1>Monocular Depth Map</h1>
-              
+              <h1>Monocular Depth Map</h1>
               
               
               
@@ -324,11 +322,21 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Posted on January 24, 2021
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1333&nbsp;words
+    <i class="fas fa-calendar"></i>&nbsp;Posted on January 24, 2021
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1333&nbsp;words
+    
   
   
   &nbsp;&bull;&nbsp;Other languages: <a href="https://BaptisteHudyma.github.io/post/monocular_depth_map/" lang="fr">fr</a>
@@ -353,8 +361,11 @@
         <article role="main" class="blog-post">
           
 
+
           
 
+          
+          
           <p>Use a video taken by a single camera to estimate the depth of objects in an image.
 A small dip in the world of epipolar geometry and key points analysis.</p>
 <h1 id="depths-maps-">Depths maps ?</h1>
@@ -377,7 +388,8 @@ The estimated depth is disturbed by a few factors, including (but not limited to
 <li>Distance (4-5 meters)</li>
 </ul>
 <p>Exemple of an incomplete depth map (dataset: <em>yoga_mat</em> from CAPE):
-<img src="/static/depthmap/rgb_depth_holes.png" alt="depth Holes Holes Holes"></p>
+<img src="/static/depthmap/rgb_depth_holes.png" alt="depth Holes Holes Holes" loading="lazy">
+</p>
 <p>You can observe holes from depth discontinuity/occlusion (left of the cylinder), and holes from transformation at the top and right of the depth image.
 The <em>lines</em> of holes in the ground are due to the discrete nature of the depth measurement.</p>
 <p>There is a good number of methods to fill those holes (<a href="https://github.com/pedropro/OMG_Depth_Fusion">Gaussian fusion</a>, Machine learning, &hellip;), but I wanted to take my shot at it with a simple idea : What about merging the information of the depth map with another depth map, less accurate but more reliable ?</p>
@@ -388,7 +400,8 @@ The <em>lines</em> of holes in the ground are due to the discrete nature of the 
 <p>Well, how do you make a depth estimation from a single image ?
 There are not a lot of answers, most of them will scream &ldquo;neural networks&rdquo; !</p>
 <p>But as our Mentor Master Yoda said,
-<img src="/static/rand/yoda.png" alt="There is another">
+<img src="/static/rand/yoda.png" alt="There is another" loading="lazy">
+
 Thanks Yoda !</p>
 <p>We can try to use two following images in a video as two images taken from a stereo system, while not knowing the transformation between the two images.
 And you know what ? We can deduce this transformation pretty easily.</p>
@@ -405,7 +418,8 @@ I won&rsquo;t get into the details and try to approximate the whole operation in
 <h3 id="key-points">Key points</h3>
 <p>To find the key points, I used the OpenCV SURF feature detector.
 Those key points can then be matched using the OpenCV DescriptorMatcher, using FLANN.</p>
-<p><img src="/static/depthmap/matched_keypoints.png" alt="Matched keypoints"></p>
+<p><img src="/static/depthmap/matched_keypoints.png" alt="Matched keypoints" loading="lazy">
+</p>
 <p>We than get matched pairs, that we can prune based on their distances to the target point, and obtain a clean list of matched points.</p>
 <p>In the above image, we can see at least two outliers (key points wrongly matched).
 Those outliers will be eliminated by the distance check mentioned earlier, or will be removed by the next step.</p>
@@ -438,18 +452,21 @@ I also used it to extract cylinders from a plane graph, like CAPE did.</p>
 We call once more to our glorious OpenCV, with the class <code>StereoSGBM</code>.
 This class should be used with a stereo setup, but now that our two images are projected correctly, nobody will stop us from pretending they are from a stereo setup.</p>
 <p>Well, the result is not too bad (after a lot of parameters tuning)</p>
-<p><img src="/static/depthmap/rgb_monodepth.png" alt="Simulated depth map"></p>
+<p><img src="/static/depthmap/rgb_monodepth.png" alt="Simulated depth map" loading="lazy">
+</p>
 <p>There are a few holes, some discontinuities in the depth estimations and some aberrations in the estimations at the top of the cylinder, but overall it&rsquo;s pretty good.</p>
 <p><strong>I selected a clean image for demonstration purposes but most of them are still super noisy</strong>.</p>
 <p>Just for the kicks, here is the raw version, with default parameters :</p>
-<p><img src="/static/depthmap/rgb_monodepth_default.png" alt="Ugly mess map"></p>
+<p><img src="/static/depthmap/rgb_monodepth_default.png" alt="Ugly mess map" loading="lazy">
+</p>
 <p>We can clearly see that some flat textures are displayed as depth features (like the QR codes).
 This is also the case in the top image, but the difference is less visible.</p>
 <h3 id="filtering-step">Filtering step</h3>
 <p>The last step for now is to filter a bit our estimation, to obtain a cleaner depth map.
 For this purpose, I use a <code>DisparityWLSDFilter</code> from <code>cv::ximgproc</code>, normally use with a true stereo system.</p>
 <p>The final result can be observed below, with the monocular generated depth map to the left, and the depth map from the depth camera to the right for comparison purposes :</p>
-<p><img src="/static/depthmap/depth_monodepth.png" alt="Filtered result"></p>
+<p><img src="/static/depthmap/depth_monodepth.png" alt="Filtered result" loading="lazy">
+</p>
 <p>Overall, the final result is pretty good !
 Better than expected at least.</p>
 <p>Compared to the raw depth map, the monocular shows less holes and errors (they are supposed to be exactly the same).
@@ -470,16 +487,28 @@ The quality of the depth estimation will only be valuable for short distances, e
 <h1 id="little-bonus">Little Bonus</h1>
 <p>Here is the result of the error map, straight out of the filter.
 As expected, errors are for the most part located at the depth discontinuity points.</p>
-<p><img src="/static/depthmap/monodepth_error.png" alt="Filtered result"></p>
+<p><img src="/static/depthmap/monodepth_error.png" alt="Filtered result" loading="lazy">
+</p>
           
           
 
+          
 
         
         
           <div class="blog-tags">
             <span>Tags: </span>
-            <a href="https://BaptisteHudyma.github.io/en/tags/computer-vision/">Computer vision</a>&nbsp;<a href="https://BaptisteHudyma.github.io/en/tags/cpp/">Cpp</a>&nbsp;<a href="https://BaptisteHudyma.github.io/en/tags/opencv/">OpenCV</a>&nbsp;<a href="https://BaptisteHudyma.github.io/en/tags/depth-map/">Depth map</a>&nbsp;<a href="https://BaptisteHudyma.github.io/en/tags/rgb-d/">rgb-d</a>&nbsp;
+            
+              <a href="/en/tags/computer-vision/">Computer vision</a>&nbsp;
+            
+              <a href="/en/tags/cpp/">CPP</a>&nbsp;
+            
+              <a href="/en/tags/opencv/">OpenCV</a>&nbsp;
+            
+              <a href="/en/tags/depth-map/">Depth map</a>&nbsp;
+            
+              <a href="/en/tags/rgb-d/">RGB-D</a>&nbsp;
+            
           </div>
         
 
@@ -488,12 +517,11 @@ As expected, errors are for the most part located at the depth discontinuity poi
             <section id="social-share">
               <div class="footer-links">
                 
-
 <div class="share-box" role="region">
     <ul class="share" aria-label="Social sharing" role="list">
       
       <li role="listitem">
-        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fen%2fpost%2fmonocular_depth_map%2f&amp;text=Monocular%20Depth%20Map&amp;via=" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
+        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fen%2fpost%2fmonocular_depth_map%2f&amp;text=Monocular%20Depth%20Map" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
           <i class="fab fa-twitter" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Twitter</span>
         </a>
@@ -525,14 +553,6 @@ As expected, errors are for the most part located at the depth discontinuity poi
 
       
       <li role="listitem">
-        <a href="//www.stumbleupon.com/submit?url=https%3a%2f%2fBaptisteHudyma.github.io%2fen%2fpost%2fmonocular_depth_map%2f&amp;title=Monocular%20Depth%20Map" target="_blank" rel="noopener noreferrer" title="Share on StumbleUpon">
-          <i class="fab fa-stumbleupon" aria-hidden="true"></i>
-          <span class="visually-hidden">Share on StumbleUpon</span>
-        </a>
-      </li>
-
-      
-      <li role="listitem">
         <a href="//www.pinterest.com/pin/create/button/?url=https%3a%2f%2fBaptisteHudyma.github.io%2fen%2fpost%2fmonocular_depth_map%2f&amp;description=Monocular%20Depth%20Map" target="_blank" rel="noopener noreferrer" title="Share on Pinterest">
           <i class="fab fa-pinterest" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Pinterest</span>
@@ -542,13 +562,12 @@ As expected, errors are for the most part located at the depth discontinuity poi
       
       <li role="listitem">
         <a href="mailto:?body=https%3a%2f%2fBaptisteHudyma.github.io%2fen%2fpost%2fmonocular_depth_map%2f&amp;subject=Monocular%20Depth%20Map" title="Share via email">
-          <i class="fab fa-at" aria-hidden="true"></i>
+          <i class="fas fa-at" aria-hidden="true"></i>
           <span class="visually-hidden">Share via email</span>
         </a>
       </li>
     </ul>
   </div>
-  
 
               </div>
             </section>
@@ -557,21 +576,6 @@ As expected, errors are for the most part located at the depth discontinuity poi
         
             <h4 class="see-also">See also</h4>
             <div class="see-also-list">
-              
-                <a href="/en/post/monte_carlo_tree_p2/" class="see-also-item">
-                  <span class="see-also-item-title">| Exploration of Possibilities - Part 2</span>
-                  
-                </a>
-              
-                <a href="/en/post/monte_carlo_tree_p1/" class="see-also-item">
-                  <span class="see-also-item-title">| </span>
-                  
-                </a>
-              
-                <a href="/en/post/depth_map_segmentation/" class="see-also-item">
-                  <span class="see-also-item-title">| Depth Map Segmentation</span>
-                  
-                </a>
               
                 <a href="/en/post/de_cape_et_d_opes/" class="see-also-item">
                   <span class="see-also-item-title">| De CAPE et d&#39;Opés</span>
@@ -583,6 +587,11 @@ As expected, errors are for the most part located at the depth discontinuity poi
                   
                 </a>
               
+                <a href="/en/post/ppc_intro/" class="see-also-item">
+                  <span class="see-also-item-title">| Constraint Programming</span>
+                  
+                </a>
+              
             </div>
           
         
@@ -590,19 +599,19 @@ As expected, errors are for the most part located at the depth discontinuity poi
 
       
         
-          <a href="https://BaptisteHudyma.github.io/en/post/de_cape_et_d_opes/" class="nav-side-arrow nav-side-prev" title="De CAPE et d&#39;Opés" aria-label="Previous Post: De CAPE et d&#39;Opés">
+          <a href="/en/post/de_cape_et_d_opes/" class="nav-side-arrow nav-side-prev" title="De CAPE et d&#39;Opés" aria-label="Previous Post: De CAPE et d&#39;Opés">
             <i class="fas fa-chevron-left"></i>
           </a>
         
         
-          <a href="https://BaptisteHudyma.github.io/en/post/depth_map_segmentation/" class="nav-side-arrow nav-side-next" title="Depth Map Segmentation" aria-label="Next Post: Depth Map Segmentation">
+          <a href="/en/post/depth_map_segmentation/" class="nav-side-arrow nav-side-next" title="Depth Map Segmentation" aria-label="Next Post: Depth Map Segmentation">
             <i class="fas fa-chevron-right"></i>
           </a>
         
         <ul class="post-pager blog-post-pager">
           
             <li class="pager-prev">
-              <a href="https://BaptisteHudyma.github.io/en/post/de_cape_et_d_opes/" data-bs-toggle="tooltip" data-bs-placement="top" title="De CAPE et d&#39;Opés"><i class="fas fa-chevron-left"></i> Previous Post</a>
+              <a href="/en/post/de_cape_et_d_opes/" data-bs-toggle="tooltip" data-bs-placement="top" title="De CAPE et d&#39;Opés"><i class="fas fa-chevron-left"></i> Previous Post</a>
             </li>
           
           <li class="pager-center">
@@ -611,7 +620,7 @@ As expected, errors are for the most part located at the depth discontinuity poi
           </li>
           
             <li class="pager-next">
-              <a href="https://BaptisteHudyma.github.io/en/post/depth_map_segmentation/" data-bs-toggle="tooltip" data-bs-placement="top" title="Depth Map Segmentation">Next Post <i class="fas fa-chevron-right"></i></a>
+              <a href="/en/post/depth_map_segmentation/" data-bs-toggle="tooltip" data-bs-placement="top" title="Depth Map Segmentation">Next Post <i class="fas fa-chevron-right"></i></a>
             </li>
           
         </ul>
@@ -628,14 +637,17 @@ As expected, errors are for the most part located at the depth discontinuity poi
       
         
       
-
-      <div class="toc-wrapper" id="toc-wrapper" data-toc-mode="headings">
-  <div class="toc-panel" id="toc-panel" role="dialog" aria-label="Table of contents">
-    <div class="toc-header">
-      <span class="toc-title">Table of Contents</span>
-      <button class="toc-close" id="toc-close" aria-label="Close table of contents">&times;</button>
     </div>
-    <nav class="toc-body"><nav id="TableOfContents">
+  </div>
+</div>
+
+    
+    <div class="offcanvas offcanvas-start toc-panel" id="toc-panel" tabindex="-1" aria-labelledby="toc-title" data-toc-mode="headings">
+  <div class="offcanvas-header">
+    <span class="offcanvas-title toc-title" id="toc-title">Table of Contents</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close table of contents"></button>
+  </div>
+  <nav class="offcanvas-body toc-body"><nav id="TableOfContents">
   <ul>
     <li>
       <ul>
@@ -647,14 +659,7 @@ As expected, errors are for the most part located at the depth discontinuity poi
     </li>
   </ul>
 </nav></nav>
-  </div>
-  <div class="toc-backdrop" id="toc-backdrop"></div>
 </div>
-
-    </div>
-  </div>
-</div>
-
     
       
 <footer>
@@ -664,9 +669,7 @@ As expected, errors are for the most part located at the depth discontinuity poi
       <div class="col-md-10 offset-md-1">
         <ul class="list-inline text-center footer-links">
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fas fa-envelope fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -675,9 +678,7 @@ As expected, errors are for the most part located at the depth discontinuity poi
               </li>
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-github fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -685,9 +686,7 @@ As expected, errors are for the most part located at the depth discontinuity poi
                 </a>
               </li>
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-gitlab fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -700,15 +699,14 @@ As expected, errors are for the most part located at the depth discontinuity poi
           
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://linkedin.com/in/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://linkedin.com/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-linkedin fa-stack-1x fa-inverse" aria-hidden="true"></i>
                   </span>
                 </a>
               </li>
+          
           
           
           
@@ -771,12 +769,12 @@ As expected, errors are for the most part located at the depth discontinuity poi
             &nbsp;&bull;&nbsp;
           
           
-            <a href="https://BaptisteHudyma.github.io/en/">Hu B</a>
+            <a href="/en/">Hu B</a>
           
         </p>
         
         <p class="credits theme-by text-muted">
-          <a href="https://gohugo.io">Hugo v0.165.0</a> powered &nbsp;&bull;&nbsp; Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapted from <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          <a href="https://gohugo.io">Hugo v0.170.0</a> powered &nbsp;&bull;&nbsp; Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapted from <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>
@@ -788,14 +786,17 @@ As expected, errors are for the most part located at the depth discontinuity poi
 
       
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.min.js" crossorigin="anonymous"></script>
-<script src="https://code.jquery.com/jquery-4.0.0.slim.min.js" integrity="sha384-tcspKDb5tWvyRCOWzevlAeQgHeEzYdUHJpcgnIhcP9w4CnfD7DLAcS+k9QzLbRJO" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
-<script src="/js/main.js"></script><script src="/js/toc.js"></script><script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script><script> hljs.highlightAll(); </script>
-<script> $(document).ready(function() {$("pre.chroma").css("padding","0");}); </script><script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6+U+Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script><script src="/js/load-photoswipe.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM&#43;D2scQbITxI" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script>
+<script> hljs.highlightAll(); </script>
+<script> document.querySelectorAll('pre.chroma').forEach(function (pre) { pre.style.padding = '0'; }); </script>
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6&#43;U&#43;Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script>
+
+<script src="/js/beautifulhugo-10976a71.min.103b7c957d9cbbee7fe2d76ce5fe36fbecfa66e9815897ee0fa6d2660f883964.js" integrity="sha256-EDt8lX2cu&#43;5/4tds5f42&#43;&#43;z6ZumBWJfuD6bSZg&#43;IOWQ=" crossorigin="anonymous"></script>
 
 
 

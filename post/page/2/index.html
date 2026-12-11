@@ -1,54 +1,161 @@
 
 
+
 <!DOCTYPE html>
-<html lang="fr" itemscope itemtype="http://schema.org/WebPage">
+<html lang="fr" itemscope itemtype="https://schema.org/WebPage">
   <head><script>
       (function() {
         var saved = localStorage.getItem('theme');
-        var dark = false;
         if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
         } else if (saved === 'light') {
           document.documentElement.setAttribute('data-theme', 'light');
         } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
-        }
-        var hljsDark = document.getElementById('hljs-dark');
-        if (hljsDark) {
-          hljsDark.disabled = !dark;
         }
       })();
     </script>
 
   <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
  
 
 
+  
   <title>Posts - Hu B</title>
 
-  <meta name="author" content="Baptiste Hudyma"/><script type="application/ld+json">
+  <meta name="author" content="Baptiste Hudyma"/>
+
+
+
+
+
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#website",
-  "@type": "WebSite",
-  "name": "HUB Logs",
-  "url": "https://BaptisteHudyma.github.io/"
+  "@graph": [
+    {
+      "@id": "https://BaptisteHudyma.github.io/#website",
+      "@type": "WebSite",
+      "name": "HUB Logs",
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "url": "https://BaptisteHudyma.github.io/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/#organization",
+      "@type": "Organization",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/post/page/2/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/",
+          "name": "Accueil",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/post/",
+          "name": "Posts",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/post/page/2/",
+          "name": "Page 2",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/post/page/2/#collectionpage",
+      "@type": "CollectionPage",
+      "breadcrumb": {
+        "@id": "https://BaptisteHudyma.github.io/post/page/2/#breadcrumb"
+      },
+      "description": "",
+      "isPartOf": {
+        "@id": "https://BaptisteHudyma.github.io/#website"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "name": "Exploration de possibilités - Partie 2",
+            "position": 1,
+            "url": "https://BaptisteHudyma.github.io/post/monte_carlo_tree_p2/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Exploration de possibilités - Partie 1",
+            "position": 2,
+            "url": "https://BaptisteHudyma.github.io/post/monte_carlo_tree_p1/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Segmentation de depth map",
+            "position": 3,
+            "url": "https://BaptisteHudyma.github.io/post/depth_map_segmentation/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Monocular Depth Map",
+            "position": 4,
+            "url": "https://BaptisteHudyma.github.io/post/monocular_depth_map/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "De CAPE et d'Opés",
+            "position": 5,
+            "url": "https://BaptisteHudyma.github.io/post/de_cape_et_d_opes/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "PPC SLAM",
+            "position": 6,
+            "url": "https://BaptisteHudyma.github.io/post/ppc_slam/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Programmation par Contraintes",
+            "position": 7,
+            "url": "https://BaptisteHudyma.github.io/post/ppc_intro/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Génération de galaxies",
+            "position": 8,
+            "url": "https://BaptisteHudyma.github.io/post/galaxy_generation/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Plante tactile",
+            "position": 9,
+            "url": "https://BaptisteHudyma.github.io/post/plant_touch_sensor/"
+          },
+          {
+            "@type": "ListItem",
+            "name": "Harpe laser",
+            "position": 10,
+            "url": "https://BaptisteHudyma.github.io/post/harpe_laser/"
+          }
+        ],
+        "numberOfItems": 10
+      },
+      "name": "Posts (Page 2)",
+      "url": "https://BaptisteHudyma.github.io/post/page/2/"
+    }
+  ]
 }
 </script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#organization",
-  "@type": "Organization",
-  "name": "Baptiste Hudyma",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
-
 <meta property="og:url" content="https://BaptisteHudyma.github.io/post/">
 	<meta property="og:site_name" content="HUB Logs">
 	<meta property="og:title" content="Posts">
@@ -60,25 +167,18 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.165.0">
-<link rel="alternate" href="https://BaptisteHudyma.github.io/index.xml" type="application/rss+xml" title="HUB Logs">
+<meta name="generator" content="Hugo 0.170.0">
+<link rel="alternate" href="/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/brands.css" integrity="sha384-+PvcAGLOWIanfjuRoscHUyZB100N7wP779T8D3ao0FniyFFKMw9MIJpgtJO3+pdF" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/fontawesome.css" integrity="sha384-mj4mLShEAyWi4Bui9LmFkAjPYWof6WrG8DfS8ebHhjm4/MClMqMMHpQzehNk5HeM" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/regular.css" integrity="sha384-eS8Ja07iO8AOH11Hzegc5aZyN8CpY+oFwClH6MIlOKUOA3J4Oqjt8Xia9VUSU0GB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/solid.css" integrity="sha384-LpGibDKKReBRP3epUOaN9WBgkrQ1pJIvrrTugkYxVQgDvYuMCRaXk6YkrZ/h3aWk" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg.css" integrity="sha384-V18zH+yIEosaHAByV0h4dqHHMPzBxZ7CYz9GQ1YsLTE9QIkEme0jAw9Qir7aIFT+" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg-with-js.css" integrity="sha384-K25UPiwKhSAcEPQskU+UjXpz4iScCTNX5tcEpAGp1hQFNkOoIIwZiV69SfEfaRjK" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-font-face.css" integrity="sha384-YFnAdl87B7pW+Vhp7w9pvA8ZdBL8DQni4/++wrZ0f7o/Sc0pyThczmxZk9xLyc0Z" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-shims.css" integrity="sha384-FnTDI00psVcN3KkfAip/6yRCeN17N3R7HZoAj+2+nttp8n1/vHfYUWvlscoUUhGJ" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v5-font-face.css" integrity="sha384-FUMXkSpZU/e6Ua2owr0Mktp/gtxxiK1OgCS1vDr8Lsz+gbyDFMSiKeHBRa07EjDn" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/all.css" integrity="sha384-EXatlQyrOJgDaM9/a74ArMzy7/2bTMSrZj8ID1IPeVmc3GncfCugefCFWSLj8JL/" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8&#43;LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['$', '$']],
-        displayMath: [['$$', '$$']],
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
         processEscapes: true,
         processEnvironments: true
       },
@@ -87,49 +187,66 @@
       }
     };
   </script>
-
-  <link rel="stylesheet" href="/css/main.css" />
-  <link rel="stylesheet" href="/css/print.css" media="print" /><link rel="stylesheet" href="/css/dark.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM+G04821K1qZao/4QLJbet1pP4tcF+fdXq/9CdqAbWRl/L" crossorigin="anonymous"><link id="hljs-dark" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous"><link rel="stylesheet" href="/css/codeblock.css" /><link rel="stylesheet" href="/css/toc.css" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="/css/beautifulhugo-a80ae261.min.8b8c9bfa8197414c7b293a6c7b4590bd0789ef1f27797305e26c212ca6ce74a5.css" integrity="sha256-i4yb&#43;oGXQUx7KTpse0WQvQeJ7x8neXMF4mwhLKbOdKU=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" media="print" href="/css/print.min.83743dcf7d202ffad5106c6402ada89d7aa3ca6b19c23d0752af00d50d91b42a.css" integrity="sha256-g3Q9z30gL/rVEGxkAq2onXqjymsZwj0HUq8A1Q2RtCo=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" href="/css/hugo-easy-gallery.min.ea0200f0a4c1a78cf78ae24dd377e3d184195fa18f49eac5b4f2c5d4578aafe1.css" integrity="sha256-6gIA8KTBp4z3iuJN03fj0YQZX6GPSerFtPLF1FeKr&#43;E=" crossorigin="anonymous" />
+      
+<script defer src="/js/mermaid.217b66ef4279c33c141b4afe22effad10a91c02558dc70917be2c0981e78ed87.js" integrity="sha256-IXtm70J5wzwUG0r&#43;Iu/60QqRwCVY3HCRe&#43;LAmB547Yc=" crossorigin="anonymous"></script>
+      
+<script defer src="/js/mermaid-render.min.2460c639393cdd91a68e53f39f596c84f96a5947ecdd841d5069981e09606e4a.js" integrity="sha256-JGDGOTk83ZGmjlPzn1lshPlqWUfs3YQdUGmYHglgbko=" crossorigin="anonymous"></script>
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" />
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM&#43;G04821K1qZao/4QLJbet1pP4tcF&#43;fdXq/9CdqAbWRl/L" crossorigin="anonymous">
+  
+<link rel="stylesheet" id="hljs-dark" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous">
+  <script>
+    
+    (function() {
+      var saved = localStorage.getItem('theme');
+      var hljsDark = document.getElementById('hljs-dark');
+      if (hljsDark && (saved === 'dark' || saved === 'light')) {
+        hljsDark.media = (saved === 'dark') ? 'all' : 'not all';
+      }
+    })();
+  </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei&#43;Zx/1oA/0l8ysE" crossorigin="anonymous">
 
   </head>
   <body>
     <nav class="navbar navbar-expand-md navbar-light navbar-custom fixed-top">
   <div class="container-fluid">
-    <a class="navbar-brand" href="https://BaptisteHudyma.github.io/">Hu B</a>
+    
+    <a class="navbar-brand" href="/">Hu B</a>
     <div class="d-flex align-items-center">
       
       
       
-      
-      
-        
-          
-        
-      
-      
-      <button class="theme-toggle" id="toc-toggle" aria-label="Table of contents" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table of contents">
+      <button class="theme-toggle" id="toc-toggle" aria-controls="toc-panel" aria-expanded="false" aria-label="Table des matières" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table des matières">
         <span class="fas fa-list"></span>
       </button>
       
       
       
       <button class="theme-toggle" id="theme-toggle" aria-label="Thème" data-bs-toggle="tooltip" data-bs-placement="bottom" data-tooltip-auto="Auto (suit le système)" data-tooltip-light="Mode clair" data-tooltip-dark="Mode sombre" title="Auto (suit le système)">
-        <span class="fas fa-adjust" id="theme-icon-auto"></span>
+        <span class="fas fa-circle-half-stroke" id="theme-icon-auto"></span>
         <span class="fas fa-sun" id="theme-icon-light" style="display: none;"></span>
         <span class="fas fa-moon" id="theme-icon-dark" style="display: none;"></span>
       </button>
       
       
       <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Activer la navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+  <span class="navbar-toggler-icon"></span>
+</button>
+
     </div>
 
     <div class="collapse navbar-collapse" id="main-navbar">
       <ul class="navbar-nav ms-auto">
         
-          
           
           
             <li class="nav-item" >
@@ -139,13 +256,11 @@
         
           
           
-          
             <li class="nav-item" >
               <a class="nav-link" title="Tags" href="/tags">Tags</a>
             </li>
           
         
-          
           
           
             <li class="nav-item" >
@@ -161,7 +276,7 @@
             
               
                 <li class="nav-item" >
-                  <a class="nav-link" href="https://BaptisteHudyma.github.io/en/post/">en</a>
+                  <a class="nav-link" href="https://BaptisteHudyma.github.io/en/post/"><span class="fas fa-globe" aria-hidden="true"></span> English</a>
                 </li>
               
             
@@ -179,7 +294,7 @@
       
         <div class="avatar-container">
           <div class="avatar-img-border">
-            <a title="HUB Logs" href="https://BaptisteHudyma.github.io/">
+            <a title="HUB Logs" href="/">
               <img class="avatar-img" src="/img/github_profile.jpg" alt="HUB Logs" />
              
             </a>
@@ -214,9 +329,7 @@
           <div class="col-md-10 offset-md-1">
             <div class="post-heading">
               
-              
-                <h1>Posts</h1>
-              
+              <h1>Posts</h1>
               
               
               
@@ -228,11 +341,21 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le août 1, 2025
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;0&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le août 1, 2025
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;0&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/" lang="en">en</a>
@@ -259,15 +382,13 @@
           
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/monte_carlo_tree_p2/">
+    <a href="/post/monte_carlo_tree_p2/">
         <h2 class="post-title">Exploration de possibilités - Partie 2</h2>
         
         <h3 class="post-subtitle">
             Faire des IA pour les jeux de plateau
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -276,32 +397,58 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le mai 4, 2021
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1457&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le mai 4, 2021
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1457&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/monte_carlo_tree_p2/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p><em><strong>Partie 2: Améliorations et encore plus de blabla !</strong></em></p>
+        
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p><em><strong>Partie 2: Améliorations et encore plus de blabla !</strong></em></p>
 <p>Nous en étions restés à la construction d&rsquo;une structure d&rsquo;arbre de recherche basique utilisant une recherche de possibilité basée sur un équilibre l&rsquo;exploration, de score et de chance (MCTS: Monte Carlo Tree Search).
 Dans cette deuxième partie, je vais montrer les améliorations que j&rsquo;ai trouvées pour la méthode de base.</p>
-        <a href="https://BaptisteHudyma.github.io/post/monte_carlo_tree_p2/" class="post-read-more">[Lire]</a>
-        
+            <a href="/post/monte_carlo_tree_p2/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/cpp/">Cpp</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/ia/">IA</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/optimisation/">Optimisation</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/cpp/">CPP</a>&nbsp;
+        
+        <a href="/tags/ia/">IA</a>&nbsp;
+        
+        <a href="/tags/optimisation/">Optimisation</a>&nbsp;
+        
         
     </div>
     
@@ -310,15 +457,13 @@ Dans cette deuxième partie, je vais montrer les améliorations que j&rsquo;ai t
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/monte_carlo_tree_p1/">
+    <a href="/post/monte_carlo_tree_p1/">
         <h2 class="post-title">Exploration de possibilités - Partie 1</h2>
         
         <h3 class="post-subtitle">
             Faire des IA pour les jeux de plateau
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -327,31 +472,55 @@ Dans cette deuxième partie, je vais montrer les améliorations que j&rsquo;ai t
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le avril 22, 2021
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;2748&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le avril 22, 2021
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;2748&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/monte_carlo_tree_p1/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p><em><strong>Partie 1: Blabla et implémentation</strong></em></p>
+        
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p><em><strong>Partie 1: Blabla et implémentation</strong></em></p>
 <p>Je suis nul aux échecs, aux dames, me fait rouler dessus au Puissance 4, bref les jeux de société ne sont pas mon fort. Par contre, je me débrouille pas mal en programmation.</p>
-        <a href="https://BaptisteHudyma.github.io/post/monte_carlo_tree_p1/" class="post-read-more">[Lire]</a>
-        
+            <a href="/post/monte_carlo_tree_p1/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/cpp/">Cpp</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/ia/">IA</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/cpp/">CPP</a>&nbsp;
+        
+        <a href="/tags/ia/">IA</a>&nbsp;
+        
         
     </div>
     
@@ -360,10 +529,8 @@ Dans cette deuxième partie, je vais montrer les améliorations que j&rsquo;ai t
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/depth_map_segmentation/">
+    <a href="/post/depth_map_segmentation/">
         <h2 class="post-title">Segmentation de depth map</h2>
-        
-        
         
     </a>
 
@@ -373,30 +540,62 @@ Dans cette deuxième partie, je vais montrer les améliorations que j&rsquo;ai t
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le février 15, 2021
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1264&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le février 15, 2021
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1264&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/depth_map_segmentation/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p>Dans ce post, j&rsquo;implémente un système de segmentation de depth map en temps réel, basé sur l&rsquo;analyse d&rsquo;une normal map.</p>
-        <a href="https://BaptisteHudyma.github.io/post/depth_map_segmentation/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p>Dans ce post, j&rsquo;implémente un système de segmentation de depth map en temps réel, basé sur l&rsquo;analyse d&rsquo;une normal map.</p>
+            <a href="/post/depth_map_segmentation/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/computer-vision/">Computer vision</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/cpp/">Cpp</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/opencv/">OpenCV</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/depth-map/">Depth Map</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/rgb-d/">RGB-D</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/paper/">Paper</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/computer-vision/">Computer vision</a>&nbsp;
+        
+        <a href="/tags/cpp/">CPP</a>&nbsp;
+        
+        <a href="/tags/opencv/">OpenCV</a>&nbsp;
+        
+        <a href="/tags/depth-map/">Depth Map</a>&nbsp;
+        
+        <a href="/tags/rgb-d/">RGB-D</a>&nbsp;
+        
+        <a href="/tags/paper/">Paper</a>&nbsp;
+        
         
     </div>
     
@@ -405,15 +604,13 @@ Dans cette deuxième partie, je vais montrer les améliorations que j&rsquo;ai t
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/monocular_depth_map/">
+    <a href="/post/monocular_depth_map/">
         <h2 class="post-title">Monocular Depth Map</h2>
         
         <h3 class="post-subtitle">
             Construire une depth map avec un flux d&#39;image monoculaire
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -422,31 +619,59 @@ Dans cette deuxième partie, je vais montrer les améliorations que j&rsquo;ai t
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le janvier 24, 2021
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1561&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le janvier 24, 2021
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1561&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/monocular_depth_map/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p>Utiliser un flux vidéo issu d&rsquo;une seule caméra pour estimer la profondeur des objets dans l&rsquo;image.
+        
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p>Utiliser un flux vidéo issu d&rsquo;une seule caméra pour estimer la profondeur des objets dans l&rsquo;image.
 Un petit plongeon dans le monde de la géométrie épipolaire et de l&rsquo;analyse des points d&rsquo;intérêts.</p>
-        <a href="https://BaptisteHudyma.github.io/post/monocular_depth_map/" class="post-read-more">[Lire]</a>
-        
+            <a href="/post/monocular_depth_map/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/computer-vision/">Computer vision</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/cpp/">Cpp</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/opencv/">OpenCV</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/depth-map/">Depth Map</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/computer-vision/">Computer vision</a>&nbsp;
+        
+        <a href="/tags/cpp/">CPP</a>&nbsp;
+        
+        <a href="/tags/opencv/">OpenCV</a>&nbsp;
+        
+        <a href="/tags/depth-map/">Depth Map</a>&nbsp;
+        
         
     </div>
     
@@ -455,15 +680,13 @@ Un petit plongeon dans le monde de la géométrie épipolaire et de l&rsquo;anal
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/de_cape_et_d_opes/">
+    <a href="/post/de_cape_et_d_opes/">
         <h2 class="post-title">De CAPE et d&#39;Opés</h2>
         
         <h3 class="post-subtitle">
             Corriger et optimiser le code d&#39;un papier
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -472,32 +695,60 @@ Un petit plongeon dans le monde de la géométrie épipolaire et de l&rsquo;anal
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le janvier 11, 2021
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1202&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le janvier 11, 2021
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1202&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/de_cape_et_d_opes/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p><a href="https://arxiv.org/abs/1803.02380">CAPE (Cylinder And Plane Extraction)</a> est une méthode extrêmement efficace d&rsquo;extraction de plans et cylindres dans des images RGB-D, basée sur une méthode AHC.
+        
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p><a href="https://arxiv.org/abs/1803.02380">CAPE (Cylinder And Plane Extraction)</a> est une méthode extrêmement efficace d&rsquo;extraction de plans et cylindres dans des images RGB-D, basée sur une méthode AHC.
 Malgré l&rsquo;efficacité de cette méthode, l&rsquo;implémentation C++ du papier présente de nombreux défauts.</p>
 <p>Dans ce post, je vais expliquer comment j&rsquo;ai réparé la plupart de ces problèmes.</p>
-        <a href="https://BaptisteHudyma.github.io/post/de_cape_et_d_opes/" class="post-read-more">[Lire]</a>
-        
+            <a href="/post/de_cape_et_d_opes/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/cpp/">Cpp</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/rgb-d/">RGB-D</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/optimisation/">Optimisation</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/paper/">Paper</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/cpp/">CPP</a>&nbsp;
+        
+        <a href="/tags/rgb-d/">RGB-D</a>&nbsp;
+        
+        <a href="/tags/optimisation/">Optimisation</a>&nbsp;
+        
+        <a href="/tags/paper/">Paper</a>&nbsp;
+        
         
     </div>
     
@@ -506,15 +757,13 @@ Malgré l&rsquo;efficacité de cette méthode, l&rsquo;implémentation C++ du pa
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/ppc_slam/">
+    <a href="/post/ppc_slam/">
         <h2 class="post-title">PPC SLAM</h2>
         
         <h3 class="post-subtitle">
             Un SLAM basique utilisant la programmation par contrainte
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -523,30 +772,58 @@ Malgré l&rsquo;efficacité de cette méthode, l&rsquo;implémentation C++ du pa
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le décembre 28, 2020
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;696&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le décembre 28, 2020
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;696&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/ppc_slam/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p>Localiser un robot mobile dans un environnement virtuel grâce a la programmation par contraintes.</p>
-        <a href="https://BaptisteHudyma.github.io/post/ppc_slam/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p>Localiser un robot mobile dans un environnement virtuel grâce a la programmation par contraintes.</p>
+            <a href="/post/ppc_slam/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/ppc/">PPC</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/slam/">SLAM</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/robotics/">Robotics</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/cpp/">Cpp</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/ppc/">PPC</a>&nbsp;
+        
+        <a href="/tags/slam/">SLAM</a>&nbsp;
+        
+        <a href="/tags/robotics/">Robotics</a>&nbsp;
+        
+        <a href="/tags/cpp/">CPP</a>&nbsp;
+        
         
     </div>
     
@@ -555,15 +832,13 @@ Malgré l&rsquo;efficacité de cette méthode, l&rsquo;implémentation C++ du pa
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/ppc_intro/">
+    <a href="/post/ppc_intro/">
         <h2 class="post-title">Programmation par Contraintes</h2>
         
         <h3 class="post-subtitle">
             Résoudre des problèmes complexe avec la PPC
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -572,33 +847,61 @@ Malgré l&rsquo;efficacité de cette méthode, l&rsquo;implémentation C++ du pa
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le novembre 26, 2020
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;837&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le novembre 26, 2020
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;837&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/ppc_intro/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p>Qu&rsquo;est-ce que la programmation par contraintes ?
+        
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p>Qu&rsquo;est-ce que la programmation par contraintes ?
 Quels en sont les avantages et les limites ?
 Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
 <p>Une de ces réponses est <em><strong>oui</strong></em>.</p>
-        <a href="https://BaptisteHudyma.github.io/post/ppc_intro/" class="post-read-more">[Lire]</a>
-        
+            <a href="/post/ppc_intro/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/ppc/">PPC</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/sudoku/">Sudoku</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/python/">Python</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/opencv/">OpenCV</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/ppc/">PPC</a>&nbsp;
+        
+        <a href="/tags/sudoku/">Sudoku</a>&nbsp;
+        
+        <a href="/tags/python/">Python</a>&nbsp;
+        
+        <a href="/tags/opencv/">OpenCV</a>&nbsp;
+        
         
     </div>
     
@@ -607,10 +910,8 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/galaxy_generation/">
+    <a href="/post/galaxy_generation/">
         <h2 class="post-title">Génération de galaxies</h2>
-        
-        
         
     </a>
 
@@ -620,30 +921,54 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le juin 15, 2020
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1063&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le juin 15, 2020
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1063&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/galaxy_generation/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p>Après m&rsquo;être attaqué a la génération procédurale de systèmes planétaires, j&rsquo;ai décidé de monter un peu dans l&rsquo;échelle de l&rsquo;univers en tentant ma chance sur les galaxies.</p>
-        <a href="https://BaptisteHudyma.github.io/post/galaxy_generation/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p>Après m&rsquo;être attaqué a la génération procédurale de systèmes planétaires, j&rsquo;ai décidé de monter un peu dans l&rsquo;échelle de l&rsquo;univers en tentant ma chance sur les galaxies.</p>
+            <a href="/post/galaxy_generation/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/procedural-generation/">Procedural generation</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/octree/">Octree</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/procedural-generation/">Procedural generation</a>&nbsp;
+        
+        <a href="/tags/octree/">Octree</a>&nbsp;
+        
         
     </div>
     
@@ -652,15 +977,13 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/plant_touch_sensor/">
+    <a href="/post/plant_touch_sensor/">
         <h2 class="post-title">Plante tactile</h2>
         
         <h3 class="post-subtitle">
             Utiliser un microcontrôleur comme interface capacitive
         </h3>
         
-        
-        
     </a>
 
     <p class="post-meta">
@@ -669,30 +992,56 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le décembre 13, 2019
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;1120&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le décembre 13, 2019
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;1120&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/plant_touch_sensor/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p>Un petit projet d&rsquo;une après-midi pour implémenter une interface tactile à l&rsquo;aide d&rsquo;un microcontrôleur.</p>
-        <a href="https://BaptisteHudyma.github.io/post/plant_touch_sensor/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p>Un petit projet d&rsquo;une après-midi pour implémenter une interface tactile à l&rsquo;aide d&rsquo;un microcontrôleur.</p>
+            <a href="/post/plant_touch_sensor/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/arduino/">Arduino</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/one-day-build/">One Day Build</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/arduino/">Arduino</a>&nbsp;
+        
+        <a href="/tags/electronic/">Electronic</a>&nbsp;
+        
+        <a href="/tags/one-day-build/">One Day Build</a>&nbsp;
+        
         
     </div>
     
@@ -701,14 +1050,12 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
 
           
             <article class="post-preview">
-    <a href="https://BaptisteHudyma.github.io/post/harpe_laser/">
+    <a href="/post/harpe_laser/">
         <h2 class="post-title">Harpe laser</h2>
         
         <h3 class="post-subtitle">
             Peut on vraiment appeler ça une harpe ?
         </h3>
-        
-        
         
     </a>
 
@@ -718,30 +1065,56 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le décembre 20, 2018
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;754&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le décembre 20, 2018
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;754&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/harpe_laser/" lang="en">en</a>
 </span>
 
     </p>
-    <div class="post-entry">
+    <div class="post-entry-container">
         
-        <p>Que faire avec 12 lasers, une carte Arduino, 4 planches et une après-midi ?</p>
-        <a href="https://BaptisteHudyma.github.io/post/harpe_laser/" class="post-read-more">[Lire]</a>
         
+        
+        <div class="post-entry">
+            
+            
+            
+            
+            
+            
+            <p>Que faire avec 12 lasers, une carte Arduino, 4 planches et une après-midi ?</p>
+            <a href="/post/harpe_laser/" class="post-read-more">[Lire]</a>
+            
+        </div>
     </div>
 
     
     <div class="blog-tags">
         
         
-        <span class="blog-tags-label">Tags: </span>
-        <a href="https://BaptisteHudyma.github.io/tags/one-day-build/">One Day Build</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/arduino/">Arduino</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;
+        <span class="blog-tags-label">Étiquettes : </span>
+        
+        <a href="/tags/one-day-build/">One Day Build</a>&nbsp;
+        
+        <a href="/tags/arduino/">Arduino</a>&nbsp;
+        
+        <a href="/tags/electronic/">Electronic</a>&nbsp;
+        
         
     </div>
     
@@ -754,7 +1127,7 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
   <ul class="post-pager">
     
       <li class="pager-prev">
-        <a href="/post/page/1">&larr; Nouveaux posts</a>
+        <a href="/post/">&larr; Nouveaux posts</a>
       </li>
     
     
@@ -763,18 +1136,16 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
 
       </div>
     </div>
-    <div class="toc-wrapper" id="toc-wrapper" data-toc-mode="posts">
-  <div class="toc-panel" id="toc-panel" role="dialog" aria-label="Table of contents">
-    <div class="toc-header">
-      <span class="toc-title">Posts</span>
-      <button class="toc-close" id="toc-close" aria-label="Close table of contents">&times;</button>
-    </div>
-    <nav class="toc-body"><ul class="toc-post-list"><li><a href="https://BaptisteHudyma.github.io/post/monte_carlo_tree_p2/">Exploration de possibilités - Partie 2</a></li><li><a href="https://BaptisteHudyma.github.io/post/monte_carlo_tree_p1/">Exploration de possibilités - Partie 1</a></li><li><a href="https://BaptisteHudyma.github.io/post/depth_map_segmentation/">Segmentation de depth map</a></li><li><a href="https://BaptisteHudyma.github.io/post/monocular_depth_map/">Monocular Depth Map</a></li><li><a href="https://BaptisteHudyma.github.io/post/de_cape_et_d_opes/">De CAPE et d&#39;Opés</a></li><li><a href="https://BaptisteHudyma.github.io/post/ppc_slam/">PPC SLAM</a></li><li><a href="https://BaptisteHudyma.github.io/post/ppc_intro/">Programmation par Contraintes</a></li><li><a href="https://BaptisteHudyma.github.io/post/galaxy_generation/">Génération de galaxies</a></li><li><a href="https://BaptisteHudyma.github.io/post/plant_touch_sensor/">Plante tactile</a></li><li><a href="https://BaptisteHudyma.github.io/post/harpe_laser/">Harpe laser</a></li></ul></nav>
-  </div>
-  <div class="toc-backdrop" id="toc-backdrop"></div>
-</div>
   </div>
 
+    
+    <div class="offcanvas offcanvas-start toc-panel" id="toc-panel" tabindex="-1" aria-labelledby="toc-title" data-toc-mode="posts">
+  <div class="offcanvas-header">
+    <span class="offcanvas-title toc-title" id="toc-title">Articles</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer la table des matières"></button>
+  </div>
+  <nav class="offcanvas-body toc-body"><ul class="toc-post-list"><li><a href="/post/lamp-da_2_p7/">Lampda - Partie 7</a></li><li><a href="/post/lamp-da_2_p6/">Lampda - Partie 6</a></li><li><a href="/post/lamp-da_2_p5/">Lampda - Partie 5</a></li><li><a href="/post/lamp-da_2_p4/">Lampda - Partie 4</a></li><li><a href="/post/lamp-da_2_p3/">Lampda - Partie 3</a></li><li><a href="/post/lamp-da_2_p2/">Lampda - Partie 2</a></li><li><a href="/post/lamp-da_2_p1/">Lampda - Partie 1</a></li><li><a href="/post/lamp-da/">Construction d&#39;une lanterne compacte</a></li><li><a href="/post/slam_2/">SLAM - Parti 2</a></li><li><a href="/post/slam_1/">SLAM - Parti 1</a></li><li><a href="/post/monte_carlo_tree_p2/">Exploration de possibilités - Partie 2</a></li><li><a href="/post/monte_carlo_tree_p1/">Exploration de possibilités - Partie 1</a></li><li><a href="/post/depth_map_segmentation/">Segmentation de depth map</a></li><li><a href="/post/monocular_depth_map/">Monocular Depth Map</a></li><li><a href="/post/de_cape_et_d_opes/">De CAPE et d&#39;Opés</a></li><li><a href="/post/ppc_slam/">PPC SLAM</a></li><li><a href="/post/ppc_intro/">Programmation par Contraintes</a></li><li><a href="/post/galaxy_generation/">Génération de galaxies</a></li><li><a href="/post/plant_touch_sensor/">Plante tactile</a></li><li><a href="/post/harpe_laser/">Harpe laser</a></li></ul></nav>
+</div>
     
       
 <footer>
@@ -784,9 +1155,7 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
       <div class="col-md-10 offset-md-1">
         <ul class="list-inline text-center footer-links">
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fas fa-envelope fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -795,9 +1164,7 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
               </li>
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-github fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -805,9 +1172,7 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
                 </a>
               </li>
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-gitlab fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -820,15 +1185,14 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
           
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://linkedin.com/in/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://linkedin.com/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-linkedin fa-stack-1x fa-inverse" aria-hidden="true"></i>
                   </span>
                 </a>
               </li>
+          
           
           
           
@@ -891,12 +1255,12 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
             &nbsp;&bull;&nbsp;
           
           
-            <a href="https://BaptisteHudyma.github.io/">Hu B</a>
+            <a href="/">Hu B</a>
           
         </p>
         
         <p class="credits theme-by text-muted">
-          Carbure avec <a href="https://gohugo.io">Hugo v0.165.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          Carbure avec <a href="https://gohugo.io">Hugo v0.170.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>
@@ -908,14 +1272,17 @@ Peut-on faire en une heure un algorithme qui résout les Sudoku ?</p>
 
       
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.min.js" crossorigin="anonymous"></script>
-<script src="https://code.jquery.com/jquery-4.0.0.slim.min.js" integrity="sha384-tcspKDb5tWvyRCOWzevlAeQgHeEzYdUHJpcgnIhcP9w4CnfD7DLAcS+k9QzLbRJO" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
-<script src="/js/main.js"></script><script src="/js/toc.js"></script><script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script><script> hljs.highlightAll(); </script>
-<script> $(document).ready(function() {$("pre.chroma").css("padding","0");}); </script><script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6+U+Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script><script src="/js/load-photoswipe.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM&#43;D2scQbITxI" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script>
+<script> hljs.highlightAll(); </script>
+<script> document.querySelectorAll('pre.chroma').forEach(function (pre) { pre.style.padding = '0'; }); </script>
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6&#43;U&#43;Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script>
+
+<script src="/js/beautifulhugo-10976a71.min.103b7c957d9cbbee7fe2d76ce5fe36fbecfa66e9815897ee0fa6d2660f883964.js" integrity="sha256-EDt8lX2cu&#43;5/4tds5f42&#43;&#43;z6ZumBWJfuD6bSZg&#43;IOWQ=" crossorigin="anonymous"></script>
 
 
 

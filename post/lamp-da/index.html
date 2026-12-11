@@ -1,138 +1,131 @@
 
 
+
 <!DOCTYPE html>
-<html lang="fr" itemscope itemtype="http://schema.org/WebPage">
+<html lang="fr" itemscope itemtype="https://schema.org/WebPage">
   <head><script>
       (function() {
         var saved = localStorage.getItem('theme');
-        var dark = false;
         if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
         } else if (saved === 'light') {
           document.documentElement.setAttribute('data-theme', 'light');
         } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
           document.documentElement.setAttribute('data-theme', 'dark');
-          dark = true;
-        }
-        var hljsDark = document.getElementById('hljs-dark');
-        if (hljsDark) {
-          hljsDark.disabled = !dark;
         }
       })();
     </script>
 
   <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
  
 
 
+  
   <title>Construction d&#39;une lanterne compacte - Hu B</title>
 
   <meta name="description" content="Le tuto Lamp-da">
-  <meta name="author" content="Baptiste Hudyma"/><script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#website",
-  "@type": "WebSite",
-  "name": "HUB Logs",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/#organization",
-  "@type": "Organization",
-  "name": "Baptiste Hudyma",
-  "url": "https://BaptisteHudyma.github.io/"
-}
-</script>
+  <meta name="author" content="Baptiste Hudyma"/>
+
+
+
+
+
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/lamp-da/",
-  "@type": "WebPage",
-  "breadcrumb": {
-    "@id": "https://BaptisteHudyma.github.io/post/lamp-da/#breadcrumb"
-  },
-  "name": "Construction d'une lanterne compacte",
-  "url": "https://BaptisteHudyma.github.io/post/lamp-da/"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/lamp-da/#breadcrumb",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/",
-      "name": "Home",
-      "position": 1
+      "@id": "https://BaptisteHudyma.github.io/#website",
+      "@type": "WebSite",
+      "name": "HUB Logs",
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/post/",
-      "name": "Posts",
-      "position": 2
+      "@id": "https://BaptisteHudyma.github.io/#organization",
+      "@type": "Organization",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
     },
     {
-      "@type": "ListItem",
-      "item": "https://BaptisteHudyma.github.io/post/lamp-da/",
+      "@id": "https://BaptisteHudyma.github.io/post/lamp-da/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/",
+          "name": "Accueil",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/post/",
+          "name": "Posts",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://BaptisteHudyma.github.io/post/lamp-da/",
+          "name": "Construction d'une lanterne compacte",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/post/lamp-da/#webpage",
+      "@type": "WebPage",
+      "breadcrumb": {
+        "@id": "https://BaptisteHudyma.github.io/post/lamp-da/#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://BaptisteHudyma.github.io/#website"
+      },
       "name": "Construction d'une lanterne compacte",
-      "position": 3
+      "url": "https://BaptisteHudyma.github.io/post/lamp-da/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma",
+      "@type": "Person",
+      "name": "Baptiste Hudyma",
+      "url": "https://BaptisteHudyma.github.io/"
+    },
+    {
+      "@id": "https://BaptisteHudyma.github.io/post/lamp-da/#article",
+      "@type": "Article",
+      "author": [
+        {
+          "@id": "https://BaptisteHudyma.github.io/#author-baptiste-hudyma"
+        }
+      ],
+      "dateCreated": "2023-11-22T00:00:00+00:00",
+      "dateModified": "2023-11-22T00:00:00+00:00",
+      "datePublished": "2023-11-22T00:00:00+00:00",
+      "description": "Tuto construction d’une lanterne compacte et solide.\n",
+      "headline": "Construction d'une lanterne compacte",
+      "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
+      "inLanguage": "fr",
+      "keywords": [
+        "Electronic",
+        "Design",
+        "3D print"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://BaptisteHudyma.github.io/post/lamp-da/#webpage"
+      },
+      "publisher": {
+        "@id": "https://BaptisteHudyma.github.io/#organization"
+      },
+      "timeRequired": "PT18M",
+      "wordCount": 3664
     }
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://BaptisteHudyma.github.io/post/lamp-da/#article",
-  "@type": "Article",
-  "author": {
-    "@id": "https://BaptisteHudyma.github.io/#author",
-    "@type": "Person",
-    "name": "Baptiste Hudyma",
-    "url": "https://BaptisteHudyma.github.io/"
-  },
-  "dateCreated": "2023-11-22T00:00:00+00:00",
-  "dateModified": "2023-11-22T00:00:00+00:00",
-  "datePublished": "2023-11-22T00:00:00+00:00",
-  "description": "Tuto construction d’une lanterne compacte et solide.\n",
-  "headline": "Construction d'une lanterne compacte",
-  "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-  "inLanguage": "fr",
-  "isPartOf": {
-    "@id": "https://BaptisteHudyma.github.io/post/lamp-da/"
-  },
-  "keywords": [
-    "Electronic",
-    "Design",
-    "3D print"
-  ],
-  "mainEntityOfPage": {
-    "@id": "https://BaptisteHudyma.github.io/post/lamp-da/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "logo": {
-      "@type": "ImageObject",
-      "height": 60,
-      "url": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
-      "width": 60
-    },
-    "name": "HUB Logs"
-  },
-  "timeRequired": "PT18M",
-  "wordCount": 3664
-}
-</script>
-
-
 <meta property="og:url" content="https://BaptisteHudyma.github.io/post/lamp-da/">
 	<meta property="og:site_name" content="HUB Logs">
 	<meta property="og:title" content="Construction d&#39;une lanterne compacte">
@@ -152,25 +145,18 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link href='/img/favicon.ico' rel='icon' type='image/x-icon'/>
-<meta name="generator" content="Hugo 0.165.0">
-<link rel="alternate" href="https://BaptisteHudyma.github.io/index.xml" type="application/rss+xml" title="HUB Logs">
+<meta name="generator" content="Hugo 0.170.0">
+<link rel="alternate" href="/index.xml" type="application/rss+xml" title="HUB Logs">
 
 
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/brands.css" integrity="sha384-+PvcAGLOWIanfjuRoscHUyZB100N7wP779T8D3ao0FniyFFKMw9MIJpgtJO3+pdF" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/fontawesome.css" integrity="sha384-mj4mLShEAyWi4Bui9LmFkAjPYWof6WrG8DfS8ebHhjm4/MClMqMMHpQzehNk5HeM" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/regular.css" integrity="sha384-eS8Ja07iO8AOH11Hzegc5aZyN8CpY+oFwClH6MIlOKUOA3J4Oqjt8Xia9VUSU0GB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/solid.css" integrity="sha384-LpGibDKKReBRP3epUOaN9WBgkrQ1pJIvrrTugkYxVQgDvYuMCRaXk6YkrZ/h3aWk" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg.css" integrity="sha384-V18zH+yIEosaHAByV0h4dqHHMPzBxZ7CYz9GQ1YsLTE9QIkEme0jAw9Qir7aIFT+" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/svg-with-js.css" integrity="sha384-K25UPiwKhSAcEPQskU+UjXpz4iScCTNX5tcEpAGp1hQFNkOoIIwZiV69SfEfaRjK" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-font-face.css" integrity="sha384-YFnAdl87B7pW+Vhp7w9pvA8ZdBL8DQni4/++wrZ0f7o/Sc0pyThczmxZk9xLyc0Z" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v4-shims.css" integrity="sha384-FnTDI00psVcN3KkfAip/6yRCeN17N3R7HZoAj+2+nttp8n1/vHfYUWvlscoUUhGJ" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/v5-font-face.css" integrity="sha384-FUMXkSpZU/e6Ua2owr0Mktp/gtxxiK1OgCS1vDr8Lsz+gbyDFMSiKeHBRa07EjDn" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.2.0/css/all.css" integrity="sha384-EXatlQyrOJgDaM9/a74ArMzy7/2bTMSrZj8ID1IPeVmc3GncfCugefCFWSLj8JL/" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8&#43;LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['$', '$']],
-        displayMath: [['$$', '$$']],
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
         processEscapes: true,
         processEnvironments: true
       },
@@ -179,45 +165,61 @@
       }
     };
   </script>
-
-  <link rel="stylesheet" href="/css/main.css" />
-  <link rel="stylesheet" href="/css/print.css" media="print" /><link rel="stylesheet" href="/css/dark.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM+G04821K1qZao/4QLJbet1pP4tcF+fdXq/9CdqAbWRl/L" crossorigin="anonymous"><link id="hljs-dark" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous"><link rel="stylesheet" href="/css/codeblock.css" /><link rel="stylesheet" href="/css/toc.css" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei+Zx/1oA/0l8ysE" crossorigin="anonymous">
+  
+<link rel="stylesheet" href="/css/beautifulhugo-a80ae261.min.8b8c9bfa8197414c7b293a6c7b4590bd0789ef1f27797305e26c212ca6ce74a5.css" integrity="sha256-i4yb&#43;oGXQUx7KTpse0WQvQeJ7x8neXMF4mwhLKbOdKU=" crossorigin="anonymous" />
+  
+<link rel="stylesheet" media="print" href="/css/print.min.83743dcf7d202ffad5106c6402ada89d7aa3ca6b19c23d0752af00d50d91b42a.css" integrity="sha256-g3Q9z30gL/rVEGxkAq2onXqjymsZwj0HUq8A1Q2RtCo=" crossorigin="anonymous" />
+  
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" />
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github.min.css" integrity="sha384-eFTL69TLRZTkNfYZOLM&#43;G04821K1qZao/4QLJbet1pP4tcF&#43;fdXq/9CdqAbWRl/L" crossorigin="anonymous">
+  
+<link rel="stylesheet" id="hljs-dark" media="(prefers-color-scheme: dark)" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous">
+  <script>
+    
+    (function() {
+      var saved = localStorage.getItem('theme');
+      var hljsDark = document.getElementById('hljs-dark');
+      if (hljsDark && (saved === 'dark' || saved === 'light')) {
+        hljsDark.media = (saved === 'dark') ? 'all' : 'not all';
+      }
+    })();
+  </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei&#43;Zx/1oA/0l8ysE" crossorigin="anonymous">
 
   </head>
   <body>
     <nav class="navbar navbar-expand-md navbar-light navbar-custom fixed-top">
   <div class="container-fluid">
-    <a class="navbar-brand" href="https://BaptisteHudyma.github.io/">Hu B</a>
+    
+    <a class="navbar-brand" href="/">Hu B</a>
     <div class="d-flex align-items-center">
       
       
       
-      
-      
-      
-      <button class="theme-toggle" id="toc-toggle" aria-label="Table of contents" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table of contents">
+      <button class="theme-toggle" id="toc-toggle" aria-controls="toc-panel" aria-expanded="false" aria-label="Table des matières" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Table des matières">
         <span class="fas fa-list"></span>
       </button>
       
       
       
       <button class="theme-toggle" id="theme-toggle" aria-label="Thème" data-bs-toggle="tooltip" data-bs-placement="bottom" data-tooltip-auto="Auto (suit le système)" data-tooltip-light="Mode clair" data-tooltip-dark="Mode sombre" title="Auto (suit le système)">
-        <span class="fas fa-adjust" id="theme-icon-auto"></span>
+        <span class="fas fa-circle-half-stroke" id="theme-icon-auto"></span>
         <span class="fas fa-sun" id="theme-icon-light" style="display: none;"></span>
         <span class="fas fa-moon" id="theme-icon-dark" style="display: none;"></span>
       </button>
       
       
       <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Activer la navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+  <span class="navbar-toggler-icon"></span>
+</button>
+
     </div>
 
     <div class="collapse navbar-collapse" id="main-navbar">
       <ul class="navbar-nav ms-auto">
         
-          
           
           
             <li class="nav-item" >
@@ -227,13 +229,11 @@
         
           
           
-          
             <li class="nav-item" >
               <a class="nav-link" title="Tags" href="/tags">Tags</a>
             </li>
           
         
-          
           
           
             <li class="nav-item" >
@@ -249,7 +249,7 @@
             
               
                 <li class="nav-item" >
-                  <a class="nav-link" href="https://BaptisteHudyma.github.io/en/post/lamp-da/">en</a>
+                  <a class="nav-link" href="https://BaptisteHudyma.github.io/en/post/lamp-da/"><span class="fas fa-globe" aria-hidden="true"></span> English</a>
                 </li>
               
             
@@ -267,7 +267,7 @@
       
         <div class="avatar-container">
           <div class="avatar-img-border">
-            <a title="HUB Logs" href="https://BaptisteHudyma.github.io/">
+            <a title="HUB Logs" href="/">
               <img class="avatar-img" src="/img/github_profile.jpg" alt="HUB Logs" />
              
             </a>
@@ -302,9 +302,7 @@
           <div class="col-md-10 offset-md-1">
             <div class="post-heading">
               
-              
-                <h1>Construction d&#39;une lanterne compacte</h1>
-              
+              <h1>Construction d&#39;une lanterne compacte</h1>
               
               
               
@@ -320,11 +318,21 @@
   
   
   
-  <i class="fas fa-calendar"></i>&nbsp;Publié le novembre 22, 2023
+     
   
   
   
-    &nbsp;|&nbsp;<i class="fas fa-book"></i>&nbsp;3664&nbsp;mots
+    <i class="fas fa-calendar"></i>&nbsp;Publié le novembre 22, 2023
+    
+    
+  
+  
+  
+    
+      &nbsp;|&nbsp;
+    
+    <i class="fas fa-book"></i>&nbsp;3664&nbsp;mots
+    
   
   
   &nbsp;&bull;&nbsp;Traductions : <a href="https://BaptisteHudyma.github.io/en/post/lamp-da/" lang="en">en</a>
@@ -349,10 +357,14 @@
         <article role="main" class="blog-post">
           
 
+
           
 
+          
+          
           <p>Tuto construction d&rsquo;une lanterne compacte et solide.</p>
-<p><img src="/static/lamp_da/lampe_demo.jpg" alt="Image: Lampe en utilisation"></p>
+<p><img src="/static/lamp_da/lampe_demo.jpg" alt="Image: Lampe en utilisation" loading="lazy">
+</p>
 <details class="details-shortcode"><summary>D&rsquo;où ça vient cette idée (cliquer pour étendre)</summary>
 <p>
 <p>Il y a quelques années, alors que je parcourais des couloirs obscurs, équipé de ma frontale Décathlon à 10 euros, j&rsquo;ai croisé un gars sympa avec une grosse lanterne couleur bougie.
@@ -369,7 +381,8 @@ La V0 est le résultat de 6 ou 7 itérations de construction, ou diverses améli
 </details>
 
 <h1 id="liste-des-composants-bom">Liste des composants (BOM):</h1>
-<p><img src="/static/lamp_da/materiel.jpg" alt="Image: matériel"></p>
+<p><img src="/static/lamp_da/materiel.jpg" alt="Image: matériel" loading="lazy">
+</p>
 <h2 id="électronique">Électronique</h2>
 <ul>
 <li>bande de LED 12v, couleur 2800k: 2 mètres. Type COB pour un rendu unique et agréable à l&rsquo;œil.</li>
@@ -466,7 +479,8 @@ J&rsquo;utilise un module chargeur 5V 4A, la sortie (si on ne considère aucunes
 <p>Imprimante 3D: pour les capuchons. 3 pièces à imprimer.</p>
 </li>
 </ul>
-<p><img src="/static/lamp_da/capuchons.jpg" alt="“Image: capuchons à imprimer”">
+<p><img src="/static/lamp_da/capuchons.jpg" alt="“Image: capuchons à imprimer”" loading="lazy">
+
 À gauche, le guide de batteries, au centre le capuchon logo, à droite le capuchon du dessus.</p>
 <p><a href="/static/files/lampda_prints.zip">&ldquo;Print files (stl)&rdquo;</a></p>
 <h1 id="structure-de-la-lampe">Structure de la lampe</h1>
@@ -475,24 +489,29 @@ On va ensuite percer un trou à 2mm d&rsquo;un des bords : ça sera le côté ba
 Insérer le clou dans le trou et utiliser un marteau pour l&rsquo;enfoncer à travers le tube, utilisez un guide pour passer le long du diamètre du tube.</p>
 <p>Une fois le clou placé, on va enrouler la LED autour du tube, en commençant par le côté avec le clou. Il nous servira de repère pour l&rsquo;enroulement.
 Une fois arrivé en haut, couper la bande au niveau des connecteurs en cuivre.
-<img src="/static/lamp_da/enroulement_led.jpg" alt="Image: enroulement des leds"></p>
+<img src="/static/lamp_da/enroulement_led.jpg" alt="Image: enroulement des leds" loading="lazy">
+</p>
 <p>Percez 2 trous au niveau de la fin des LEDs (haut de la lampe), et y passer 2 fils électriques : ils serviront à l&rsquo;alimentation du ruban LED.
 En souder un sur le +12V, et un sur le -.
 On peut mettre un point de colle dans chaque trou (clou et fils des LEDs) pour étanchéifier tout ça.</p>
-<p><img src="/static/lamp_da/led_alignement.jpg" alt="Image: aligment des leds"></p>
+<p><img src="/static/lamp_da/led_alignement.jpg" alt="Image: aligment des leds" loading="lazy">
+</p>
 <p>Couper une section de 15 cm de gaine thermorétractable, et la passer autour du tube de notre lampe.
 En utilisant un sèche-cheveux, on peut chauffer assez cette gaine pour qu&rsquo;elle se rétracte autour du tube, jusqu&rsquo;à faire un genre de papillote.
 Couper l&rsquo;excédent le long du tube à l&rsquo;aide d&rsquo;un cutteur.</p>
-<p><img src="/static/lamp_da/led_et_thermo.jpg" alt="Image: lampe &#43; gaine thermo"></p>
+<p><img src="/static/lamp_da/led_et_thermo.jpg" alt="Image: lampe &#43; gaine thermo" loading="lazy">
+</p>
 <p>Une fois la gaine thermo en place, on peut installer la première pièce imprimée en 3d: le fond de batterie.
 Il faut le mettre au fond du tube, mais pas collé contre le clou : il doit rester 2mm entre la pièce et le clou. J&rsquo;utilise un guide imprimé en 3d pour contrôler la distance entre les deux.
 Collez le guide de batterie sur le tube avec de la super glue.</p>
-<p><img src="/static/lamp_da/cul_de_lampe.jpg" alt="Image: arrière de lampe nu"></p>
+<p><img src="/static/lamp_da/cul_de_lampe.jpg" alt="Image: arrière de lampe nu" loading="lazy">
+</p>
 <p>Utilisez le cul de lampe (imprimé en 3d) pour fixer le bout de corde au clou.
 Une fois le bout de corde installé, mettre généreusement de la colle entre le guide de batteries et le cul de lampe sans toucher la corde.
 Collez les deux parties ensemble en laissant appuyer le temps que ça sèche.</p>
 <p>Tube de lampe terminé !</p>
-<p><img src="/static/lamp_da/logo_sur_cul.jpg" alt="Image: Arrière de lampe avec corde">
+<p><img src="/static/lamp_da/logo_sur_cul.jpg" alt="Image: Arrière de lampe avec corde" loading="lazy">
+
 (Oui, elle a pas mal servi cette lampe)</p>
 <h1 id="capuchon-supérieur">Capuchon supérieur</h1>
 <p>Utilisez la pièce imprimée comme base.</p>
@@ -500,7 +519,8 @@ Collez les deux parties ensemble en laissant appuyer le temps que ça sèche.</p
 Je conseille de coller l&rsquo;arrière de l&rsquo;USB-C sur le plastique du capuchon.</p>
 <p>On va également coller la LED d&rsquo;indication de charge dans le capuchon.</p>
 <p>Il ne faut pas hésiter avec la colle, cette pièce est le point faible de la lampe.</p>
-<p><img src="/static/lamp_da/capuchon_top.jpg" alt="Image: Capuchon supérieur"></p>
+<p><img src="/static/lamp_da/capuchon_top.jpg" alt="Image: Capuchon supérieur" loading="lazy">
+</p>
 <h1 id="assemblage-des-batteries">Assemblage des batteries</h1>
 <p>Attention en manipulant des batteries Li-ion, elles sont sensibles à tout (chaleur, humidité, décharge profonde, surcharge, etc) et ont tendance à gonfler/exploser si on les manipule mal. <a href="https://www.nfpa.org/education-and-research/home-fire-safety/lithium-ion-batteries">Voir le site de la protection des risques des incendies</a>
 Allez, c&rsquo;est dit, bonne chance :</p>
@@ -508,14 +528,17 @@ Allez, c&rsquo;est dit, bonne chance :</p>
 <p>Les batteries Li-ion sont à 4.2V en tension maximum, et 2.9V en tension minimum.
 Si vos batteries sont en dehors de ces tensions, il y a un grooooooos problème, ne pas les utiliser.
 Entourer chaque batterie d&rsquo;isolant (le scotch est suffisant), et ajouter un cercle isolant sur le positif.</p>
-<p><img src="/static/lamp_da/batteries_isolees.jpg" alt="Image: batteries isolées"></p>
+<p><img src="/static/lamp_da/batteries_isolees.jpg" alt="Image: batteries isolées" loading="lazy">
+</p>
 <p>Commencer par charger les 3 batteries avec un chargeur adapté (chargeur Li-ion 18650).
 Souder les batteries en série en utilisant la configuration triangle suivante :</p>
-<p><img src="/static/lamp_da/batteries_serie_triangle.jpg" alt="Image: batteries en série"></p>
+<p><img src="/static/lamp_da/batteries_serie_triangle.jpg" alt="Image: batteries en série" loading="lazy">
+</p>
 <p>FAIRE TRÈS ATTENTION c&rsquo;est l&rsquo;étape vraiment dangereuse.
 Souder des fils au 0v, 4v, 8v et 12v, et les relier à l&rsquo;endroit correspondant sur le BMS. Vérifier 3 fois plutôt que risquer l&rsquo;explosion.
 Ne pas oublier de mettre de l&rsquo;isolant entre le BMS et les batteries !!!</p>
-<p><img src="/static/lamp_da/batteries_BMS.jpg" alt="Image: batteries &#43; BMS"></p>
+<p><img src="/static/lamp_da/batteries_BMS.jpg" alt="Image: batteries &#43; BMS" loading="lazy">
+</p>
 <p>Tester la sortie du BMS. Si c&rsquo;est &gt;12v c&rsquo;est OK.
 Si c&rsquo;est 0, revérifier les connexions une à une.
 Si les connexions sont OK, utilisez une alimentation 12v et touchez simultanément le 0 et le 12v de sortie du BMS avec respectivement le 0 et 12v de l&rsquo;alimentation pour activer le BMS.</p>
@@ -528,16 +551,19 @@ Un équilibreur utilisera la charge des batteries avec la plus forte tension pou
 <h3 id="branchement">Branchement</h3>
 <p>Reliez le 0v à b0, 4v à b1, 8v à b2, 12v à b3.
 Des lumières devraient s&rsquo;allumer sur l&rsquo;équilibreur pour indiquer que la fonction équilibrage est en cours.</p>
-<p><img src="/static/lamp_da/equilibreur.jpg" alt="Image: branchements de l’équilibreur"></p>
+<p><img src="/static/lamp_da/equilibreur.jpg" alt="Image: branchements de l’équilibreur" loading="lazy">
+</p>
 <p>Laissez reposer jusqu&rsquo;à ce que les LEDs soient éteintes (attention ça chauffe pendant le premier équilibrage). Normalement, si les batteries ont bien été chargées, il ne devrait pas y avoir d&rsquo;équilibrage à faire.</p>
 <p>J&rsquo;ai évidemment ajouté de l&rsquo;isolant entre le BMS et les fils, et j&rsquo;ai évité de croiser les fils au-dessus du BMS.
 En cas de chauffe importante, on préfère éviter que le plastique d&rsquo;un fil fonde et aille provoquer un court-circuit !</p>
 <p>Une fois l&rsquo;équilibreur installé, on peut scotcher la batterie pour éviter tout contact ne passant pas par le BMS.
 Il ne devrait rester que les deux fils GND et 12V en sortie.
-<img src="/static/lamp_da/batterie_finie.jpg" alt="Image: batterie assemblée"></p>
+<img src="/static/lamp_da/batterie_finie.jpg" alt="Image: batterie assemblée" loading="lazy">
+</p>
 <p>Et là, on repasse en zone sécurité, la batterie est convenablement protégée contre les surcharges, décharges profondes, courts-circuits, et autres mauvaises utilisations.</p>
 <h1 id="contrôleur-de-luminosité">Contrôleur de luminosité</h1>
-<p><img src="/static/lamp_da/pwm.jpg" alt="Image: choisir son controller">
+<p><img src="/static/lamp_da/pwm.jpg" alt="Image: choisir son controller" loading="lazy">
+
 Sur l&rsquo;image ci-dessus, les deux contrôleurs PWM que j&rsquo;ai testé.
 Celui de gauche est celui que j&rsquo;ai fini par utiliser sur toutes les lampes avec le chargeur présenté sur cette page, celui de droite est celui que j&rsquo;utilise avec les chargeurs fast charge.</p>
 <p>À gauche :</p>
@@ -569,7 +595,8 @@ La LED devrait être éteinte, puis luminosité devrait passer de 5 à 100% en t
 Une LED (bleue ?) devrait s&rsquo;allumer, elle indique que la charge est terminée.</p>
 <p>Dessouder les LEDs d&rsquo;indication déjà présente sur le chargeur et souder notre LED bicolore à la place, en suivant le code couleur de la photo.
 Si on utilise les tubes de 45mm, on va devoir couper les coins inférieurs de la carte (voir sur la photo, coté Bat et GND) pour que le chargeur rentre a plat dans le tube.</p>
-<p><img src="/static/lamp_da/chargeur_soud%C3%A9.jpg" alt="Image: Chargeur soudé"></p>
+<p><img src="/static/lamp_da/chargeur_soud%c3%a9.jpg" alt="Image: Chargeur soudé" loading="lazy">
+</p>
 <ul>
 <li>
 <p>Le fil blanc est le - du système, plus tard branché à la batterie et au contrôleur PWM. Il sert aussi de - à la LED bicouleur.</p>
@@ -592,16 +619,19 @@ Si on utilise les tubes de 45mm, on va devoir couper les coins inférieurs de la
 <p>Souder le GND du chargeur à la borne 0V du BMS, et le BAT au 12v du BMS.
 Brancher le chargeur et vérifiez que les batteries rechargent. La LED d&rsquo;indication sur le chargeur indique le bon fonctionnement de tout ça.</p>
 <p>Vu que les batteries sont déjà chargées, la charge s&rsquo;arrêtera au bout de quelques secondes.</p>
-<p><img src="/static/lamp_da/resultat_desassemble.jpg" alt="Image: Lampe prête a l’assemblage"></p>
+<p><img src="/static/lamp_da/resultat_desassemble.jpg" alt="Image: Lampe prête a l’assemblage" loading="lazy">
+</p>
 <p>Insérez la batterie dans le tube de lampe, et bien la caler dans le guide de batterie.
 Ça peut être difficile de l&rsquo;insérer dans le guide. S&rsquo;il y a blocage, je fais tourner le pack sur lui-même sans utiliser l&rsquo;outil qui puisse endommager la batterie.
 J&rsquo;ai déjà fait l&rsquo;erreur et le PVC ça brûle très bien.</p>
 <p>Une fois le pack calé, on peut presser le chargeur contre, et fermer le capuchon de lampe.
 Le capuchon a un sens d&rsquo;insertion : les fils du bandeau de LED doivent passer dans l&rsquo;encoche du capuchon sinon elle ne fermera pas.</p>
-<p><img src="/static/lamp_da/alignement_capuchon.jpg" alt="Image: sens d’insertion du capuchon supérieur"></p>
+<p><img src="/static/lamp_da/alignement_capuchon.jpg" alt="Image: sens d’insertion du capuchon supérieur" loading="lazy">
+</p>
 <p>Dans un premier temps, je ne le colle pas, et emmène la lampe faire 2 ou 3 balades + 2 ou 3 recharges pour être sûr que tout fonctionne comme prévu.
 Quand on est absolument certains que tout fonctionne, on peut coller le capuchon, en étalant de la colle tout autour du tube et en maintenant le capuchon le temps que ça sèche.</p>
-<p><img src="/static/lamp_da/resultat.jpg" alt="Image: Lampe finale !"></p>
+<p><img src="/static/lamp_da/resultat.jpg" alt="Image: Lampe finale !" loading="lazy">
+</p>
 <h1 id="personnaliser-son-logo">Personnaliser son logo</h1>
 <p>Créer un logo noir et blanc. pas trop compliqué (l&rsquo;impression 3d à une résolution limitée).
 Le noir sera la partie en profondeur.
@@ -610,7 +640,8 @@ Ouvrir le fichier lampv0_bottom_logo avec blender (file&gt;import&gt;stl (experi
 Ouvrir le logo svg dans la même fenêtre blender (file&gt;import&gt;scalable vector graphic (svg))</p>
 <p>Déplacer le logo à la surface de la pièce, ajustez l&rsquo;échelle et l&rsquo;orientation.
 Une fois le logo en place, clic droit dessus, convert to, mesh.</p>
-<p><img src="/static/lamp_da/logo_sur_surface.png" alt="Image: Logo sur surface"></p>
+<p><img src="/static/lamp_da/logo_sur_surface.png" alt="Image: Logo sur surface" loading="lazy">
+</p>
 <p>Modification : solidify, avec une taille de 10m.</p>
 <ul>
 <li>Si le svg est bien constitué, cette étape fonctionnera directement.</li>
@@ -654,12 +685,19 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
           
           
 
+          
 
         
         
           <div class="blog-tags">
-            <span>Tags: </span>
-            <a href="https://BaptisteHudyma.github.io/tags/electronic/">Electronic</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/design/">Design</a>&nbsp;<a href="https://BaptisteHudyma.github.io/tags/3d-print/">3D print</a>&nbsp;
+            <span>Étiquettes : </span>
+            
+              <a href="/tags/electronic/">Electronic</a>&nbsp;
+            
+              <a href="/tags/design/">Design</a>&nbsp;
+            
+              <a href="/tags/3d-print/">3D print</a>&nbsp;
+            
           </div>
         
 
@@ -668,12 +706,11 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
             <section id="social-share">
               <div class="footer-links">
                 
-
 <div class="share-box" role="region">
     <ul class="share" aria-label="Social sharing" role="list">
       
       <li role="listitem">
-        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da%2f&amp;text=Construction%20d%27une%20lanterne%20compacte&amp;via=" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
+        <a href="//twitter.com/share?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da%2f&amp;text=Construction%20d%27une%20lanterne%20compacte" target="_blank" rel="noopener noreferrer" title="Share on Twitter">
           <i class="fab fa-twitter" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Twitter</span>
         </a>
@@ -705,14 +742,6 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
 
       
       <li role="listitem">
-        <a href="//www.stumbleupon.com/submit?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da%2f&amp;title=Construction%20d%27une%20lanterne%20compacte" target="_blank" rel="noopener noreferrer" title="Share on StumbleUpon">
-          <i class="fab fa-stumbleupon" aria-hidden="true"></i>
-          <span class="visually-hidden">Share on StumbleUpon</span>
-        </a>
-      </li>
-
-      
-      <li role="listitem">
         <a href="//www.pinterest.com/pin/create/button/?url=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da%2f&amp;description=Construction%20d%27une%20lanterne%20compacte" target="_blank" rel="noopener noreferrer" title="Share on Pinterest">
           <i class="fab fa-pinterest" aria-hidden="true"></i>
           <span class="visually-hidden">Share on Pinterest</span>
@@ -722,13 +751,12 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
       
       <li role="listitem">
         <a href="mailto:?body=https%3a%2f%2fBaptisteHudyma.github.io%2fpost%2flamp-da%2f&amp;subject=Construction%20d%27une%20lanterne%20compacte" title="Share via email">
-          <i class="fab fa-at" aria-hidden="true"></i>
+          <i class="fas fa-at" aria-hidden="true"></i>
           <span class="visually-hidden">Share via email</span>
         </a>
       </li>
     </ul>
   </div>
-  
 
               </div>
             </section>
@@ -738,28 +766,13 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
             <h4 class="see-also">Suggestions de lecture :</h4>
             <div class="see-also-list">
               
-                <a href="/post/lamp-da_2_p7/" class="see-also-item">
-                  <span class="see-also-item-title">| Lampda - Partie 7</span>
+                <a href="/post/plant_touch_sensor/" class="see-also-item">
+                  <span class="see-also-item-title">| Plante tactile</span>
                   
                 </a>
               
-                <a href="/post/lamp-da_2_p6/" class="see-also-item">
-                  <span class="see-also-item-title">| Lampda - Partie 6</span>
-                  
-                </a>
-              
-                <a href="/post/lamp-da_2_p5/" class="see-also-item">
-                  <span class="see-also-item-title">| Lampda - Partie 5</span>
-                  
-                </a>
-              
-                <a href="/post/lamp-da_2_p4/" class="see-also-item">
-                  <span class="see-also-item-title">| Lampda - Partie 4</span>
-                  
-                </a>
-              
-                <a href="/post/lamp-da_2_p3/" class="see-also-item">
-                  <span class="see-also-item-title">| Lampda - Partie 3</span>
+                <a href="/post/harpe_laser/" class="see-also-item">
+                  <span class="see-also-item-title">| Harpe laser</span>
                   
                 </a>
               
@@ -770,19 +783,19 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
 
       
         
-          <a href="https://BaptisteHudyma.github.io/post/slam_2/" class="nav-side-arrow nav-side-prev" title="SLAM - Parti 2" aria-label="Post précédent: SLAM - Parti 2">
+          <a href="/post/slam_2/" class="nav-side-arrow nav-side-prev" title="SLAM - Parti 2" aria-label="Post précédent: SLAM - Parti 2">
             <i class="fas fa-chevron-left"></i>
           </a>
         
         
-          <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p1/" class="nav-side-arrow nav-side-next" title="Lampda - Partie 1" aria-label="Post suivant: Lampda - Partie 1">
+          <a href="/post/lamp-da_2_p1/" class="nav-side-arrow nav-side-next" title="Lampda - Partie 1" aria-label="Post suivant: Lampda - Partie 1">
             <i class="fas fa-chevron-right"></i>
           </a>
         
         <ul class="post-pager blog-post-pager">
           
             <li class="pager-prev">
-              <a href="https://BaptisteHudyma.github.io/post/slam_2/" data-bs-toggle="tooltip" data-bs-placement="top" title="SLAM - Parti 2"><i class="fas fa-chevron-left"></i> Post précédent</a>
+              <a href="/post/slam_2/" data-bs-toggle="tooltip" data-bs-placement="top" title="SLAM - Parti 2"><i class="fas fa-chevron-left"></i> Post précédent</a>
             </li>
           
           <li class="pager-center">
@@ -791,7 +804,7 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
           </li>
           
             <li class="pager-next">
-              <a href="https://BaptisteHudyma.github.io/post/lamp-da_2_p1/" data-bs-toggle="tooltip" data-bs-placement="top" title="Lampda - Partie 1">Post suivant <i class="fas fa-chevron-right"></i></a>
+              <a href="/post/lamp-da_2_p1/" data-bs-toggle="tooltip" data-bs-placement="top" title="Lampda - Partie 1">Post suivant <i class="fas fa-chevron-right"></i></a>
             </li>
           
         </ul>
@@ -808,14 +821,17 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
       
         
       
-
-      <div class="toc-wrapper" id="toc-wrapper" data-toc-mode="headings">
-  <div class="toc-panel" id="toc-panel" role="dialog" aria-label="Table of contents">
-    <div class="toc-header">
-      <span class="toc-title">Table of Contents</span>
-      <button class="toc-close" id="toc-close" aria-label="Close table of contents">&times;</button>
     </div>
-    <nav class="toc-body"><nav id="TableOfContents">
+  </div>
+</div>
+
+    
+    <div class="offcanvas offcanvas-start toc-panel" id="toc-panel" tabindex="-1" aria-labelledby="toc-title" data-toc-mode="headings">
+  <div class="offcanvas-header">
+    <span class="offcanvas-title toc-title" id="toc-title">Table des matières</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer la table des matières"></button>
+  </div>
+  <nav class="offcanvas-body toc-body"><nav id="TableOfContents">
   <ul>
     <li><a href="#électronique">Électronique</a></li>
     <li><a href="#divers">Divers</a></li>
@@ -837,14 +853,7 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
     <li><a href="#limite-de-sous-charge-gérée-par-bms">Limite de sous charge gérée par BMS</a></li>
   </ul>
 </nav></nav>
-  </div>
-  <div class="toc-backdrop" id="toc-backdrop"></div>
 </div>
-
-    </div>
-  </div>
-</div>
-
     
       
 <footer>
@@ -854,9 +863,7 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
       <div class="col-md-10 offset-md-1">
         <ul class="list-inline text-center footer-links">
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="mailto:bapt.hudyma95650@gmail.com" title="Email me" aria-label="Email me">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fas fa-envelope fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -865,9 +872,7 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
               </li>
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://github.com/BaptisteHudyma" title="GitHub" aria-label="GitHub">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-github fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -875,9 +880,7 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
                 </a>
               </li>
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://gitlab.com/BaptHdm" title="GitLab" aria-label="GitLab">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-gitlab fa-stack-1x fa-inverse" aria-hidden="true"></i>
@@ -890,15 +893,14 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
           
           
           
-              <li class="list-inline-item" >
-		  <a rel="noopener noreferrer" href="https://linkedin.com/in/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
-		
+              <li class="list-inline-item" ><a rel="noopener noreferrer" href="https://linkedin.com/in/baptiste-hudyma" title="LinkedIn" aria-label="LinkedIn">
                   <span class="fa-stack fa-lg">
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fab fa-linkedin fa-stack-1x fa-inverse" aria-hidden="true"></i>
                   </span>
                 </a>
               </li>
+          
           
           
           
@@ -961,12 +963,12 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
             &nbsp;&bull;&nbsp;
           
           
-            <a href="https://BaptisteHudyma.github.io/">Hu B</a>
+            <a href="/">Hu B</a>
           
         </p>
         
         <p class="credits theme-by text-muted">
-          Carbure avec <a href="https://gohugo.io">Hugo v0.165.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          Carbure avec <a href="https://gohugo.io">Hugo v0.170.0</a>&nbsp;&bull;&nbsp; Avec le Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapté de <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
           
         </p>
       </div>
@@ -978,14 +980,17 @@ On peut même argumenter qu&rsquo;elle devrait rester en état jusqu&rsquo;à 2.
 
       
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.min.js" crossorigin="anonymous"></script>
-<script src="https://code.jquery.com/jquery-4.0.0.slim.min.js" integrity="sha384-tcspKDb5tWvyRCOWzevlAeQgHeEzYdUHJpcgnIhcP9w4CnfD7DLAcS+k9QzLbRJO" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
-<script src="/js/main.js"></script><script src="/js/toc.js"></script><script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script><script> hljs.highlightAll(); </script>
-<script> $(document).ready(function() {$("pre.chroma").css("padding","0");}); </script><script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6+U+Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script><script src="/js/load-photoswipe.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM&#43;D2scQbITxI" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" integrity="sha384-RH2xi4eIQ/gjtbs9fUXM68sLSi99C7ZWBRX1vDrVv6GQXRibxXLbwO2NGZB74MbU" crossorigin="anonymous"></script>
+<script> hljs.highlightAll(); </script>
+<script> document.querySelectorAll('pre.chroma').forEach(function (pre) { pre.style.padding = '0'; }); </script>
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js" integrity="sha384-k8EKyYcONphQ7zH4cQ0888JapXwrLTXQl/Ue1/jYgjVYahln1NWpnt2S4IC56LNh" crossorigin="anonymous"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js" integrity="sha384-IiBVbUz6&#43;U&#43;Tbm/ijO2P0XRwcVzNfrMzloNLkrqHkbi6w5H0v6ie4fI9BIO4SwdK" crossorigin="anonymous"></script>
+
+<script src="/js/beautifulhugo-10976a71.min.103b7c957d9cbbee7fe2d76ce5fe36fbecfa66e9815897ee0fa6d2660f883964.js" integrity="sha256-EDt8lX2cu&#43;5/4tds5f42&#43;&#43;z6ZumBWJfuD6bSZg&#43;IOWQ=" crossorigin="anonymous"></script>
 
 
 
