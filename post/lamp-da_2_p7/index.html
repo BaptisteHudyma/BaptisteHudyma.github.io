@@ -25,7 +25,7 @@
   
   <title>Lampda - Partie 7 - Hu B</title>
 
-  <meta name="description" content="Postmortem &amp; conclusion (Créer un produit embarqué industriel)">
+  <meta name="description" content="Post-mortem &amp; conclusion (Créer un produit embarqué industriel)">
   <meta name="author" content="Baptiste Hudyma"/>
 
 
@@ -105,7 +105,7 @@
       "dateCreated": "2025-08-01T00:00:00+00:00",
       "dateModified": "2025-08-01T00:00:00+00:00",
       "datePublished": "2025-08-01T00:00:00+00:00",
-      "description": "Partie 7 - Postmortem \u0026 conclusion\n",
+      "description": "Partie 7 - Post-mortem \u0026 conclusion\n",
       "headline": "Lampda - Partie 7",
       "image": "https://BaptisteHudyma.github.io/img/github_profile.jpg",
       "inLanguage": "fr",
@@ -120,7 +120,7 @@
         "@id": "https://BaptisteHudyma.github.io/#organization"
       },
       "timeRequired": "PT10M",
-      "wordCount": 1980
+      "wordCount": 1939
     }
   ]
 }
@@ -128,7 +128,7 @@
 <meta property="og:url" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p7/">
 	<meta property="og:site_name" content="HUB Logs">
 	<meta property="og:title" content="Lampda - Partie 7">
-	<meta property="og:description" content="Partie 7 - Postmortem &amp; conclusion">
+	<meta property="og:description" content="Partie 7 - Post-mortem &amp; conclusion">
 	<meta property="og:locale" content="fr">
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="post">
@@ -144,7 +144,7 @@
 			<meta property="og:see_also" content="https://BaptisteHudyma.github.io/post/lamp-da_2_p6/">
 <link rel="canonical" href="https://BaptisteHudyma.github.io/post/lamp-da_2_p7/" />
   <meta name="twitter:title" content="Lampda - Partie 7" />
-  <meta name="twitter:description" content="Postmortem &amp; conclusion (Créer un produit embarqué industriel)">
+  <meta name="twitter:description" content="Post-mortem &amp; conclusion (Créer un produit embarqué industriel)">
   <meta name="twitter:image" content="https://BaptisteHudyma.github.io/img/github_profile.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
@@ -306,7 +306,7 @@
               
 
   
-    <h2 class="post-subheading">Postmortem &amp; conclusion (Créer un produit embarqué industriel)</h2>
+    <h2 class="post-subheading">Post-mortem &amp; conclusion (Créer un produit embarqué industriel)</h2>
   
 
 
@@ -329,7 +329,7 @@
     
       &nbsp;|&nbsp;
     
-    <i class="fas fa-book"></i>&nbsp;1980&nbsp;mots
+    <i class="fas fa-book"></i>&nbsp;1939&nbsp;mots
     
   
   
@@ -376,8 +376,8 @@
   </ol>
 </nav>
           
-          <p><em><strong>Partie 7 - Postmortem &amp; conclusion</strong></em></p>
-<h2 id="postmortem">Postmortem</h2>
+          <p><em><strong>Partie 7 - Post-mortem &amp; conclusion</strong></em></p>
+<h2 id="post-mortem">Post-mortem</h2>
 <h3 id="distributions-et-problèmes">Distributions et problèmes</h3>
 <p>J’ai commencé a remettre les lampes a partir d’octobre 2025.
 Tout le monde était trés content, mais bien rapidement on a vu les premiers problèmes : des bugs logiciels un peu partout ! Trop d’attention sur la réalisation physique a produit des manques coté logiciel.
@@ -396,7 +396,7 @@ Les plus gros problèmes sont :</p>
 <p>Total des dépenses matériels de lampe (TTC): 9000
 Total des dépenses matériel de construction: 300
 Total des dépenses en boisson/nourrite usine: 250
-Total des dépenses en prototypes: 3200</p>
+Total des dépenses en prototypes: 2883</p>
 <p>Total des payements: 15600
 Total des impots: 1900
 Total des frais: 100</p>
@@ -419,7 +419,7 @@ Les coûts de réparation ne sont pas inclus, et sont a ma charge.</p>
 </ul>
 <h4 id="négatifs">Négatifs</h4>
 <ul>
-<li>Un peu cher pour la colorée. C’est vrai, au départ du projet je visais maximum 80€ pour la colorée et 50€ pour la jaune, mais les prototypes ont coutés bien plus cher que prévu, et j’ai du payer la TVA sur les composants alors que j’aurai pu être exempté, a cause du retard de création de la microentreprise. Elles auraient pu coûter 20% de moins&hellip;</li>
+<li>Un peu cher pour la colorée. C’est vrai, au départ du projet je visais maximum 80€ pour la colorée et 50€ pour la jaune, mais les prototypes ont coutés bien plus cher que prévu.</li>
 <li>Le bouton est compliqué a utiliser par rapport a un potentiomètre. C’est vrai aussi, les premières lampes étaient avec potentiomètre pour gèrer la luminosité, c’était mieux. Mais c’est une pièce trop fragile en cas de chute, j’ai préféré choisir plus solide.</li>
 <li>La charge est lente : de 6 a 12 heures. Je charge lentement (1R) pour conserver la durée de vie des batteries, mais c’est vrai que ca prend beaucoup de temps.</li>
 <li>Pas possible de changer les accus au milieu d’une expedition.</li>
@@ -432,8 +432,8 @@ Les coûts de réparation ne sont pas inclus, et sont a ma charge.</p>
 <h3 id="regrets-techniques-et-améliorations">Regrets techniques et améliorations</h3>
 <h4 id="électronique">Électronique</h4>
 <ul>
-<li>Ports USB-C non conformes: les ports USB que j&rsquo;ai utilisé sont sensés être des composants assez simple, mais pour une raison que j&rsquo;ignore les usines ont ajouté les résistances 5.1K en pulldown sur les lignes CC, utilisés pour les communications PD. pas de soucis pour négocier une puissance en entrée, mais il est donc impossible pour mon circuit de se comporter comme une source PD, donc le mode batterie externe est bloqué à 5V 500mA. J&rsquo;essaye depuis de confirmer l&rsquo;absence de résistances internes directement avec les usines en demandant une preuve photo d&rsquo;une mesure avec un multimètre.</li>
-<li>Oublie de protection sur les GPIO coté utilisateur (bouton, leds). Manquerait un array de diode ESD 3.3V, ou au minimum une résistance en série au signal du bouton.</li>
+<li>Ports USB-C non conformes: les ports USB que j&rsquo;ai utilisé sont sensés être des composants assez simple, mais pour une raison que j&rsquo;ignore les usines ont ajouté les résistances 5.1K en pulldown sur les lignes CC, utilisés pour les communications PD. J&rsquo;ai contourner le soucis en programmant le FUSB302 pour compenser les résistances du port, ce qui permet de retrouver un fonctionnement normal, mais c&rsquo;est un hack qui me dérange si un jour les ports changent.</li>
+<li>Oublie de protection sur les GPIO coté utilisateur (bouton, leds). Manquerait un array de diode ESD 3.3V, ou au minimum une résistance en série au signal du bouton. J&rsquo;ai compté sur les protections internes du NRF52, qui sont insuffisantes.</li>
 <li>GPIO programmable de l’équilibreur pas reliée, elle aurait pu servir de watchdog externe au NRF52840. Aurait pu diminuer la conso en mode sommeil en servant de signal de réveil.</li>
 <li>Manque un MOSFET pour déconnecter totalement la batterie en cas de problème, actuellement l’alimentation 3.3V est connectée en permanence</li>
 <li>Manque de stabilité du voltage sur la ligne VBUS a faible consommation, pas assez de condensateurs ? Ou manque de popcap. Ca produit un leger scintillement a luminosité moyenne, mais ca peux devenir vraiment instable quand la batterie est pleine, ce qui fait des pics de voltage en sortie.</li>
@@ -618,7 +618,7 @@ Les coûts de réparation ne sont pas inclus, et sont a ma charge.</p>
   </div>
   <nav class="offcanvas-body toc-body"><nav id="TableOfContents">
   <ul>
-    <li><a href="#postmortem">Postmortem</a>
+    <li><a href="#post-mortem">Post-mortem</a>
       <ul>
         <li><a href="#distributions-et-problèmes">Distributions et problèmes</a></li>
         <li><a href="#budget">Budget</a></li>

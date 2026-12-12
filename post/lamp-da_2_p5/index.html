@@ -120,7 +120,7 @@
         "@id": "https://BaptisteHudyma.github.io/#organization"
       },
       "timeRequired": "PT13M",
-      "wordCount": 2552
+      "wordCount": 2568
     }
   ]
 }
@@ -333,7 +333,7 @@
     
       &nbsp;|&nbsp;
     
-    <i class="fas fa-book"></i>&nbsp;2552&nbsp;mots
+    <i class="fas fa-book"></i>&nbsp;2568&nbsp;mots
     
   
   
@@ -687,7 +687,7 @@ Elles sont l&rsquo;interface entre le monde physique et celui du programme, qui 
 			<tr>
 					<td>Microphone MEMS</td>
 					<td><code>MIC_PWR</code></td>
-					<td>Entrée</td>
+					<td>Sortie</td>
 					<td>Alimentation du microphone</td>
 			</tr>
 			<tr>
@@ -709,10 +709,11 @@ Elles sont l&rsquo;interface entre le monde physique et celui du programme, qui 
 <p>Les GPIO accessibles à l&rsquo;utilisateur seront également celles responsables du bouton, sa led RGB et pour la lampe colorée, le signal du ruban de Leds.</p>
 <details class="details-shortcode"><summary>I2C I2S MEMS IMU ?? (click to expand)</summary>
 <p>
-<p>I2C est un protocole de communication entre composants électroniques, qui utilise deux fils et des addresses fixes par composants. Il permet de brancher plusieurs composants sur les deux mêmes fils et communiquer de facon fiable entre tous ces composants.</p>
-<p>IMU (pour Inertial Measurment Unit) est un composant qui permet de mesurer des accelerations. Ici, j&rsquo;utilise une IMU 6 axes, c&rsquo;est à dire qu&rsquo;elle peut mesurer des accelerations sur les 3 axes linéaires et 3 axes rotatifs. Avec ces accelerations, on peut déduire l&rsquo;orientation et les vitesse de cette IMU dans le monde réel.</p>
-<p>I2S est une version de I2C dédiée à la gestion de microphones.
-MEMS (pour Micro-ElectroMechanical Systems) est un type de composant électronique qui intègre des parties mécaniques. Les IMU et certains microphones sont de type MEMS.</p>
+<p>I2C est un protocole de communication entre composants électroniques, qui utilise deux fils et des adresses fixes par composants. Il permet de brancher plusieurs composants sur les deux mêmes fils et communiquer de façon fiable entre tous ces composants.</p>
+<p>IMU (pour Inertial Measurment Unit) est un composant qui permet de mesurer des accélérations. Ici, j&rsquo;utilise une IMU 6 axes, c&rsquo;est-à-dire qu&rsquo;elle peut mesurer des accélérations sur les 3 axes linéaires et 3 axes rotatifs. Avec ces accélérations, on peut déduire l&rsquo;orientation et les vitesses de cette IMU dans le monde réel.</p>
+<p>I2S est un protocole de communication à trois fils, dédié à la gestion de microphones.
+MEMS (pour Micro-ElectroMechanical Systems) est un type de composant électronique qui intègre des parties mécaniques. Les IMU et certains microphones sont de type MEMS.
+Dans mon cas, je n&rsquo;en utilise que deux car je n&rsquo;ai qu&rsquo;un microphone à contrôler.</p>
 
 </p>
 </details>

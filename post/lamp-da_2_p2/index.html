@@ -119,8 +119,8 @@
       "publisher": {
         "@id": "https://BaptisteHudyma.github.io/#organization"
       },
-      "timeRequired": "PT28M",
-      "wordCount": 5902
+      "timeRequired": "PT29M",
+      "wordCount": 5938
     }
   ]
 }
@@ -330,7 +330,7 @@
     
       &nbsp;|&nbsp;
     
-    <i class="fas fa-book"></i>&nbsp;5902&nbsp;mots
+    <i class="fas fa-book"></i>&nbsp;5938&nbsp;mots
     
   
   
@@ -460,7 +460,7 @@ Cela peut être résolu en soudant une alimentation des deux cotés, mais ça aj
 L \leq \frac{H}{p} \cdot \pi \cdot D
 $$</p>
 <p>Avec $L$ la longueur du ruban pour couvrir le tube de haut en bas, $H = 120 mm$, $D = 50 mm$, et $p$ la largeur du ruban.</p>
-<p>Donc la longueur du ruban devra être inférieur ou égale à $19634.375 / p$.</p>
+<p>Donc la longueur du ruban devra être inférieur ou égale à $18850 / p$.</p>
 <h3 id="lanterne-jaune">Lanterne jaune</h3>
 <p>Pour la lanterne jaune, la couleur doit se rapprocher d&rsquo;un jaune bougie (1800 - 2000 kelvin).</p>
 <p>La densité de leds n&rsquo;est pas très importante dans ce cas, la différence est visuellement minime et la consommation similaire entre les hautes et basses densités.</p>
@@ -469,9 +469,9 @@ Utiliser un ruban plus fin reviendra aussi à utiliser plus de ruban lorsqu&rsqu
 Un ruban plus fin conduira moins bien la puissance et dissipera moins bien la chaleur.</p>
 <p>Mes précédents prototypes utilisaient des rubans 480 L/M de 8 mm de large.</p>
 <p>J&rsquo;ai donc choisi <strong>480 Leds/mètres à 12 V, format COB, ruban de 8 mm de large, consommation annoncée de 1 A/m</strong>.</p>
-<p>La longueur du ruban sera $L ≤ 19634.375 / 8$, c&rsquo;est-à-dire $L ≤ 2454.3 mm$.</p>
-<p>La lampe jaune sera donc équipée d&rsquo;un <strong>ruban de 2.45 mètres</strong>.</p>
-<p>Sa consommation sera donc de $2.45 m * 1 A/m = 2.45 A$, autrement dit en Watt $2.45 A * 12 V = 29.4 W$.</p>
+<p>La longueur du ruban sera $L ≤ 18850 / 8$, c&rsquo;est-à-dire $L ≤ 2356.3 mm$.</p>
+<p>La lampe jaune sera donc équipée d&rsquo;un <strong>ruban de 2.35 mètres</strong>.</p>
+<p>Sa consommation sera donc de $2.35 m * 1 A/m = 2.35 A$, autrement dit en Watt $2.35 A * 12 V = 28.2 W$.</p>
 <h4 id="mesures-réelles">Mesures réelles</h4>
 <p>Mesures réelles sur des échantillons de ruban jaune sur banc d&rsquo;essai, longueur de 2.5 m :</p>
 <table>
@@ -512,9 +512,9 @@ Cela oriente le choix vers un ruban RGB indexable COB.</p>
 Utiliser un ruban plus fin reviendra aussi à utiliser plus de ruban lorsqu&rsquo;il est enroulé autour du tube, mais donnera plus de Leds à contrôler.</p>
 <p>J&rsquo;ai donc choisi <strong>160 Leds/mètres à 12 V, format COB, ruban de 5 mm de large, consommation annoncée de 0.42 A/m</strong>, contrôlable avec le protocole WS2812B.</p>
 <p>Le choix aurait également pu être un ruban identique de 240 L/m, mais son prix était prohibitif par rapport à la différence visuelle, et la documentation en plus peu fiable sur ses caractéristiques physiques, et la mémoire nécessaire augmente rapidement.</p>
-<p>La longueur du ruban sera $L ≤ 19634.375 / 5$, c&rsquo;est-à-dire $L ≤ 3926.875 mm$.</p>
-<p>La lampe colorée sera donc équipée d&rsquo;un <strong>ruban de 4 mètres</strong>, ce qui donnera $4 m * 160 L/m$ = <strong>640 Leds individuellement contrôlables</strong>.</p>
-<p>Sa consommation sera donc de $4 m * 0.42 A/m = 1.68 A$, autrement dit en Watt $1.68 A × 12 V = 20 W$.</p>
+<p>La longueur du ruban sera $L ≤ 18850 / 5$, c&rsquo;est-à-dire $L ≤ 3770 mm$.</p>
+<p>La lampe colorée sera donc équipée d&rsquo;un <strong>ruban de 3.8 mètres</strong>, ce qui donnera $3.8 m * 160 L/m$ = <strong>608 Leds individuellement contrôlables</strong>.</p>
+<p>Sa consommation sera donc de $3.8 m * 0.42 A/m = 1.6 A$, autrement dit en Watt $1.6 A × 12 V = 19.2 W$.</p>
 <h4 id="mesures-réelles-1">Mesures réelles</h4>
 <p>Mesures réelles sur des échantillons de ruban RGB sur banc d&rsquo;essai, programmé en blanc (pire cas), longueur de 4M :</p>
 <table>
@@ -547,7 +547,7 @@ Utiliser un ruban plus fin reviendra aussi à utiliser plus de ruban lorsqu&rsqu
 			</tr>
 	</tbody>
 </table>
-<p>La vraie densité de Leds est plutôt de 162.6 L/m.</p>
+<p>La vraie densité de Leds mesurée est plutôt de 162.6 L/m, et la consommation maximum du ruban est supérieur à la consommation maximale annoncée.</p>
 <h3 id="consommation-typique">Consommation typique</h3>
 <p>Résumé des caractéristiques des rubans et la puissance demandée pour un temps d&rsquo;utilisation de 5H :</p>
 <table>
@@ -608,8 +608,8 @@ Utiliser un ruban plus fin reviendra aussi à utiliser plus de ruban lorsqu&rsqu
 <h2 id="protection-des-leds">Protection des Leds</h2>
 <p>Des rubans déjà protégés existent en IP67, mais ceux que j&rsquo;ai sélectionnés sont indiqués en IP20 et n&rsquo;existent pas avec un meilleur IP.</p>
 <p>Pour protéger les Leds de l’environnement, elles doivent être recouvertes par une couche transparente.</p>
-<p>Possibilité d’un <strong>tube en plastique</strong> rigide transparent : difficile à intégrer, doit être épais pour être solide, retient la chaleur.
-Mais facile à intégrer sans plus de travail : couper un cylindre d’acrylique est aussi difficile que couper un cylindre PVC donc l’intégration est facilitée.
+<p>Possibilité d’un <strong>tube en plastique</strong> rigide transparent : difficile à intégrer dans le système, doit être épais pour être solide, retient la chaleur.
+Mais facile à préparer sans plus de travail : couper un cylindre d’acrylique est aussi difficile que couper un cylindre PVC donc l’intégration est facilitée.
 Cette option a l&rsquo;avantage de la solidité et étanchéité, mais ce genre de plastique a tendance à se rayer facilement, et ajoute un diamètre conséquent à la lampe.</p>
 <p>Un <strong>tube en verre</strong> est exclu, car il casserait à la première chute.</p>
 <p>Possibilité d&rsquo;utiliser de la <strong>gaine thermorétractable transparente</strong>.
@@ -1040,7 +1040,7 @@ Ce composant va déterminer les fonctions principales que la lanterne pourra eff
 <li>1 pour le signal de contrôle du ruban LED (sur la version RGB)</li>
 <li>3 PWM pour l’indicateur RGB</li>
 </ul>
-<p>Au total, <strong>au minimum 19 GPIO</strong>, c&rsquo;est-à-dire un microcontrôleur assez gros.</p>
+<p>Au total, <strong>au minimum 18 GPIO</strong>, c&rsquo;est-à-dire un microcontrôleur assez gros.</p>
 <h3 id="sélection-du-microcontrôleur">Sélection du microcontrôleur</h3>
 <p>J&rsquo;ai développé mon premier prototype avec un <a href="https://www.nordicsemi.com/Products/nRF52840">NRF52840 de NordicSemi</a>, qui coche toutes les conditions ci-dessus :</p>
 <ul>
@@ -1049,7 +1049,7 @@ Ce composant va déterminer les fonctions principales que la lanterne pourra eff
 <li>CPU à 64 MHz + FPU, et RAM de 256 KB + 1 MB de Flash</li>
 <li>Module radio de 2.4 GHz.</li>
 <li>Fonctionnalité DMA : Essentiel pour contrôler sans blocage des longs rubans WS2812B.</li>
-<li>Fonctionnalité PDM : Parfait pour gérer un microphone.</li>
+<li>Fonctionnalité I2S : Parfait pour gérer un microphone.</li>
 <li>48 GPIO : Plus qu&rsquo;il n&rsquo;en faut</li>
 </ul>
 <p>Certains modèles ESP32 sont très proches, mais la consommation en mode sommeil n’est pas aussi bonne.
@@ -1058,7 +1058,7 @@ J&rsquo;ai décidé de rester sur <strong>le NRF52840</strong>, plus cher, mais 
 Les BGA nécessitent des traitements spéciaux sur les PCB, ce qui ajoute un coût non négligeable.
 Malheureusement, la version QFN n&rsquo;a pas de pins USB D+ et D-, ce qui la rend inutilisable pour mon cas.</p>
 <p>La version WLCSP serait aussi une très bonne solution, mais nécessiterait une intégration avec des &ldquo;Via in Pads&rdquo; + traitement spécial pour BGA, donc encore plus complexe et cher à intégrer.</p>
-<p>J&rsquo;ai donc fait mon design autour de la version aQFN, qui est le meilleur équilibre coût/fonctionnalité.</p>
+<p>J&rsquo;ai donc fait mon design autour de la version BGA aQFN, qui est le meilleur équilibre coût/fonctionnalité, même si un surcout sera ajouté à tout le circuit pour utiliser un composant BGA.</p>
 <p>Les modes de connectivité (eg: Bluetooth) ne sont pas obligatoires, ce qui ferait tomber la consommation et permettrait d’enlever l’antenne, qui coute relativement cher et prend de la place.
 J&rsquo;ai décidé de la garder quand même pour laisser plus d&rsquo;options aux développeurs.</p>
 <p>Le fait d&rsquo;avoir plus de GPIO disponibles sur le microcontrôleur que nécessaire m&rsquo;a donné la possibilité d&rsquo;ajouter des GPIO libres, ce qui transforme le PCB d&rsquo;un contrôleur de lampe à une <strong>carte programmable générique pouvant gérer un pack de batteries 3S, avec sortie de puissance programmable</strong>.
@@ -1144,7 +1144,7 @@ Cette porte permettra en plus de réinitialiser ces composants en cas de crash.<
 </ul>
 <p>Dans mes recherches pour le bouton idéal, j&rsquo;ai trouvé un bouton avec Led RGB intégrée, ce qui permet de rassembler l&rsquo;interface utilisateur et l&rsquo;indicateur de statut de la lampe.</p>
 <p>J&rsquo;ai donc choisi un <strong>bouton poussoir 16 mm avec Led RGB intégrée</strong>, étanche et résistant aux chocs.</p>
-<p>Ce composant ajout une étape de vissage lors de l&rsquo;assemblage et cinq fils de plus à souder (4 pour la led, 2 pour le bouton).</p>
+<p>Ce composant ajout une étape de vissage lors de l&rsquo;assemblage et cinq fils de plus à souder (3 pour la led, 1 pour le bouton, 1 gnd commun).</p>
 
 <div class="box fancy-figure caption-position-bottom caption-effect-fade center" style="max-width:50%">
   <figure class="center" itemprop="associatedMedia" itemscope itemtype="https://schema.org/ImageObject">
